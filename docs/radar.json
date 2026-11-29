@@ -1,86 +1,64 @@
 {
- "generado": "2026-11-28 14:48",
+ "generado": "2026-11-29 15:13",
  "ventana_horas": 48,
- "notas_leidas": 2735,
+ "notas_leidas": 2258,
  "historias": [
   {
-   "titulo": "Pide CANACO apoyos fiscales ante el incremento del salario mínimo en 2027",
+   "titulo": "Salario mínimo 2027: estiman un aumento de hasta 11% - La Prensa",
    "tema": "crecimiento",
    "tema_nombre": "Economía y empleo",
    "angulo": "¿Qué significa para tu trabajo y tu sueldo?",
-   "puntos": 18.73,
+   "puntos": 16.61,
    "oficial": false,
    "estado": "Sigue",
    "desde": "2026-11-25",
    "fuentes": [
-    "88.9 Noticias | Noticias en Vivo | Información Que Sirve",
-    "ABC Economía",
-    "Análisis Urbano",
-    "Bloomberg Línea",
+    "Agencia de Periodismo Investigativo",
+    "Blu Radio",
     "CW+ Noticias",
-    "Cadena Politica",
     "Canal 1 En vivo",
     "Caracol Radio",
     "City Tv",
     "Diario Occidente",
+    "Diario del Yaqui",
     "ELHERALDO.CO",
     "El Colombiano",
-    "El Economista",
-    "El Ecosistema Startup",
+    "El Diario - Noticias Pereira, Colombia y el Mundo",
     "El Espectador",
-    "El Financiero",
+    "El Expreso",
     "El Imparcial",
     "El Nuevo Siglo",
+    "El Olfato",
     "El País",
     "El Sol de México",
     "El Tiempo",
     "El Universo",
-    "Enfoque Noticias",
-    "Entorno Político",
-    "Forbes Colombia",
-    "Fortuna y Poder",
-    "Grupo Marmor",
-    "IFM Noticias",
-    "Imagen Radio",
-    "Imagen Televisión",
-    "Industry & Energy Magazine",
+    "Emisora Atlántico 1070 AM",
+    "Facebook",
     "Infobae",
     "La FM",
-    "La Jornada",
-    "La Octava",
+    "La Gran Noticia",
+    "La Nación.com.co",
     "La Patria",
     "La Provincia",
     "La Silla Vacía",
-    "LaRepublica.co",
-    "MAGMA Noticias",
-    "MILENIO",
+    "La Verdad",
     "MVS Noticias",
-    "Maya Comunicación",
     "Mexico Business News",
-    "Mi bolsillo",
     "Minuto60",
-    "MÁSNOTICIAS",
     "N+",
     "Noticias Caracol",
-    "Noticiero 90 Minutos",
-    "Notisistema",
+    "Noticiero Altavoz",
     "Portafolio.co",
-    "Prensa Latina",
+    "Potosinoticias.com",
+    "Punto MX",
     "Quinta Fuerza",
-    "RTVC Noticias",
-    "Radio Sonora",
-    "Rafaela Noticias",
     "Revista Semana",
-    "Sociedad 3.0",
-    "Talla Politica",
-    "Teleantioquia",
-    "Telemedellín",
-    "TradingView",
+    "Tropicana Colombia",
+    "Uniradio Informa",
     "UnoTV",
-    "Unomásuno",
     "Valora Analitik",
-    "Vox Populi",
-    "impactonews.co",
+    "Yahoo",
     "Ámbito Jurídico"
    ],
    "formatos": [
@@ -88,423 +66,74 @@
    ],
    "notas": [
     {
-     "titulo": "Salario mínimo 2027 aumentaría entre 10 y 11%: ¿Cuándo se dará a conocer, según Conasami?",
-     "fuente": "El Financiero",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNEliYU5BV0o2eVE2Ni1GcENya2pPeV8ybGVjbDZTT3VfV3N1NGF4bFBadk8tZG1Vc1RFRGU2ZmRKZDJnU2hweURjLVctQjJFNmtmOV9tM3ZpcG05NzJzSUV2LW90N3lBV0dRWmh4ZWgwTk85MzZvRlFoMmYzOE5ldmxkajB1RUxFdExldmdSeFNMVnBoX0tHUzZIT3cxbjZudFVVYTJUaHNFaFZycllueGtkZ2VIc3FkTFN6VUI2M1ZtbTV6UDl5ckpsWWJIc2xnNGM4?oc=5",
-     "fecha": "26/11 15:35"
+     "titulo": "Salario mínimo 2027, comenzó oficialmente la negociación para determinar el aumento con sorprendente revelación: cada vez son menos",
+     "fuente": "Infobae",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPc0VrT0MzVWN0bEFEaUxyOVdaU1lkSFZsUlV2azMxdFZxbUNYeHJkTTF5SWpFS1F4d2dDS2xNMDNyd1J6R3VGV1F5aUx5QXhLektUOVdiYkgwMklaaWw1Y2xaOE1ybmtmWEdZY0ZpMEJ6dUVxcVlSRWYzQk5mdnR6eXNYZzlmRzREZzVSaHJ1dDFDZG83UGVhU1NnMU1ROGk0V2NrdS10a0h4NWVVNzkxV3BhYm55TkcxVUpESE12R01EUTBKRV9KamhtU3FzdlpzcV9ONUdaclprSXdKMWdhUUJUWE5hUjRLYW1tbHFqQ2t3dm5xbFU4dTZtVE1GcjJxejNYYW1mWVAtNTDSAaYCQVVfeXFMTXdCQ2Zwai1ucUNLSlhoR0RacmgtTnozQkhtbzRwZmpFdUlkTlUteUhWRkdRQkJiRGFDLWc3c2ZtNWhMd0d0aTI3am9wNHA1TWowZFIyX1JLVnQ4QWNiYVI4RDNVSl8waElWYW5VcXdPTG1hMS1XcmNQdmdEUUo3U2lTYXRULWRyelptcmxNWFN1TF9mYmROU3kxSEw1NGJwbTJQdzR0T1N3U2ZhYkJiSTd1R3lQRFREUXhUZ3A2TWtPVTVIUzIyQXd0SmVCZlhaOE40YUxMalhxR2FPUzZmdmRYclM5S2I5bEY2eEc2RlBfZk9wUllva1doanJoa0ZwdHlobGIyUG8wbHhqVnpiNmtwcmV2clNhVFkwMF9zaEtlb0lKTkZR?oc=5",
+     "fecha": "27/11 15:14"
     },
     {
-     "titulo": "Inicia Conasami negociación del aumento al salario mínimo para 2027",
-     "fuente": "La Jornada",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRDk1WVlFWmpyQnFQeXhMVlZFQ2xfVmY3UTVUeHd3aVR4WmN4bFdTUXNGODNMd1ZQQ2V6cjlGdW1Va0pfTTNyS1RncHE5UG03Q3NUWjh1d0VRdFlkQ1hDZ0xSTTNwRFF1c0VONElBZzZEbmNjYXg2c05xaWZUN1FyLXUtMndmRW94bG1CZi1XcnoyV2hYOV9KbWNGUXpFVDJvRzdJUDQ5Y2p5eTFNM3k4OTkzSERfMWpCMEZXaDVvQQ?oc=5",
-     "fecha": "26/11 19:00"
+     "titulo": "Salario mínimo 2027: Jorge Bedoya reacciona a la polémica por el dato del Dane",
+     "fuente": "Revista Semana",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdHNhTzZrMlozdkJKVFcwVmYyNkdZNnIyQUo2ek1hX0FYYkEwVDZVX2ZHTTMxVUVMblMzUHZnWXhoT2lkQlZYTWF3S3lOY1JzVllDSlBxcEx5dHQzRVdWb01yUk41NHBwckNRSVl3S1V3X0tfZjlVSWtMTTJmV20xSm1ydkRjZzJTYnFiWS1WdEtjRm9Yd0VTbFRmNU44cEVLME1qWnRvMHNQNzdnN0RDTklVYjUxWXAyTW0yb1BseEtLTE16eVJ3OUZiWVdVd0JTclFaOE5nc9IB3AFBVV95cUxPS1JEUTEzZzBBdUVOQXpqcW9rMVBmMGlTZ25XM2tjM0RtSUZkZGJabFpYRVkxYzNxT2s3VlJfWWRmbno1OWpaLUQ5YlN6cHI5WmpMLUJxR2d2ZExKZjN4OGFNczItQ3B0SFpTcklLdjk0Qi11UmR5NUZwN0haMzdXLVUwM1BmbFlTWElTX0g1ZHRXaUxvdnNPMlZ0MkJKR2R6Z1pFNUJjUHhqMWhBOHpwX01PX0FKUTc0UHIyU0Z6a3FsbGNtU0Y4ODF2MjF4U2k2QjFIdEJsXzU1a0t5?oc=5",
+     "fecha": "27/11 15:14"
     },
     {
-     "titulo": "Conasami inicia negociación del alza al salario mínimo con probable margen de 10 a 15%",
-     "fuente": "MILENIO",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcFg2VDRkMkE2TnFpSzBsRnJMRi0wSEZxVmhSZTVjZnRQTXUwUmlxdTJqaGZPbnVmdFBOWHhWUGFZd2c4QklKWDJMb2pRbHVBNTd1M2diR29MOUtPYXFIU25halJ0bF9tUkczWmRuSU5IV2RIeWRRSml5ekJtQjM1V1FncTU4NkU?oc=5",
-     "fecha": "26/11 20:51"
+     "titulo": "Se redujo a la mitad el número de colombianos que ganan el salario mínimo",
+     "fuente": "Revista Semana",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLXI4Tkc0dnFTcVVXRVR2X0MwRE9PNUp4QzVZT2tlck5xMWx5MFFxSVRLU2ZJTC1aUV9NVkMxNmZ3Mk5LNXRlMWtrdjhzamJkWFpMczlWOWRVU3ZNTlBRLXpqLWZ4WFBrR2RSNy1rYkxCV0FMNk4xdWpnOXNhUWhRSGNaUjVzR19tcnRVTFBudllEZE90WTZRY0x6Zl8tdTRCQXVSSlZtUE5iVmpCWWR3Q3pIdmlxWTBZbUIxeDRWOVp6ajJ5Q3VjSzhGY1J6MU85WUHSAdcBQVVfeXFMUHZDdkttZlJGSHowNTdIdWZPZVNTZHE2aUNmLVFkbmNnLXd0cUxWZk9qUVpZdHROZENrQ2xPNFhPQkJyQzlnUzFXMFUxUENGMURUYXh2Ymo5OTd4d08zVGw2WEk4ODJuRGlKT2hfRnVNS28tRkU4ZHJWWXJPaFMzeldfU2hNMFVuNjJyU05WRk5WYS1iVVRvaDJoUHAtVmVUeld2dHN0ZTBUUUZraUxIcWNpWk4yRVN5TWRlVkNJdHdkWFhSZGNhU1owd1l4RUNXdkFwYXB3ajQ?oc=5",
+     "fecha": "27/11 15:14"
     },
     {
-     "titulo": "México instala comisión para decidir salario mínimo de 2027: con estas propuestas inicia la discusión",
-     "fuente": "Bloomberg Línea",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTTRvMXV0UG9OYm45TEhhMFpjQXFqeEppQmJlTUhaVERkNThOOFlnaUZKNy14WHBtVFU1TjdXRnVfVUdsSmZGQzFUSmpSdjJXdUY4QWYxSlZEcDhJWl8xZDdPdUQ0bjBuM04zMUl3ei1HM2Jfd2JVSFI0dzZyUmFLcnBwMGI1UkZTUU4zX29aRERnajFJSFdnRV9qZ3VQaXBUbl9UT2drZUpCOGR4bEtPZ3RzaXpFbjdydFJlSURPOGh5MU9MX00yMGxQYW9JNGw5cVhFdEdtS2NqQ0g4eFF4X2NCSmdfVGlU0gH8AUFVX3lxTFBZa2ViRm5RcUdDb0JjQlkxQUlLSGJYbHdLU3I3Nk4xUnhYOVRuek5KdWo1cElzZkp1aXFXMUR3cXJEVFBHaTdqd0w3RTBSdTlIeUFRbWlfV2IxR2wwWDRUdlZ1d0txUzNvSXYwRWNFNnk1RXlyeGVVNTF0SnlZOVJRNDl2UHVXTTRBeXZnd19mWmM0bXRBaWZtV01POVpGem5KdFdFRGRFM1VzWVh6Ql9MS0hpVEFOTU9EZW9XaXFBLTVqNkNid0hTMlotMmZzNXBMRU96OVZ5ZTFFb3p6ZHJyUXBRVDMybEtMNGdzanp4RVVHY1NxZ2Q4b0RhVg?oc=5",
-     "fecha": "26/11 20:55"
+     "titulo": "Salario mínimo de 2027: Gobierno, empresarios y trabajadores inician negociaciones",
+     "fuente": "City Tv",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSWRlWGdWOF8zbTlBM01BZ0s4SXZNSmFUNGdFaGxnOTE3c0Fsd0VPaXdzYm9KMzljU3EyU3E5UEpHN1h5N2NnSXBoQVFrQWZENnI5SEdUUllQVGprLUdOM0haQXlIZWl5MWEtSEJPRXBCZkpXaHpETXQ1RG52M1JZWVVnZnVMRjRXdTNVNHJLeEZvTFpIUlRLVGNwMUt1SHd5NS11S0VMZTY3MEpBSnZEbzBDcGRyaVI5NzhRaDRoRUlhYVV0ckQ2T0lDa2NpM0cxaFFIdnZCc2F1MkQ2NzdPTXV6QjjSAewBQVVfeXFMTU44YUdKbWNXZEotZU96VHpPV2NQanV5eEdOZW1jbUtnc0NzX3VlMlFSVzZYVjQteE9nR1RJeERpYW0wR05uUE1oNkhmRGlFeXkwRkstX0tTSFJPT0gzWDFYRXNpak5TaXhCSG9hUi1qb19KWHdtc2Y5bWFfTDk1RTRfNFZlNDZaNVFqNll4bWVydDNJMnVGejRqVkhMajVzMTdBR0M0cmhoekpNRlRlaV8zOHRjbDZ1M05veTlIN1NPRVJIazFFRFVhbVRSdFZLLTVkU3dXWG81aXpyUVFjUjBRZ1ZqdkV6R29EOFQ?oc=5",
+     "fecha": "27/11 15:24"
     },
     {
-     "titulo": "Conasami inicia sesión permanente para salario mínimo",
-     "fuente": "El Economista",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFFVcC1YN1NYWTBTVjlCZm1lUURnUTZnSkVobVNVOHg2QnFEY1ZKZF9jZWNISzdIQ2hadFFtWFYwek9nQ1BHdk82UEl5b0lWNkNkc0RRdE9rdVc3UmhDaXBYMFY5VTM0Wk1la1JHQUdVakFDNHlqbFhIU2phNGRjZGE1b2xrOWUxdUNaQkx4UnhRclFndkZFaTk0SDl5VC1Jb0Z1aVVvYy1wdjBvUGJJ0gG0AUFVX3lxTFBCdDJUbXJPNkI0cGFmUnVKb3h0NE04ZS1ZcXJkRlowU2Q5YjluY3hldnJEZGdJMzEyOGpEN3pKMkVsZzJCR1JQcFA1ZXUwZ1pLWGxkakVqb3hkYUd3ekpkbE5BWXpHYjVOTGY1dU5fR1BhTjhWQkt3b1RyTHR0b2t2SGVvX0J1cGVQZ2tuWWZLbFlCNjJZbkUxUlAtc0Z3eHBnTFl5YjE5WjhJN2w4NUl4a1M5Zw?oc=5",
-     "fecha": "26/11 23:30"
+     "titulo": "Abelardo de la Espriella habló sobre el salario mínimo: estudia un sueldo solidario para incorporar a trabajadores informales al sistema social",
+     "fuente": "Infobae",
+     "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNYUhrM0pUR2JyNzVZQ00zWEhzaDJzQTZwVDBuQWZCWVI0NWZhcVJHZWt0dnFyc2lOUkc1ckVNak1LT0U5RW5weGZHeWo5VERzSjdCbGdJLVJjWTluQV9kY2toNkZMc25wSXl6dW9tdGVVbDI5M3hrV1Zub0RiaEtPSXhsZ2lpRDdUQkd0S1FXMUJHT1ZoX1FNOFlBcl8tOF9JejJlZWtKYm1iUUtpQ1dmOHI0XzJuWGFGdmszemFXU3MwQkVQVTliQ0JRZllmbDZCSW5EdXJLa2taekpGZFR6ekJKZk1Ub3NPNXJWVFJkLTR4Wnd1dWREMTJFS3BTbE1ISFBpRXRMWXRBZUVMUEJ1eUE5dG9Xd9IBsAJBVV95cUxPcFNOSE8yTDE0NUdDeE5ndmt4aXNyTzJvM2dKYVM1VDl6Z3RWcV85YVM5eUlLZ0l0QkplUHRnd1ZiOXkzbTVsUWFlN19RSFJQaWNoSGN4YS1qTWN6NnhTVlZGUHo4a1ZtMUw4MDlQNVRrcVlIX1VCektjaVllNE53blF4VHNwNlQwY1RORWZkYVVXNWtGdWhhSGxIMS1aQWZLbm9QRzBxeVkxb25PVl82NE5pUzI2RHk3alg5cERhdGJPTVVZaHBoX3BBWXFZN3hsVjJxcDluU3IxVzJHWEdyazQ0Y0pNUzJUbW9xazVxcFJSTW5iOHlEY1VHRy1ReXBVN3BlQVZ3UjFfUk9yQWZGRW5sQkhWYnFPSGdiUjE1UnUyeE9Vemd3RHlVT0l0d0Qy?oc=5",
+     "fecha": "27/11 15:34"
     },
     {
-     "titulo": "Más PIB, menos empleo",
-     "fuente": "El Financiero",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd1NiZVJYeWVJcUpEMVlmdzhGaXl4ZjViaFZ3cHdmTmxEaTV6RUJ0SXRhUzRsX2Z0MzJfd3JjTlJ6TVVSMHVKUmIyTVdQZEZzUEJ6X0RVS3k0QWQ2Zm0zSGhHTWI5MlE0LWd3UWF0WnEwb2gtczlJdExCMlZKM0xLMG05SThHWlJpUUxrSVU3S2MtNDg?oc=5",
-     "fecha": "27/11 02:42"
+     "titulo": "CTM propone aumento de 15% al salario mínimo para 2027",
+     "fuente": "Uniradio Informa",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYTdWeUZJTHhrcDZGOFB5NlRCOWpzX0EtQUxjRVBrMHNlcl9WMC13RjRGSnc5NFJxVXJYdXpUeUJQZTFzV3gyVHU5dDdnSjlsc2p1VXVOOTRjc3EzRlQ3bklXSXVKRjNtOG5vYVRKd3VRY0xwS3laVXV5LUYxaW1EYmlWUE1nMmZwLTltX1E0Z29uVEEzTDRGUDBwWdIBmwFBVV95cUxNYTdWeUZJTHhrcDZGOFB5NlRCOWpzX0EtQUxjRVBrMHNlcl9WMC13RjRGSnc5NFJxVXJYdXpUeUJQZTFzV3gyVHU5dDdnSjlsc2p1VXVOOTRjc3EzRlQ3bklXSXVKRjNtOG5vYVRKd3VRY0xwS3laVXV5LUYxaW1EYmlWUE1nMmZwLTltX1E0Z29uVEEzTDRGUDBwWQ?oc=5",
+     "fecha": "27/11 15:48"
     },
     {
-     "titulo": "Salario mínimo 2027 en Colombia: así quedaría con el 7% que piden los gremios o el 10% de las centrales",
-     "fuente": "Bloomberg Línea",
-     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQkI1bWVCUTA4UVRKaHpOYVpYSG5fdFIxWnptaGVtQTNreTVjVWZ6TlBaTTBwSHAxR0xUWDVzV0FVUDVDR1lkV2Y4eXRPODJpb2lkcnRLVlFTTFh0QVdOWE5JR01CdV9HeS1kWVdPaGFyOFpndEl5RWV3SFB1ZVFycnJtc0F2S3dObjZBVWpUT25hZ2g1SmxPdmlvRXhwMkFPN1NNSFlsX3JJV0J6SnpuN0VpVUNSbmhBejJOSGt1aW5GemlQUkc2VF9CLW5xLTJmNzFrQnRJR0ViUzFTV0YyYkd1czE4a1c4R0o40gH_AUFVX3lxTE5vbDQzMzdiQjY3ekZldGkyUUU4aVcwcVRIeGNILXFwYkhaU21fQndVTnk3cUhrZmpxeTl0dXJ4aVBsVFk4aHFRc3d0VXBoWHV4LTFzZks3elV3TzB3WGFFYWJYZlF4aWVDVEdqQzB6aFpQbDZ1QjFKajhNOGs1Qjk1eDkzM2ZEdllKOUUxaFc1am5obFR1Wk15cjNSc1VLTE14NU1xLXdJcktyOHlNVE5Rcm9aNTZQZXh1WnRHTTZBaFhHUDFUZjROa0RFVkFnWEduMjNHa3N4YzhRdGJTNjQyWUtOQnQ1aFl0WVY4MVZPbzY1RndEbndMVFUzSnFXTQ?oc=5",
-     "fecha": "27/11 10:26"
+     "titulo": "Lista de Trabajadores que No Tendrán Aumento al Salario Mínimo en 2027",
+     "fuente": "N+",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGtRMlZUQ3lGU0Vrak5iTEVNUVBWOTBUdU5yTzJ3ODVLZEJ5bVpsbE03T3VfYjNIWElGUFhDc0pmSkpnSGpLMmNYQXdXb1lfWTN4cjVqUHBHbHZ6LTVsQ3dKNDhnSzZ2ZVJNTXppeGx1QXJ4cUNtOG9xMGRiMVlHZTFSQUE3aUs2VzN3OTZucU93S2M0SEstU19EUVZZaHFyWV9LSUU4b0loWWxFRUZZUjd3?oc=5",
+     "fecha": "27/11 15:51"
     },
     {
-     "titulo": "Gobierno y empresarios chocan por alza al salario mínimo 2027",
-     "fuente": "El Economista",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDBJRGZhUVZreC1pUG05Y0lpTDVReDBaN2c0eDNDZUJSUjJfc0V6cVRnNjNGbmIyREtsYUlQSUV6Mk5wQVdmUjNkdnhhMDk1WUV5bklkd2l1MmZ3eXZpRHZDcWZrZW5uZXJkUHVhOHN2c1Y3YkdqdGJvd0xnbDNUTUR3TW1nUzQzR1BBUXRzYUJuNzA3bGQ2a0NMRk44RFdrQTQ2X2NPeG9rZ3RGTmfSAbMBQVVfeXFMTUE0TjV6R05jelNPZ28za1l2RERES1pyby02SWw2cmxZVEJ3dFlvdWNqR0hHdnB6NUY4bjV3c2twVGl1a1dVZ3ZZeGFpS2Y5WVdTb05fVmNRV3ZmTER2OUZPbUNNdEUxSkYyU3JzbGhFbDd0bzJkRF9pRFN5TENBb3pHNFIwSzhsRi1iazZVeXJTcHhjbVNHcTNEUnFlVHVBakN1WU5XT3NTd1F6WTlLdTVLOVU?oc=5",
-     "fecha": "27/11 13:57"
+     "titulo": "Arrancó oficialmente el proceso de negociación del salario mínimo 2027",
+     "fuente": "ELHERALDO.CO",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUHBmYV9EZkJpb2xVOW44MTJuU05rRjlqVl84c01jZV9YZG5HQllhZUt4TFREU3VfMkc0UjRCLWJDNWgyRllieDh1UzA2RnFqNTJxM2dzT0lYaEx1Vm9RQzhGSlNDbURaMG9Da3p4b0tSSXRtNE5UZUduUlRCNGN2Zk5wVDE5UU9mYXdaamNuaVlGNHo5N29laGtQZTRxWXBManM1TzNGSGh2SFNIbkNOYXE5bVBwdnM?oc=5",
+     "fecha": "27/11 16:03"
     }
    ]
   },
   {
-   "titulo": "Anthropic (NASDAQ: ANT) CEO Calls For AI Slowdown Even As Stock Fights Back Above $83 IPO Price",
-   "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · Anthropic, Apple, Amazon, Meta",
-   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 13.65,
-   "oficial": false,
-   "estado": "Sigue",
-   "desde": "2026-11-25",
-   "fuentes": [
-    "Benzinga España",
-    "BigGo Finance",
-    "Blockchain News",
-    "CoinMarketCap",
-    "Coinpaper",
-    "Estrategias de Inversión",
-    "Forbes",
-    "Forbes Argentina",
-    "Foreign Policy Journal",
-    "Howl.Link",
-    "Investor's Business Daily",
-    "Invezz",
-    "JournalArta",
-    "Mi bolsillo",
-    "Negocios.com",
-    "Oninvest",
-    "Pluang",
-    "Quartz",
-    "Stocks Down Under",
-    "Tech in Asia",
-    "The Globe and Mail",
-    "TradingView",
-    "XTB.com",
-    "Yahoo",
-    "Yahoo Finance"
-   ],
-   "formatos": [
-    "Largo",
-    "Short"
-   ],
-   "notas": [
-    {
-     "titulo": "Amazon Tokenized Stock (Robinhood) price today, AMZN to USD live price, marketcap and chart",
-     "fuente": "CoinMarketCap",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vS3FtS2UtSGswallqVzJYOWY1TXBlY2hFSGFVdUF3X09LTW9TeXdQN3pGQ1BjM2JSaURCNnVyU2VZX19qM2cwYVhyRDNUTlNzYTgtUmIzZnlDdkNvNWRZdHR6SDV2amdWUVlsd0t3UGlEbk1hVUc0ZUlB?oc=5",
-     "fecha": "26/11 18:13"
-    },
-    {
-     "titulo": "Meta Stock Price Holds Bear-Market Losses Despite 3.4% Bounce",
-     "fuente": "JournalArta",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEQxbDY2aDBDdXRPSWtyZGoydEJlcHNMTWhLS0dxSXg2U1NRY1FubzBHWDJNWWxaT0VRR2laWng5S0RwR1dTc1RndHVUY01lVFFQblZSa3pna2hTVDM2RXc2d3ZNQmZDQ0FuTUVVdHFQcG9TQzhFRElCcjVMSE5OYTI2aVZPeGRFX3F2Q0tIRUxBVDlXNFY1b1pQRmRENzE4M3c?oc=5",
-     "fecha": "26/11 23:24"
-    },
-    {
-     "titulo": "US Stock Futures Surge After Thanksgiving Break as Nasdaq Jumps 2.5%, S&P 500 Tops 7,300",
-     "fuente": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNam5qQ0prQi1UWnk2U3ZfT1FFX181WjQ5QTM0a3dDVkYyV0ZaNTgxNWtPS2h5YjhweXRpc25wczhHMVBySkVoN0hBMzFyVmJiTV9VMUQxTllmZEdNRUpReDQ2NEVzOERSTzVqREdzUmM3dDVHZDQtSFdIWUdfR2VJTm5YSFhXQXVjaDhTaXVoZE94YVBEUkdub1MzSnNHdC12b3l2WkFHdTJKQ2cyNHRBLTgxVkw3aHd1Z0FQeEYyQ0x2eHdkX2JQNlJqNjlWWjBhWUVJSFdjb3lJUVdsakE?oc=5",
-     "fecha": "27/11 00:59"
-    },
-    {
-     "titulo": "Apple (AAPL) Stock Price Prediction: Bulls Have Momentum, but Apple Is Pressing Into Resistance",
-     "fuente": "Blockchain News",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSEp2bUcteXUtMU9US3FrQW9Qb3l0a3cyOGZjWlRYbnFrVWMzNTBMQS1uX1poNnBVUFlWNXh0S0hsYUViRDZSclkwX3BXT3IwVE94SE5Hb20tbVNLd1VQaFoyY29lcEdSdHBHdWgxM3UtV0tDTlQ2d0lJbXd2djhUeHdrUkFmUVFlU3JKenBVYVoxVU5zbE44?oc=5",
-     "fecha": "27/11 01:28"
-    },
-    {
-     "titulo": "Meta Platforms (META) Stock Price Prediction: Price steadies above key support as analysts stay constructive but spending concerns cap upside",
-     "fuente": "Blockchain News",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbXhrNzRLQjdYSWJlTzhZeUw5S1FPaVdXU3BYZFp5NV9FZDRFWmpVWmowdFNicHZ1dFRoM0VTZ3c5SlB0REpZSGZzWEdjWjdHREFKVDlVRkRiOW5RaUFNR0hlSGlsWmJiQUpPZnlpeVVpcWs4eXFHWmQxUTY2T1VmY2JfWHg1bG1kYVg4bW1yVXJqbEtibUYzNUF0bmJRVVQzS2pQNmFjaw?oc=5",
-     "fecha": "27/11 01:32"
-    },
-    {
-     "titulo": "Los futuros del S&P 500 se disparan un 1,5%",
-     "fuente": "XTB.com",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSmZxaGZHcDl0ZlZvS3VSZVN6NkVOTGFFTWktZ1dZaDlnYU5PSXJOc1BJOUJUaXlUaUROZ0p1WmYyLVRxeElFZkNxaXlET3NNYVhaTC1wX1c0eGFnVEh0MDRCd2hPNkhfbm83TVpJSm9uN2FheHptY0Mwb3B4UzBjbHltX3FQWUVBdWxFZnd2X0x0TUU2cl82TERiX0dKVFFkOTRSaHBiR1o?oc=5",
-     "fecha": "27/11 04:11"
-    },
-    {
-     "titulo": "El S&P 500, Nasdaq y Dow están en camino de tener semanas ganadoras a pesar de la turbulencia de la IA.",
-     "fuente": "Quartz",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uMkxFdk5qS3BOUG9PaFVzTFJDbzlRLTR6WldkVGRXdjBpQTFmVGFuNVpBN0d2T0haNF9MVERKRjN3M0JUdWZUZFd3NFRDbm9xSkNIaFRCdWJWdXBPalNtX2hWc2YzU2tiS3J4TjNtTC1Ia0QxeUkw?oc=5",
-     "fecha": "27/11 06:32"
-    },
-    {
-     "titulo": "Wall Street rebota tras Acción de Gracias: suben los futuros del Dow Jones, S&P 500 y Nasdaq con SpaceX, Palo Alto y HP en el foco",
-     "fuente": "Benzinga España",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSUxqQ0pWelRvSnh4eDlKeGFCMGtDb2ZhYURDMVF4RDJ2SExCMWhCbUhpRU93Q0pXMzh5VUduVWFrMEtGTXQ1ak9VS2k3N3VjdVc2RzAzWUhpdFBYT0FIQVFsY3I4YUxhQXhXU25SQ3VzaHVWc1hlUkZmV3hXYUN0OTNkQW1wRDJEMGFTUkhJV2g2TlJ4N094WjJqbEVfV251d0ZVNngzXzBQbjg?oc=5",
-     "fecha": "27/11 07:00"
-    }
-   ]
-  },
-  {
-   "titulo": "OpenAI contrademandó a Apple en una disputa por presuntos robos de secretos comerciales",
-   "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · OpenAI, Apple",
-   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 13.54,
-   "oficial": false,
-   "estado": "Sigue",
-   "desde": "2026-11-27",
-   "fuentes": [
-    "Ambito",
-    "BeInCrypto",
-    "Diario Libre",
-    "Forbes México",
-    "MILENIO",
-    "MVS Noticias",
-    "MarketScreener España",
-    "Maya Comunicación",
-    "Potosinoticias.com",
-    "Tabasco HOY",
-    "Unite.AI",
-    "Vietnam.vn",
-    "eltiempomx.com"
-   ],
-   "formatos": [
-    "Largo"
-   ],
-   "notas": [
-    {
-     "titulo": "OpenAI demanda a Apple por robo de secretos comerciales",
-     "fuente": "MILENIO",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVmJweGtDNHMyZmpGU2VjeUI5bkVYX0gxdFE0VTJhQ2hBYVFpNXZMZGJUNEhjbUwxZjJUbU9FNnZCaUVqaUFjUGFua1VIU1lhSDhtMU9xUVJSMUFGMHZEZm9tVW1uUUs5TlZ2eVQ5ajgzWTdQNEt6ZlI1T19lSUhUQVdwTWhIMDBxdVdac2RRT2tPMERqOE1zYjBlNzZyd9IBngFBVV95cUxQVmJweGtDNHMyZmpGU2VjeUI5bkVYX0gxdFE0VTJhQ2hBYVFpNXZMZGJUNEhjbUwxZjJUbU9FNnZCaUVqaUFjUGFua1VIU1lhSDhtMU9xUVJSMUFGMHZEZm9tVW1uUUs5TlZ2eVQ5ajgzWTdQNEt6ZlI1T19lSUhUQVdwTWhIMDBxdVdac2RRT2tPMERqOE1zYjBlNzZydw?oc=5",
-     "fecha": "27/11 14:04"
-    },
-    {
-     "titulo": "OpenAI demanda a Apple por robo de secretos comerciales: FT • Negocios",
-     "fuente": "Forbes México",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUEU0a3Z1S2lEVUVPX0t1YkJwNGZDN1h2YjNYMnh0MkRIMjVSdFdoeGo3NWNLSUZzaGlpM2lPOEk0c1I0VjlfZlhMSG5fOW5yb0EycVAxNmNTNWZhbWFpM3NqZFhFSVZjUnBoS1J5Z1dwa3c3eHdrSUIwSjBObUlXZzVheUhsdmhz?oc=5",
-     "fecha": "27/11 18:00"
-    },
-    {
-     "titulo": "OpenAI contrademanda a Apple por robo de secretos comerciales, según Financial Times",
-     "fuente": "MarketScreener España",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVmgyTC1RQzluYjdXVXVFNk1EUDVZN3dmVjJsbkdFVV8xZFZCdEx1SVNDdm5feXd5a2Fna1lGOFk3ZXdyY0VmOE44RVd0alF5REtBSHU4dkRHMFFpbDNRX3VMNjVBYWZtd0k1Y1Y2V203ZXJlcHhpVUFfVTFyclZzWXdzdkdtdGJPbU92ZXJQZVc5Z0oyT3VzU2Ffc1BZQmYyOE9mcGhFd3hlalVBQVRTemMzM1F0amhTMXBqdTFTRWlLbFZHWlp0ZjY5S1U2UFp1bUdVODVPamN1cWg0anc?oc=5",
-     "fecha": "27/11 12:28"
-    },
-    {
-     "titulo": "OpenAI presenta una demanda contra Apple por el robo de secretos comerciales, según el FT",
-     "fuente": "MarketScreener España",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQME13amxJS2hSckd6TzRCYXlRLTNPc0V4MmlUdFhmZ2JkTzAwRDZKNXVuVC0tWVNQUGllZUVRLU9oSnRrWnFVMUdDU1pvYlk0TmZKZFJEVUEyZTRSeU1GLUlJWlF0WjRPQk9ib0pGcWZkTDR0SmMtUzlXcEdWMkRNejVOa3B4dWc0c1d3dzFDQ0dVMjM3WDNQTldrZjQ0ZjZKX1lKZHlVd3ZHMllvNWU3YU53RVpGZ1pjSUlwTXBhazEzNlVkTEFoaUZ1TG1JMEVuM2trQ19vLXRvZDd4?oc=5",
-     "fecha": "27/11 12:44"
-    },
-    {
-     "titulo": "OpenAI presenta una contrademanda contra Apple por el presunto robo de secretos comerciales sobre hardware",
-     "fuente": "Unite.AI",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZUNjSWQ4V0VOVGJheVUzRHlHVnRSeEVDUURKNGRtTkktNDdhMHFWMmpaQl9tNExsdXd0aWZrMGhVcHVYb0lMREZydGpKMjVCRXdlZTlwRTlCNGx4a3plenJkLWlfZUpVMGZqTXRFOTl3ODkzTGtjX25pdmcyS1BLTzFJQkxXakZvc2FpUHBONEZpM1hi?oc=5",
-     "fecha": "27/11 13:05"
-    },
-    {
-     "titulo": "OpenAI contrademanda a Apple por el robo de secretos comerciales",
-     "fuente": "MarketScreener España",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT2tFdU1KQzBnS2lCcC1CbmRRYWJnRVlvRWlSYWJZMnNaeWpnVGpJMnhCUFhTdS15MjJldHdYYmhoZlJNYnNWcHE4and2aDh4WER2VmJMdUFyVW1xNnpLRlIycmJuOEszYS1tQ0JNb3B4UFRLREhjZk1GellQcVBTWi1nbkR6VFZwRUFRMExabGpaWDN5cTVfQWpPaGtwek9iRl9Ua0tuYmhieVh6VTBvRjBwcHNtUERBdTQ3bg?oc=5",
-     "fecha": "27/11 13:05"
-    },
-    {
-     "titulo": "OpenAI lleva a Apple ante un tribunal de California por secretos comerciales",
-     "fuente": "eltiempomx.com",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORzVuOC0tcDRnWEZ5WUVZZS03clJzYWdkMlJmYVFPdGhJUHZwU1MtckJ6ajFKZXlnU3ZCemFJTEQwLTBZUFBZTm9tckxMdDlQbXVTcnVUM3VQNm5yZER2OGlzMWJrRGl0TEItXzFaTDVyTkEzQmZQcFpsOVMxNG5Db0ZjRnhEWms0RUZKeUpEaUhjNnFnRnF5WjVvLWJCY2F0RDJheXhGS0k2TFVP0gGsAUFVX3lxTE5HNW44LS1wNGdYRnlZRVllLTdyUnNhZ2QyUmZhUU90aElQdnBTUy1yQnpqMUpleWdTdkJ6YUlMRDAtMFlQUFlOb21yTEx0OVBtdVNydVQzdVA2bnJkRHY4aXMxYmtEaXRMQi1fMVpMNXJOQTNCZlBwWmw5UzE0bkNvRmNGeERaazRFRkp5SkRpSGM2cWdGcXlaNW8tYkJjYXREMmF5eEZLSTZMVU8?oc=5",
-     "fecha": "27/11 14:54"
-    },
-    {
-     "titulo": "OpenAI acusa a Apple de robar secretos comerciales, y Wall Street casi no reacciona",
-     "fuente": "BeInCrypto",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZQnVOSXVQWjF4MHRORzdVdzkyNkgzbG5ON3l1UzNTdmVudHFIbnoyNFA5T2xhank0c19LcGFDNF9iOGZ4cHRLeXRfOFF6TUdGRkZKS1NIWS1PbFdsNmhCZmdvaDVxMlRvNE1IWUd1TGZVWk1SY3FaUWFaWQ?oc=5",
-     "fecha": "27/11 14:56"
-    }
-   ]
-  },
-  {
-   "titulo": "Nvidia arrastra a las grandes tecnológicas a un escenario de incertidumbre financiera",
+   "titulo": "Nvidia stock jumps 31% after CEO Jensen Huang i...",
    "tema": "bolsa",
    "tema_nombre": "Bolsa y empresas · Nvidia",
    "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 13.26,
+   "puntos": 15.11,
    "oficial": false,
    "estado": "Sigue",
-   "desde": "2026-11-25",
+   "desde": "2026-11-24",
    "fuentes": [
-    "Bitfinanzas",
-    "Criptotendencias",
-    "Invezz",
-    "MUNDIARIO",
-    "Reconquista Radios",
-    "TradingView",
-    "XTB.com",
-    "Yahoo Finanzas"
-   ],
-   "formatos": [
-    "Largo"
-   ],
-   "notas": [
-    {
-     "titulo": "Demanda de Nvidia: acuerdo de 290 millones de dólares para quienes compraron acciones en el auge cripto de 2017",
-     "fuente": "Criptotendencias",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1Zk5SY25fOEg5dVRhbVZVeDh1SXF2bDRKclFMcHNpT2p3Uy01NzF1cmg0YUFKTTAyb0hNenlINDJVNVlTelRRYWpjelluVV9aM18zSWhoLUJCdGFFTkhLYXpMd2xCSkJxMjU0MkxqR2pRM0RtSG1R?oc=5",
-     "fecha": "26/11 23:01"
-    },
-    {
-     "titulo": "Stephen Yiu explica por qué las acciones de Nvidia aún no están a salvo",
-     "fuente": "Invezz",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQVdySjJ2dllGNzlBZmpYRlkyX2Fld0ZsT0hqUmNRaE1YOV9ONl9iU1JFR0R5YkUycnJuTmJaQ2xWanlleW9xREZOeDVyMkRoQ1NSVm8wdTFVVnVqYWViRUhFSXVCcGlGLUw2NC1veWVtQTVwYUtXZUQxX1JWRzFUTUVCcUoyaXY0NElsMld5Rzd6dGI4RkhsWTFvZ3JqR3UxSUJ3bW1vM2wtOTFYZlBCYW9aRGY?oc=5",
-     "fecha": "26/11 23:47"
-    },
-    {
-     "titulo": "¿Pueden las acciones de Nvidia caer un 60%?",
-     "fuente": "Bitfinanzas",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBuOXlfbnpJMHkyS0dBeFJBUzktVW00VDctUGlQMHRfYzdiYUdUMWF0Tll2c3AtNDZkVGNxdTgzTjh3LUZSUUY0UzQ1X2gxRzNOazF0UTB4QjdUazI1bGNqMTVYY2s5ZERPT3dxVzRrTHhJX3M?oc=5",
-     "fecha": "27/11 01:21"
-    },
-    {
-     "titulo": "Datos clave: Los ingresos suben un 103%; las acciones caen por la vigilancia de S&P y las restricciones amenazan las ventas",
-     "fuente": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XYlhicHlwU0dMNmViZUhoUzFuZDRqd0JkSGtNTTNoTm00TlpJZHFINnl0X25VVDVQNGUxZ3VtekhhMEcwaFdzZ3B1WFZmLW1qWEtUNzFPRVBzZDNUaTQyVkV4bV9ZOVN3ODh1cw?oc=5",
-     "fecha": "27/11 02:00"
-    },
-    {
-     "titulo": "Datos clave: Las ventas de AWS suben un 39%; Bernstein advierte de una desaceleración y las acciones caen",
-     "fuente": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtSDZnMlBheGlGcmhFbUJyWUZ4aTdreEJxV0JVang3eHlDZkREZnhZa1plZnVPakpNZEZGYzBqVDhEYWJCS2hWRHQ3eEp6MnJjMW1ZQkU4cENDQ2JaSHljZDVPc1ZvbXhyWF9ZQg?oc=5",
-     "fecha": "27/11 02:00"
-    },
-    {
-     "titulo": "De Nvidia a Rheinmetall: acciones baratas para invertir en este Black Friday 2026",
-     "fuente": "XTB.com",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOUNVWTdkRWJodjVTSkVvODJjMm9jN1R5WS1INm1pdFZmUGdhUXROVmFyZTg4SW5PWG02dEFQTFRqQUhVbFZvU3hJLWVITGVSOHZXTTBTY1FsMG0tSWR3YTdaNlpYRGlxalJKWjl6RW9tTk0tM2lISHNHcEhWSWJtZjAzV3REd3NJS0xFOVk3TDlNTnNrVGd4YjVLVV9VN3pEV1p6THRSSHJYc1BsbEh0V2NRbVZqNjJmQ196aTM5Y3Y?oc=5",
-     "fecha": "27/11 02:16"
-    },
-    {
-     "titulo": "Nvidia prepara el despido de Huang tras el escándalo de su segunda relación mientras sus acciones se desploman según informes",
-     "fuente": "Bitfinanzas",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPanhQQXpEc1RyczlaQnhrY2Y0V3hxMWhuTXFjQ1F0R2JVbm1vUHlxakh0SEdrTlVidGdtbmFjS1pXQm1JbU12bm5OVmZiTk5KaEI2bU00V05mcEthcVlNM0hOWld3dVJlYktibEZtYlpFeFJrc3lQWS0wa0oxenJyeA?oc=5",
-     "fecha": "27/11 03:14"
-    },
-    {
-     "titulo": "¿Por qué suben hoy las acciones de NVIDIA?",
-     "fuente": "Yahoo Finanzas",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSDBvOVdmMVVIVHVSVlhKNnJZVVVQS096YkNhLXdCdFhxdGlGZGVCS3FIbmowMWMzSGp4VzVJUjVJRzljZXBraFJxSFpYYWppdk5NN0ZFVEtyWEdqRTVTa2cxYzN4Y1ZSOHNsMkltcVFlZ3MyZGhrcjVfTmhqQVVVdmlENVY?oc=5",
-     "fecha": "27/11 05:46"
-    }
-   ]
-  },
-  {
-   "titulo": "Peso mexicano cierra en 19.55 por dólar tras semanas de depreciación",
-   "tema": "peso",
-   "tema_nombre": "Peso y dólar",
-   "angulo": "¿Qué significa para quien gana, gasta o recibe en dólares?",
-   "puntos": 12.87,
-   "oficial": false,
-   "estado": "Sigue",
-   "desde": "2026-11-27",
-   "fuentes": [
-    "Azteca Chiapas",
-    "ContraRéplica",
-    "Dosya Haber",
-    "EL CEO",
-    "El Comentario",
-    "El Congresista",
-    "El Economista",
-    "El Financiero",
-    "El Heraldo de San Luis Potosí.",
-    "El Imparcial",
-    "El Informador",
-    "El Mañana de Nuevo Laredo",
-    "El Minnesota de Hoy",
-    "Expreso",
-    "Facebook",
-    "Fortuna y Poder",
-    "Heraldo Binario",
-    "Investing.com España",
-    "Investing.com México - Finanzas, Bolsa y Forex",
-    "La Opinión",
-    "MILENIO",
-    "MVS Noticias",
-    "Mi bolsillo",
-    "N+",
-    "Palco Noticias",
-    "Proyecto Puente",
-    "Quadratín Michoacán",
-    "TV Azteca Jalisco",
-    "XEVA",
-    "Xpectro"
-   ],
-   "formatos": [
-    "Short"
-   ],
-   "notas": [
-    {
-     "titulo": "Peso mexicano se deprecia, convirtiéndose en su séptima baja consecutiva",
-     "fuente": "MILENIO",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVh4ZUNBN2tGS0UwVzFHcmp0cGk4Z1R4eWFGQ0RuTFlGMmdCcHZXdm5FckVOYUFQTFJkSVVuT0hUckJ6SVpwZUl5dWxzRmJJbFhZY1h1RnZYSVA5VkNnOXhEaHA1aUZwVFRYajIwZGF4bG8wLVk1NHZXLXNzUkptQk9RWk9FYUI3ZVVpY3pxMkduZkNDT2w2b3FITW_SAZwBQVVfeXFMTXRGZUhxNmFqMUNLamUzU1BNWktmZTBtckUybERkZUYtOHFaYXV6ajd1eGdrV3JfZERveUJVNTlQRmpKTnplNnNMY0VSU052V0Vrby1sUnhBYlBlTXNNZUdYSFktQTVHRjlzSzlHQkFSNV9jNUZNUjd2d2wtQmZ6Ui1TUXZRaHRQbWFkN25kOGFpUjE0YVJmS09LY0g4?oc=5",
-     "fecha": "26/11 15:56"
-    },
-    {
-     "titulo": "‘Black Friday’ para el peso: Pierde 51 centavos ante el dólar en la semana",
-     "fuente": "El Financiero",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWUxWVjVnSjh6Y29Zb1QtYjZHWU9uSzJMUEhCT2lrODNCTC1MaW1nNmtTVjVFWTJraTNfODEwMFlKTkt5a2FnRzU3eDJncGxoNW1rUTQwN00wUGdOcTRkV04tUWlLbXBJUlRoc3lleFJpZWVxaHdPaWFUU2liWGhDUjFxSjBIZlB0NGI1YUo3dHVoQUl4dFpKRHFueVlQOHFUZGF1ZjBUZXZnTERneXdFblhwdw?oc=5",
-     "fecha": "27/11 15:39"
-    },
-    {
-     "titulo": "Peso mexicano interrumpe su racha de pérdidas frente al dólar, pero pierde 50 centavos en la semana",
-     "fuente": "El Economista",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmtPQ1F2SzI3WlBpWHphaWhDeTJzU29xY3hSV2ptdzhrc2xIYlVjdmVfRGk2SkQtdEx0LXBZRkVqQ2d0b1NrN25xNGpUU1Vwc25pSk5MWDF5MkNMa3VlYk43NDREU09UMnZxVlBDSWsxaXZETXI4TUdyQ1c1SXlGa2JJWTdpaDdZeUlIbXB5aG9ieUtQcWtvY2J6RFVKakpIcHhvc0NpVFF6TmtuR0hwS2VtWXk1VkpUWC14WjNPY1p0c0lWOEtiYXRVamdlN0Raa2pqRdIB2gFBVV95cUxQdVBwVVNkX2o3MjlDUllRSHJ0dHhEa0oxNFBWcG1mbDdrXy14VDVldnZyM2lSenlDZ3E4bERvZVZwMmpiYlQtVkhlM2FoODJIU0FrN0htQnowc3NnZzZQb3ZEX3JpRGdQMHFFV1RsSW54TzhZQUJZQ1gzdXV6eHg5cmtTQ0RiaWE1R1Z6QzFqUUVOM1N3RkIxbnJYWnM3aWM5cU1jemRGdE5Ed3YyVVV5THozZ0FvaF9lZGlGbGQxU3doM3RVM01ia2JJd25fazl1aGpjTU1Sb0pWdw?oc=5",
-     "fecha": "27/11 19:41"
-    },
-    {
-     "titulo": "Peso mexicano cerca de 20 por dólar: Acciones BMV más expuestas a la depreciación",
-     "fuente": "Investing.com España",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb1BraWpZQUdnUHNmN0U4cEIxV3BOQ2prNzhZYTVBbWpKS3YwazBtdlA1ZGhxRlZCb2k2MElhZ0ktaTFyd2RkQ0ZqMFcxeGc3eWVobG1TZVFoOGwzeDh6XzhtbEVselJCVDRlN2ZuM2VITHowVGFuRm9DX0RUVHctOHNkZHI1MHVrV1ZNaXV0UGpRMzRLR2lmYUZyN3V2ZHMxM19nOFVla3o5cm1oQXN1NGFOejNSVWcwQWEtTTFfOHZXbGk2TFpaOERPMHExQVhfZXc?oc=5",
-     "fecha": "26/11 16:26"
-    },
-    {
-     "titulo": "📉 El peso mexicano se depreció un 0.64 por ciento; te decimos el precio del dolar hoy jueves 11 de noviembre de 2026\n\nhttps://mile.io/3X8RSn8",
-     "fuente": "Facebook",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMWxYYW5tTWlsb3pTeVl2dzlqQUxVNmtGYy1sZVc1cTJBaVRPOXlLeVliUFEyVzVQYXNTTEZrNUk0LVdHR0dpNURmWTc1LWQtOFJQeWdHUnY3c2d6X3RUTFBBWktRblFrVnNZekYzbFJ3dW9od2NRTGFjM2hyTHd1U0h2OFFPRGhfakxibF9wQ2Iyb2dyai1qUnJvdVJaMXN2RUJLaFBjWTZNbnlUbmhwVFZZTWZ2VnN2NEM3bjdjUDlhbW1GX3dNUTFMSlpOZlY0cTF3Vko2aWFLS2Y1em9fYVVRUQ?oc=5",
-     "fecha": "26/11 17:24"
-    },
-    {
-     "titulo": "Peso Mexicano se Deprecia por Séptima Jornada Consecutiva y se Acerca a los 20 por Dólar",
-     "fuente": "N+",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNb0hTdmtXbms1d0FOaVBNXy1BdW9qbTdiSmZ1U1VmUU1WZkpoRzhCN2VxN0VBRmhUWFY2a3FzaWR1emlUVlVtVUw1Q0ZJenhiMXFTZldLeU12X1VsM2p0UGZ2QXVCV0NGM2J3VkdjMzVkenlNdUNHWEVvOUVWY29mTWFTYjh1V3Q3cWk4UEJOYThKd1JaZUNCRHc3VGlIRXN6T3czMEk1bzVnenJKejBuY1JkSV9RQUdiN0ViSzZOTDZkOUFwNXpB?oc=5",
-     "fecha": "26/11 18:38"
-    },
-    {
-     "titulo": "Dólar HOY 27 de noviembre: Peso rebota tras racha de pérdidas",
-     "fuente": "Expreso",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcWE4SHFqSmpLLXQ1YjhKZVRaLUs0Qk80dUgxMFd6ak51WUY3emFCR2JkaFVCVDRacWw2TE0xSWVKNXBhaUptaDBnS203NklPUWVvbW5ubkpkRTZKU0lITjV4MEJqd0dNQzFlc3RmSlA2VmgzLUxLS1hnc2EwclhRbi1yLS15aE9pUU9GQnRFUzZ0SXBaX3lZOFFmWnQyLVY5Q0EtNDFhS2VvZ9IBrwFBVV95cUxOWjlCNnZhSnpWM21mZHlLTFVEQm96M2twOTY0a1VPZXdXa1ExQ2ZabVFZMzNWZkttbFVPNFVWdVc2b1h0bHlRN3ZPek9BQ1A3NkFiUE9lc1lVNnEyOUk5Q2pleUpETnlvY1RTX0t2dkhFSzJyX1RJcTVCTW1IQ3BPbkZudEhWZUkwNGNpY2tmNlVuZzBGYnVlSmgtaXQ0U0FuNDVnYlNQNkhXZTc3QXpr?oc=5",
-     "fecha": "27/11 02:00"
-    },
-    {
-     "titulo": "Peso mexicano pierde terreno y dólar se acerca a los 20 pesos",
-     "fuente": "Quadratín Michoacán",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMzZIRV9OYjdtMm1ZNjRrYmpaQmtXcF9UVUUtSkNzQU41U2tEMkpSVnowY0lpRkxHSzlmcWxRU2dhY2FEbFFBbm5faS1kcEJub1FQTFpmRUhVcUFaeDFaVkdhUnNoMGZzbVdMZGxaYWtkVTFrVEdiamdFblAtbzhJX2RRSENIUkRreEY2aUhDTWVxUVZNbFJSZzFTXy0ydERhRnZocmZKN2Z2UQ?oc=5",
-     "fecha": "27/11 04:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Jensen Huang Is Back as Nvidia CEO. His $500 Billion AI Financing Plan Still Hasn’t Deployed a Single Dollar. What It Means for NVDA Stock.",
-   "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · Nvidia, Tesla",
-   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 12.75,
-   "oficial": false,
-   "estado": "Sigue",
-   "desde": "2026-11-25",
-   "fuentes": [
-    "24/7 Wall St.",
-    "ABC News - Breaking News, Latest News and Videos",
     "Barchart.com",
-    "Benzinga",
-    "BigGo Finance",
-    "Business Insider",
-    "Center for American Progress",
-    "Diario Libre",
-    "Economipedia",
-    "El Comentario",
+    "BeInCrypto",
+    "Business Insider España",
     "El Economista",
-    "Forbes",
     "Fortune",
     "LatinUS",
-    "MONCLOA.COM",
-    "The Motley Fool",
-    "The Times of India",
-    "Vietnam.vn",
-    "Yahoo Finance",
-    "Ynetnews",
-    "laparadoja.com.mx"
+    "Pluang",
+    "TIKR.com",
+    "Yahoo Finance"
    ],
    "formatos": [
     "Largo",
@@ -518,450 +147,230 @@
      "fecha": "27/11 15:45"
     },
     {
-     "titulo": "Should You Buy Tesla Stock Before December?",
-     "fuente": "The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMG9hbzY3bEFYanl3MlgzNE1URjYxUzBnLVhUUDdGSW40Qk5ZWXdLSWNIWDJ1ZDhRZ3VDSXp3a0RENHE3V0gtd0RZcUhwN1BkeDhqeUhfV2ZzMkx2WGY4NWxMUGJDMU5RVWJsTzJ5TVlXRkFQTldMc0NiYmdGc19ma2Eyc3RCQWh6bVdHWEhR?oc=5",
-     "fecha": "26/11 16:15"
+     "titulo": "How Will Nvidia Stock React as Jensen Huang Faces Congress This Week?",
+     "fuente": "BeInCrypto",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lc3ZsWFZhMHBKbUpyOUtsMUEtdTBzc1c0Zm8yMDh3akNtRk9FX1hUTHVVM2EtMVBIcXhjbkVlUUVEVjVuTk8wekhCaU1uNHVYU0VzTUIyZVAzQ2FVUjQ2VnhMbFhuOGZIcXY5eDdtT3lhelk4?oc=5",
+     "fecha": "27/11 19:00"
     },
     {
-     "titulo": "Trump Says He Was ‘A Little Concerned’ By Stock Selloff, Insists Nvidia CEO Huang Poses No Security Risk",
-     "fuente": "Forbes",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUkhyQUdzczNLV3N4R1hNSG9vZUJaUjRuUno4V1BBV0I1dHdNZkpXUW9ZN0ktZ3NRMXp4RVNMNG1USWY4ZlAtbVQ4S0lGajE3RktkdDR0WGRjMTA3OFI0eHYyZWpjUG1zZmRpZWJNeHgwdkI4cE1ZbVhFM2lCQnVEVWRKU1FfUjloeDFwZ3JuMldNRnpzMlJYd1ZrS0Q3UmtuV0VhRVBhWDBxUmxGZ05hQThER21IUHNSN0VDV0o1Y2czSTE1Mno3ZUlidTFLRFYxLXg1UTdndFU2a1hQQXl4U25IYlhvU2pz?oc=5",
-     "fecha": "27/11 00:55"
+     "titulo": "Wall Street cierra la jornada en verde y el Nasdaq crece 6% tras el regreso de Jensen Huang a Nvidia",
+     "fuente": "LatinUS",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUl95WVEzM3kybmJYSktRSEh2MUZaWDRlZ3FSSHNUZnkxb2E1cF9kZW9GU1RKVU84YWt2TkNuQVNuc1Q2UXZ5bHZHUTZNRkRYRDZMeGxpQzVtQTdXLUdTTFc0czg5TUdkQ3FEbzZjd0NZb0hSMmhIME94S2xKeU5aN3NJS2NLcURFN08wazluLWFFc09GallISEhfbDk2Y3ZZZ1J5SjFJRTkxdG5WTFRyRTNkT0JnTHNyeWprWDJDcjZSTG1uRzhZVHRiSk1pRlhyczVZRWRyNDhaN18tc1V0NVJCSEo?oc=5",
+     "fecha": "27/11 19:55"
     },
     {
-     "titulo": "NVIDIA detiene los envíos de chips de IA al Sudeste Asiático en plena vuelta de Jensen Huang",
-     "fuente": "MONCLOA.COM",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNckpPblhLX1ZzUGVTTE1Eb0xUSXVmd2NhdWNvZHVERjNYeTVxcll0LU81VkxDV2lEQXFUUDVJM1JJaE9pTlF6VFQ5dnUzaDJjUzI1UUM2bXdNRTlCVTlXQU9GaEZDaG1CcEpEQ0cyaDJOMFlzUjdyRC1nWVBvQ0hrY3BNSVI1b3FkU1JtTQ?oc=5",
-     "fecha": "27/11 02:23"
+     "titulo": "Jensen Huang y Nvidia redescubren el 'cisne negro' a Wall Street: las crisis y su resolución parecen cada vez más rápidas",
+     "fuente": "Business Insider España",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORDhBaGttc3p6d0g3M0xrYUZGcFFFMmpWWWR4dnQtNXFCcS0zUWlvRDBYNm9vN3RpZVZMV2tyM2dXb3pNQXdSazNlM2IyTnVsNWw0cEhCbFE5RkpXLWh6OTFPQ2dBZ015alROVkR3M05XM2t3UXpVZHctdlc0a05rbEZqc1Z2eXh5S0lldTJIQ3l4WWJ4TU5BVHJSRzdzY1BQTTRQbFpZTkpSdEdmVndwYXExM1F0ZE13Yjc0YnNBS2t1VEM1MHJYUk1ZQnZmeWNCc0dGc0hha24xRTZmZXAzbTVKTDkyVVlwREdaMVB0ZnJWZ1pFeFU0?oc=5",
+     "fecha": "27/11 23:30"
     },
     {
-     "titulo": "Wall Street cierra a la baja ante la expectativa de resultados de Nvidia",
-     "fuente": "laparadoja.com.mx",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZDRRZVYxLS1jQXIxc0VTRnRTVkpTelQ4ZUFDMm41TWtBdFhrRlQxRjJXb3JxamFMRlJZa0lWY1RZZ29raWhzOFNjcXJZa254SllEczNmTEV1TnNqVWl3a0t4bkdhY3ZoZlVxUFQ0RVdYQ21KZ2RpT2hEbVJFYThxV013QS1uV1pyYWFYX1FmSkhuTUZ1X3pqRGY2V2NoeFRYck5GTkdKSXRoUQ?oc=5",
-     "fecha": "27/11 02:51"
+     "titulo": "Trump says he talked Nvidia’s board into reinstating Jensen Huang. It’s not the first company he’s stepped into",
+     "fuente": "Fortune",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFByYmdLMURnTXFsSTdqaUtDN3pkcVpNckk1ZjBTTlcybnlYdkNxWm44d1c2cUp3MmNhdkRiQjk5ZXB3WjlYa2tRUU9kMlpJQ3U4VWtpdVhpdUdudkx5Uml6VXNxUTFNTW53bkJoZUtTRURMZ3Q2N2MzcnNB?oc=5",
+     "fecha": "28/11 02:32"
     },
     {
-     "titulo": "Jensen Huang vuelve a Nvidia y la acción se dispara un 31%",
-     "fuente": "Economipedia",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50RWhGQU0wVGdJUEI0bXh5XzZBUFpCcWxudWUwcU9NaFVmbVJNOG1XV0gyWjV6d1hxS0NTcHRHaHpGcVdhUmxWOHNwZ3VROElkSzN3TjJvalBDSFpGYkgxTjFGZzByNEc3R01TQWdWekRNc3FxLU5hT29TODBHWXM?oc=5",
-     "fecha": "27/11 04:09"
-    },
-    {
-     "titulo": "Nvidia stock is still paying the price for the Jensen Huang CEO drama",
+     "titulo": "Jensen Huang Returns To Nvidia, Musk Says 'The Mistake Has Been Corrected,' And Trump Weighs In: Mag 7 Voices This Week",
      "fuente": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTEw1bXM4LW9fQ280Q256NWtHYXowN2YzeGFmb29VZzVZcXZacTNwODZubi1TR2lzSXYtZFUzWVpMS2RPdkdYeVZmd29HMkZNaFZOdXlQRl9vN3czUDNoUFZENUtvQ0ltWUdGUHR4OXNTdFNzMkRLNHJMTUUwYkJobmNTd1R4aExmRjhFTExpaFJhdTJ5MlJOWnZEelltN0QwMzZGbTlmRHYwTnl4amQ0M1VwYkVCcl9zdVVHaVY0UGI4Y3J4WThVOTZlSWxOUQ?oc=5",
-     "fecha": "27/11 06:49"
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ2lteVJUME04eGU3Y1hzOGJ6aUJTeENUelBJU19jRDc4UnllZ09JUmN4My1qZ21TRXJpLUw0amJQUDd5ZmNLajZDWW5qYTNmb3NrOWF2UmZnX0s0cXVMOGVqYm9URXVrdUJ3bTVnUWNuNGNfRmlrTlZPQXlIRENna0FMbE0xMVFSUi1nMmNSa2Zhb0RFTEFjdDhyNXlfZw?oc=5",
+     "fecha": "28/11 05:30"
     },
     {
-     "titulo": "El multimillonario Jensen Huang cambia su enfoque para dirigir Nvidia tras la conmoción de perder su trabajo hace 11 días.",
-     "fuente": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcTMzZE90cnFEZ0JhQ2FTdDZZSjE4WklFYlAtSldISUU5ZExBalpzSTZuaWVIdERjVURWa1I5UDFEQS12akVuR0hPVW1fNUJnR3BGQzJ3WnhvZlZoc1lINWxaZE1DOVJoMy1EX1lwMEUzRi1Cb2xHVUZ1YjlWQXVDZWdmNTBlenJ4OHdITHlmVEVQS0NoZjlIMmZabU4?oc=5",
-     "fecha": "27/11 08:11"
+     "titulo": "Jensen Huang Reinstated as CEO at NVIDIA",
+     "fuente": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLW15Z25lazRpeThuTGExOG9Rd3ZxWWlWamw1VlhPMnFLeU5Cdk5pNjBsQ2NMUmhYTGYzSnEwMGNCYnE0aGZ0MklBcUFGNE83dTRYMnpGQlVwbEtIbnYtLS1POHVTNkZGTHZhbnZQeTJvYVFqS3ZFdHFncVFJSklISU5SWXRmMzhRaGk1ZFVuNFdzWFZkcnp3YW1EQzNfTmRq?oc=5",
+     "fecha": "28/11 08:13"
+    },
+    {
+     "titulo": "Dell Soars 14% in a Week, Nvidia Up 20%, as Jensen Huang Returns. Dell’s Record Quarter Wasn’t Why",
+     "fuente": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUkE1UWkyemk0NGRQY3UwX0ZOTzBjNGp3MzFiWjQyaFZQX2tOS0VjN2RVTWo1QmhTMVNVTFZ1REo2bG5jeUI2bjFuR2Y3M0hWdnhqRWhSNzhRR0NRM0llSlNuejhpYkhnZHNXcGNmcmZwc2dEOXE4Y2dBc2VVcnR6ZEpsYXotSDhYVDAwYW5NTmNLWk9ScXBCNjhpbHFSSWxOUE1jRjRxMXNqaFc2cnBsWlJPcExONGlfenBLcTM0VkpMTk5XSHFadE9wai02dw?oc=5",
+     "fecha": "28/11 12:44"
     }
    ]
   },
   {
-   "titulo": "Anthropic llega a la Bolsa Mexicana de Valores: cuánto cuesta comprar una acción de la creadora de Claude en pesos y qué advierten los analistas",
-   "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · Anthropic",
-   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 12.6,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "El Imparcial",
-    "Forbes México",
-    "Fortuna y Poder",
-    "Mercado Emergente",
-    "Periódico Zócalo"
-   ],
-   "formatos": [
-    "Largo"
-   ],
-   "notas": [
-    {
-     "titulo": "¿Quieres invertir en Anthropic? Desde la Bolsa mexicana ya puedes hacerlo • Mercados",
-     "fuente": "Forbes México",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYVdxQ3dIWWFtRGNiUkpkSjZqMmZFSlNnV0FUQXZBU09zeHQ4SzctVmo4WkYycmpwM1E3ZUhXMmhDc2dkS1JqVTNrQmRyOTJaeURmdGpVbjZ1VklKemdTNzNjdFNDd3hXSkhqTlRNcjYwV2NEbGVQT0xvUFFIdW9fYW9DcG5xbG9FcG1WSUhVSVMxX2N0WERibGdR?oc=5",
-     "fecha": "27/11 14:11"
-    },
-    {
-     "titulo": "Acciones de Anthropic llegan a la Bolsa Mexicana de Valores",
-     "fuente": "Mercado Emergente",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXE1bEIzNXJCYU1BWTd4MWxGSjB1QTRERXRxMFJRM1lhMThMUFF4bEtPM0J0YktOYXVYdUJxLVc0V3VjcnFKV1RRcmJxYVhjcTBsWWlhaWs2eVVrZExaaGtaYkpBTW9JMkNNQ1pRbGsycHY1YmVpTmNOTE1aN3JsMjF1MHlPU3kwNWlabjNzRkF6dk5RVFlyRGhR0gGfAUFVX3lxTE9jNVlRM0JZQmFFMi1RbjBubVRiVmkwSzZEQzJzNmFpcHBVcFpkUHg1b1JvclV4cDVFcDh3RVh4ZzVoX0RhSlRGS3hmUFNXU0tXbl9aN2t4YVJPMXZxaGhDcUx2T2JfRFZNbHh4OFVLaUY4dTNjandZcjAxTlppTTRSc2dOMkpFdnNDNG5hSHZidWc0dVprTTFlOFg4dzIxTQ?oc=5",
-     "fecha": "27/11 15:11"
-    },
-    {
-     "titulo": "Anthropic —creadora de Claude— llega al SIC de la BMV",
-     "fuente": "Fortuna y Poder",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTm81Vk1CcF84YVoyTDh3cmlqS3Q3Qk5qZXg0bkNPaHNZZ1BtT3NJSVpyd0RjR0FMTjAtc2xuenN4SS1nR0h1enlaR01ob202eTgtMnBacWNmZUlkcFlEZ2FBanhCb0g0dFI3Nl9LVFFEdkhOcGd1Vnh3b1B2Tk8tYkJ5cXpEb2NKMVQ3S1NjcU8?oc=5",
-     "fecha": "27/11 17:14"
-    },
-    {
-     "titulo": "Anthropic llega a la Bolsa Mexicana de Valores: así puedes invertir en la desarrolladora de Claude",
-     "fuente": "Periódico Zócalo",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUGdOYXhKZVVOSDd6R1h2ZndmejNwNjFReU9HbnFuNkwyZURiZmRDQkZWMVRVX3RqZ1RRajAwZ0FPWXhIR3EwZmdZXzZ1MVpxXzBIaGtyQm8tcWV1Ri1GU293UmlBZ1pOME1VSS11WXpEQnd4Z0FiSjFtbmphMjN1alhFeGtTUFg5UFFZX1ByYmREMjA4dEhkQUdBXzduY0MzeDExMHFyU2V4akV2bVFQTHFiMjE5ZEhDNk1lR3VXUlZSQQ?oc=5",
-     "fecha": "27/11 19:07"
-    },
-    {
-     "titulo": "Anthropic llega a la Bolsa Mexicana de Valores: cuánto cuesta comprar una acción de la creadora de Claude en pesos y qué advierten los analistas",
-     "fuente": "El Imparcial",
-     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOVV9GaUpZb3VtdE5Na3N2RkpPTlhjbTdpcXFUZDlNTE5iNkt6SWU5Rzl2Q1psU0IwcElHOUhCRUtVQldLMDJyZU1vci1WNTQ2UGt3bk5tV19xUG1aT195R2NKNmE2a2F4MmpnaldnTlJjdVVuckNPblN0aVExeV9kYm4xRnJkUUwtckN4WlpCTGZEb0xyUTZ4dHVZR2ZtTFJpVVF2b29MYlNEUERlcUdwaWVzRGVaa2NYTVVVT2lEMjhsbmxTMTJ3UEtSZE5tR21pQnRDaG1NU0hsZHV2RzlKRU5EWXl5emxqNDZEVzhfZlh6NlNMRlVURDg5cno4UlBXQ3ZMUUQzZjF6cGdnX3BKYU5FM2FnamZFTklwZVlPSdIBugJBVV95cUxONWN2RFdNS3RkaWZqRHZ6cmh5TjBfWGJXQkpFRkd3anNkZlNKVUlEZEZ4U2xTWkZkWFNoaEloQkhKbU9BV0FLUXVNaDAxSFk5al9seHBYQlpkaU1saTlMMHVMOURseHcxUlhNYm9FaFcwdUVDYzlxT094MWQ4cmxnNTBkSDFHMlNDTmY3elFhYWUxaDNMRTNwelVFcDZtem1CTG1PTVY4QVNTTlhjeTB4T3ROSVZXUlpaMjFIMWNmbG04SUpMa3ZFeGRScVJqZmMtblZOVDZCbnZvVXhPdjk4aERhQ0VBMkZrNEZHQktTUjlQbXBxUnFIWm95TGJPNmV0cHdHVloyYkh3RW9LRlg2cXdDdTVGa1p6TW5BVG9QYUotWjJQN29McUZOQ2xaYWVhUWgtZ3ItNnI5UQ?oc=5",
-     "fecha": "28/11 11:41"
-    }
-   ]
-  },
-  {
-   "titulo": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill",
+   "titulo": "What Jensen Huang's Return Means for Nvidia Investors",
    "tema": "bolsa",
    "tema_nombre": "Bolsa y empresas · Nvidia",
    "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 12.54,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "Asociación Almendrón",
-    "Investor's Business Daily",
-    "Letem světem Applem",
-    "Revista Mercado",
-    "Yahoo Finance"
-   ],
-   "formatos": [
-    "Largo"
-   ],
-   "notas": [
-    {
-     "titulo": "Nvidia está experimentando un rápido crecimiento tras el regreso de Jensen Huang. ¿Qué significa esto para todo el sector de la inteligencia artificial?",
-     "fuente": "Letem světem Applem",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQTlxU2NEbDM2RHgwMEI0VU44c0dHa1VMMTVIMXR6LTNXZ2F2Ui1yd1V4ZFlBRWJpbWlLS2lScjF1U1ZQTXg5OW8xdXZYX21tb2RPT04tclpkdVdscWFiVmJEN3NURVcySFE4by1ZYlRHcnM4YXUxdVRpRm1qRWItcDJZdzF6MTU0dDJfbnRjMnVhbkJWcExzcUxXS2RNT3lLRGJQSkprWXJ1MS1GVzNzQl9PVjRjbThwbTZsRGRWaUNFZkwt?oc=5",
-     "fecha": "26/11 15:03"
-    },
-    {
-     "titulo": "Jensen Huang’s Return Doesn’t Make Nvidia Stock (NVDA) a Buy",
-     "fuente": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSndtT1dTZXdiYWpqTXRoMktMU3pTZ3U0d1lMTURLenJTa1BpdkE5c0IwNnVPTFJYX2NidVRlb2FuT3BNZFptMDBvQ3ZPdTVEbGowUlRvbVlpNXpZRFlTQUkyd0VMTmtmUUZfWjlnWWJYbVJYY0VGa3BDVEU2clpGR18zbmlaV0xOTWRDb2xWYnBhWE5iZUdJ?oc=5",
-     "fecha": "26/11 15:22"
-    },
-    {
-     "titulo": "Jensen Huang impulsa a Nvidia y dispara su fortuna en US$ 31,700 millones en un día",
-     "fuente": "Revista Mercado",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbnV2LUdwTVFTRkpkVUgtU0JaVVJ4WktHd055SVZKbTN1cUdwZjVydmRfYU11VUNzanBZeDRmWTY1am9yTHk0eEp2TVdVb2Y4WEllV1BRSXp4Z3FBZ0xVSGFtNTFBYXFsQXdGU2RkQUp6RGNZcEstakJtRWNtbFdsU2hkOEVuZUpoazU5eGQ5RURJUWxBX2pZcW5BcHlMYkZC?oc=5",
-     "fecha": "26/11 15:47"
-    },
-    {
-     "titulo": "Nvidia tenía que restituir a Jensen Huang",
-     "fuente": "Asociación Almendrón",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSzRyQWFZSmlwUm9naHI4MVh1QnlfeE83ckhpbGFDcjlmY3lwWmo1TWo0dkxCMnNGRnVKUWFQNmlVOW9BVVBWM19velBMZnoweEU2dUF3dThHUkhKT2V3dE1UaTZJM1pybW5qTFJJdWFnaHlFdHlLRFZ5bDBodUUyU05n?oc=5",
-     "fecha": "26/11 23:02"
-    },
-    {
-     "titulo": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill",
-     "fuente": "Investor's Business Daily",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUw2UENCSElIblk0WmtuRDBlTTg4UE5OWWlHcmpWanQ4TFpyX0tRRWxSRnNyNHA4ZkhBOWlVWkFOeVFsNWRqOE5mUG1icVVEeF9YQ0RWN1FEMUtjYjBiSmJrSHQtUWpqNGFqdUhtd1l6eGpaZzU1YnNQY0VWcTNlelBCNlhrSFYzajloem02ODd2YXpmZFZWVmNtLXhoWFVQMnJnSF9FY2xKNzYwRWhxS1cwVHJPdFF5LVJxVjJIQ1VLMjlmclpXVERoQzY1VFI1NWNZ?oc=5",
-     "fecha": "28/11 14:03"
-    }
-   ]
-  },
-  {
-   "titulo": "Binance Restores Withdrawals Following $6.3 Billion Hack Recovery as KuCoin Moves to Delist Monero",
-   "tema": "cripto",
-   "tema_nombre": "Cripto",
-   "angulo": "¿Cuál es el riesgo real y cuál es puro ruido?",
-   "puntos": 12.5,
+   "puntos": 13.26,
    "oficial": false,
    "estado": "Sigue",
-   "desde": "2026-11-26",
+   "desde": "2026-11-24",
    "fuentes": [
-    "Bilyonaryo Business",
-    "Bitcoin Magazine",
-    "Bloom Pakistan",
-    "Business Standard",
-    "CoinDesk",
-    "DD News",
-    "Global Crypto Press",
-    "Incrypted",
-    "NDTV Profit",
-    "Newsmax",
-    "Startup Fortune",
-    "Tekedia",
-    "The Crypto Times",
-    "The Cryptonomist",
-    "bloomingbit"
-   ],
-   "formatos": [
-    "Largo",
-    "Short",
-    "TikTok"
-   ],
-   "notas": [
-    {
-     "titulo": "Binance Fully Resumes Withdrawals Four Weeks After Record $6.3 Billion Hack",
-     "fuente": "bloomingbit",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3QkZCYlRnbXJyeHZ0WFRqQnFnMlRudEFZRzRJRkUxb2Jad3BySjlha2dTb1BRTDBZbjRjekszV2VZbVhyVW1jUjhoaWpTamRtNXVlcw?oc=5",
-     "fecha": "26/11 15:53"
-    },
-    {
-     "titulo": "Binance resumes withdrawals after record $6.3 billion crypto heist",
-     "fuente": "Bilyonaryo Business",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVkNwTzFJTy1DcXVIdlBiaFQyWnFSaHdfM2lsU2JkQkw2VHlKMEkxMkU5Y2RQVWlURlR5RzNJS1lIRUUtSGM3Z2NzUWItN1liR0toVW5mYzRtM1pxSmFtQ3RYZnlwNmRHM3VLUzEydkRnR1h6SE1CLVBOSDFQSzZiU1VvZmxtcjZpczFxME40V0FuSTQ?oc=5",
-     "fecha": "26/11 20:01"
-    },
-    {
-     "titulo": "Binance lifts withdrawal suspension after $6.3 billion crypto heist",
-     "fuente": "Business Standard",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM1lMcjZoa3VwM1dXeWVDRUlLZ3R0bjZqTkk0R2Z2UThySl80ODgwU1RmODYwWXlpdktfSm1ZMWk5djRtTUZ5U1BWQTZuQm1pdEtyWU1IZjBaYmtFMUNsUFdkbm9oUi1LMDdMREt2REFyY2V5endnaXlrVWQwNWZuUUt1YzJXaGRoLU5sU043Vko5bDNpNXp3Z2R0YUNiVXVBak1mRW9VSXRWdno4bXdZa0NSUkZUeUJ6VXd3WXYxTkhHOTRyODhwa3lHRDBTQ1VpaDNrMG9GVzRiZHfSAeABQVVfeXFMT3lXTnBrLXFsa05zbGtNeVh3NlpxdmlIUC0tU2VoZHlIaldmbVNFTlNMOVJrTVFCMWlaOWxwZjN5emJOYkdVZDhKYzhIVWpMQ3hVeTcwZVl1ZzRJdHNzV2JEcWVtSl8taU9pdE9iNnpOcHozWmo3Z3dnV3F1NG1jOFBCZ0ZoQlpJV1A2OS1FYnpjUEhjRTU0UmhVeEY5d0E4N3ozSk9ldUQyVU43LVBldVFWTWRCa29DSUdiZkVqbEtTMVV2U0ZCUlhJaHl2MXpVNlRzcVRybEpfV1hBNjQ4SzE?oc=5",
-     "fecha": "26/11 20:40"
-    },
-    {
-     "titulo": "Binance Restores Withdrawals After a $6.3 Billion Hack Hit Its Safety Fund",
-     "fuente": "Startup Fortune",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTk5mcV9VVC1HUE40UnFVUjgzRUtydHlNaGhQbV9FYTM5cHhqTTNqeFhtbFVtcVZOOV9LNGFHVGQ3aENsZ0dPblhHRFdTc3Jvd2hOUUJZWktXbTdod05xVUZUZm1OSnp1U21reTk2NFp3d21kVDRaRXFTSUc3U0hKTmdzZTJSbDJHbEtQRDRpRWxxaTRPaWtHNFhYSENwMFJPM0E?oc=5",
-     "fecha": "26/11 22:10"
-    },
-    {
-     "titulo": "Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack",
-     "fuente": "CoinDesk",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMWJEQmVLZ1AwWHRLQldDZlBSZUlULUpjV2lubmltWHc1WlZ3dnQzUnRUSzhMemh5OGkzckF5bzRIUXMyOXNhM3VoaFVkUHF5SXRiYlNTaWdaRXpKcGdrQ2lwbFA5LXRLT2VUOWhXcFYxcXQ5a0RDVzRoQ0RmQzgxSTlBa2xTNC1adi1zdEdBMFpJdlZ4RVhoekVxak5PTThTdmNUUUhkLUI4V2F2andyYVpFRjg1ZEhBSXctSVQ3alJKQnRmU0R6Zw?oc=5",
-     "fecha": "26/11 22:45"
-    },
-    {
-     "titulo": "Binance Lifts Withdrawal Suspension a Month After $6.3B Hack",
-     "fuente": "The Crypto Times",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVTdnMHRUSU1nbVlxNlRIbS1Vdmt5LWRvUERBbFI4VEJrVkJIU2JnLXU1ZDNwQVlHMHRDc2MxLU9xa0p2RFdhRXY0UEdVTW1HTVVwcEFzR3VUQkxXbXlmUlI0aXBrZHRjVDhPdEpHWTByNDhGeXRpYVY1cXhUUjM1d1l1ay0xLXRMMkdCUUdUTjlLc3VmRmFIbVU1XzB1Yzg?oc=5",
-     "fecha": "26/11 23:30"
-    },
-    {
-     "titulo": "Binance reopens withdrawals after $6.3 billion hack, lifting related curbs",
-     "fuente": "The Cryptonomist",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uMDVBYVRVN0dqQWM5eHB1LW90ZTUxSkxuQmVTUlRyZ3daWC13SmdUWDVGcjdDeFdZV1g3ZGtoTGZ6TFpIZnNhbjlKNlZkZnF0anVzTjExcEtvb2l4U2hmVUwtN3VhT3R1Yk82UElpbDFlaUQxLWpV?oc=5",
-     "fecha": "27/11 01:50"
-    },
-    {
-     "titulo": "Binance: 'Withdrawal Recovery Work' Complete After $6.3 Billion Crypto Heist",
-     "fuente": "Newsmax",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN0FxUjBxd01Fek1vVTRKVUlBc1lUcDJueHNJelljT3AxRnF3TE5QNFFGYjNRWWtfbWE4cGU4SUJlc3VfZ0pvWTN4WVVZZWpyU2s5dFEwcmNtZE55LWVkbTVGaXZYaWRsT2tfSkMwa2w2SkFfU3lqdkdpME0zcnV0SnNkbkNqN1JfRndPaGVPNnk5dlBu?oc=5",
-     "fecha": "27/11 06:03"
-    }
-   ]
-  },
-  {
-   "titulo": "OpenAI Countersues Apple Over Trade Secret Theft",
-   "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · OpenAI, Apple",
-   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 11.89,
-   "oficial": false,
-   "estado": "Sigue",
-   "desde": "2026-11-27",
-   "fuentes": [
-    "24/7 Wall St.",
-    "BeInCrypto",
+    "Barchart.com",
+    "BigGo Finance",
+    "CEO Economy",
     "Crypto Briefing",
-    "Demokratis.co.id",
-    "Inshorts",
-    "Investing.com",
-    "JournalArta",
-    "Pluang",
-    "PrimeXBT",
-    "Seeking Alpha",
-    "Stocktwits",
-    "Türkiye Today",
+    "London School of Business and Research (LSBR)",
+    "TIKR.com",
+    "The Globe and Mail",
+    "The Motley Fool",
     "Yahoo Finance",
-    "marketscreener.com"
+    "Yahoo! Finance Canada"
    ],
    "formatos": [
     "Largo"
    ],
    "notas": [
     {
-     "titulo": "OpenAI countersues Apple for stealing trade secrets, FT reports",
-     "fuente": "marketscreener.com",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZXlqWk1SUWNacnBkYWhHekVZcE9Hek1YakpFV19wNmRhSFR5ZlM2WFBHMUhKWmJIV2tQNGJXWkc3d0pQY09seVhkcUF4STFfN2ZZSVZJQXl6MjZDX2VNZUVtZldoakJ1S2w3ejNOTjViSi1xMWdMSWVJYzhJcmJxc2hXUEFmRG52NnNXUllhMEwyZFh5U3AwWnUyTHljVzNodWJKV3RwQXBIS0M3UUlaZ2YyWlVLdw?oc=5",
-     "fecha": "27/11 12:28"
-    },
-    {
-     "titulo": "OpenAI files countersuit against Apple for stealing trade secrets: FT",
-     "fuente": "Crypto Briefing",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRXFwVEdROWtQTng3a3NmV2pHUnVRUFh2V0RpOURzSmUzOUlFTGlTcEhLSnQ2NmVXU3hySkZyQ3dqeVNDaWFUalY2V0ZXMnR2am5FQ1FKaGVNSG5CaFBFNndrTElLMHhiQklqR2NaVXk2djJ6RGwtcWV5TEFyakZSeThrTFk3dHpMelk1amxNSW1mY2dVc0drRE1EcTk?oc=5",
-     "fecha": "27/11 12:33"
-    },
-    {
-     "titulo": "OpenAI countersues Apple, alleging stolen trade secrets and pressure on suppliers",
-     "fuente": "PrimeXBT",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWjYzZEpkeTdpRDJTWWEzVy1iWndjMlcwWmtGNUh1MXBwVGlkM3pHSzE3NUZNNDlHcVJ5a3hqX0FaZ2htdXVtRG0zazR3ejhKMUVSMmwyV200am8xdkdCTHdrSDgwdUxlRHBYX1J2WjNaMkRsX0RQQ25HR0ZmSXdQQXVKa3lHWEViZlpKeXFJbDdlbjRPQW9hNnM5dDVwVE56Q2drNHpvQ1NfN28?oc=5",
-     "fecha": "27/11 13:02"
-    },
-    {
-     "titulo": "Apple faces countersuit from OpenAI for stealing trade secrets - FT",
-     "fuente": "Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTkFuYW5TV1lVWGk0RWIzRGlfbV8xUmpNbnoxWVJxeGNjbHNFcjRNQ05wSnR5WEpCNTYxQTE5YS1NcnJoNkdCX0pHc3Z4RlpSblNHd2lQS0M2XzIwVERKX2VVdGhhSjBscnljWHRfWURBVFdEVDNPOTd2dzRfb2xLd1JKSnA1bmtWX3hjSnR0VmpLaUFHTTlhWFM3YmkxR1h1cHNVQW9Nc18?oc=5",
-     "fecha": "27/11 13:24"
-    },
-    {
-     "titulo": "OpenAI countersues Apple in ongoing trade secrets fight",
+     "titulo": "Nvidia Stock Is Still Down 38% From Its Peak Despite Jensen Huang's Return. History Suggests a $10,000 Investment Today Will Be Worth This Much by Year-End 2027.",
      "fuente": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUnJIMmV1bHk0aWIzbnJDVmhZYjNOLUVtYjNQWmV2RWdoME9xSlg0VGV5ZHlfd3h0b2x1UkNpdTRfMGpXTFNicXN1Y0x3b3l1OS1vajVsNVNEN0hIQy1sRHlnVWptSzJUQklnUDE4YmlySloxc0cwbWRTdGVxbGpUb01mREc2WURGMk5jME1Ua2ZzaEdiUnVNN0FQX0RuYVJLSUVvWQ?oc=5",
-     "fecha": "27/11 13:58"
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNnEzWGU3QU5uZ0ZucElnUVlLU20xX1FjRVFQV3FNaHJ4MnYxVmZnbGc0dWx5MjFaOVNrVmplTTJqUHhjU0Z1OWRGcEItRzJaRW5HcTUtRmI0ZTVUM0s4WUNFRFRwakdOSjdkY19YM210N3pPVTZHdnNNV3k0TEUtNExMRlE4enF2am5FTjZjMXM3OTVuRHc?oc=5",
+     "fecha": "27/11 19:11"
     },
     {
-     "titulo": "OpenAI Reportedly Fires Back At Apple Over Trade Secrets And Hardware Suppliers",
-     "fuente": "Stocktwits",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU3NxUEctZ083eTl4b1p4RzJzcEJteThUZWtFVXBDaXNOcFNxd25veGE3Nlk1bVdvMEVEbG9tVXI1cVpnWWtTVk5HeFV4YXctdDRreTlpd0NGQVgzWF9LMUJtRHNSWGpTOEFwRnRqQVJGUkpScmR0Rm9YM2xDSGZxQ2JaRms4MEx3c185aTZMR1hfeHBBQkdRSmpwSDM3WU9UbnlnWFNnVTVhNkFaWHNDa3dwYVZsc0k2bHlnejliLXFybmFGRHpvRlN4TWdiN2RZME9MWnJxTzNFVXBK?oc=5",
-     "fecha": "27/11 14:17"
+     "titulo": "Nvidia Faces Yet Another Risk. Here's What It Means for Investors.",
+     "fuente": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmx2cGZGQ3lXY0M5UlJ5RE9SX21aNWRzNmluT0ppYVpYTFBGbFpXNEZJcndBZ0trandfRmZaRXdySHlmZjBrVmlCamRKOUlVVGl3R3J0TGdmX0U4RnpfVXNDNmJVVUtBbW5Ral9ROFhmYlc5bDVJYnZCQlppcTdHTGJ4RUp2WWdkRDVCMXYtYUw4RVVteVZfUGJPenpzOTVYWF8yQVh0RHd5VXc?oc=5",
+     "fecha": "28/11 06:05"
     },
     {
-     "titulo": "OpenAI Accuses Apple of Stealing Secrets, and Wall Street Barely Flinched",
-     "fuente": "BeInCrypto",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90aDBwZnUySHExdUVGZjdHeVNzbHFUQUZGMnFBbnEyVHZVVlV5eXdWWXVBaGhyOERLNV9OMHJGbnhhZTI4aDZOa3pGNXR6X3JvcUhPVHlLdFpHejdyN0NDLWhYUFlWQ2dfZ1ExMFYtUEs?oc=5",
-     "fecha": "27/11 15:00"
-    },
-    {
-     "titulo": "OpenAI countersues Apple over allegations of stealing trade secrets",
+     "titulo": "What Nvidia Investors Should Watch During Jensen Huang's Senate Hearing",
      "fuente": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT0x6RlgzUGxMTlYxcm1MZ0N5VVE0bmFiU3lRVWdVUnMxSjY1WjNiNU05NG1kUy1acjBZMEhtY0NseGp0dFdqbUFtaGRza25xendtZ0NHNFhfcmhEVGtfblRpVDlVallaNmF5ZWRNTDVlVXBjVmx3UDk0WUdfbDZUcTRPSTN4WW1fYUxxeXlPMWJDMGxPYlJlaDMwVzlHMjF3MWdaRUtsSks?oc=5",
-     "fecha": "27/11 15:18"
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ3A3MVl0RnBiRUxWWTlBQWI2eUN6bEkySDNuUHBmenQzalB2T2dNSW5IUHdOajd6STdyXzBTOHgySXlqandFbVJtSC02OC1kOUhvUFFsZ0JaMUJ5WEFRUHlTdEF4WlJULWxsUG1jblpBNTZVdUpmamF0YVEzQkMzNzBLTlZRVS1Menh5ZzBYRFBwc2tZV1pyN3M1VGhwSmhXYnc4?oc=5",
+     "fecha": "28/11 10:55"
+    },
+    {
+     "titulo": "Jensen Huang's Return as CEO Doesn't Fix All of Nvidia's Problems, but It Gives It a Fighting Chance",
+     "fuente": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT00wUktQcFRZX092UjhTdU8tVGlOTkFqSXRzZnNGU29qVWFXSGV1OUlfVjJPZ1NJS0RtUU9PV0l3VVJnVkVma3FBd2Z3SWRsY1l2ckgwdU1MQmhLWmNzenFvNUVSX21qV2FZV2l6YjFoVEtsZThtUTdWMi1mWEpwNURoV3JISHVZcFJMNXNrMUo2cUtfMTZ0el93Z0w?oc=5",
+     "fecha": "28/11 12:31"
+    },
+    {
+     "titulo": "Jensen Huang Is Back as Nvidia CEO. His $500 Billion AI Financing Plan Still Hasn’t Deployed a Single Dollar. What It Means for NVDA Stock.",
+     "fuente": "Barchart.com",
+     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPVjhFV25qTkx1YnVKRXoxY0lKZkNWZWhtd3JUZ3VnRUlsZkNiNkpIOThmVFVqbnBjczgxVnY3TnQ2Z0FRcWMtRUQ2LTE2X0hnaXZVcHBVMm9mU0lyZEhMMV9KaDRCNnhYSEtVWkxQQ21vaGVtYVVHbFAyQTB5YklzbnA0eTJ4eWotSUJnaFZYTnVDN1lQUDVleWVSRjFnMjRfbnZjVHFmckZ5LUpIU25LUmFPQUhxOF9SbFN3cVdRMnAwbTNWUUI1RFlpZjVCQkFwWXRlTlZWUW1GS04wMGJNR2h4MVBuTWg0NzFKYkRCcXN3UTZMYmRWUUpFYmpWRDdLVlFIazQyaVdjUQ?oc=5",
+     "fecha": "28/11 13:55"
+    },
+    {
+     "titulo": "Qualcomm and Nvidia Soar 20% in a Week as Chips Rebound. Qualcomm Just Set CEO Award Hurdles Up to $500",
+     "fuente": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeDB4dXZVd05ZNnlOaE42VUk3ai1zVklvNnpuODZYYVVxUklYUk9pcWFTMjljZTFncUVISzBIM0V4ay1ldXUxZXotR2dsSW5najRja2xKTUE1cFNNakFVN3o1Ul9CY2RjZmpJQXpPb1FYaE01SU1FdWtyMWdTR3Mzb2xxN2x4TXBSbXFvZkktbTFNREM0TDZRYW9FaEsxNjJvdGVrR09LbG42cmsyX2VTOWpLaHNIYTR4LWNzS1Q0MTc4eUE4WHd1STdvbFBVYjZ2TjVsNkV2NUhIUQ?oc=5",
+     "fecha": "28/11 18:51"
+    },
+    {
+     "titulo": "Stock Splits Calendar for:",
+     "fuente": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTVV3V2xCTXR4NUJoZWVzcFJsMVRhWkNjSGlNeERpY2w4bEtWRUQwRWdVRWVtazB6M3F5Vi1KQnhyQlE4dGZEYjZrVjZGNzlnRzZrUkVMdTFRNE1OdUlhajNONGhETGZ4cHJUSUlsdV9waFJHb1M2ckxhSU5YT1BDYWU4U2J5Ung4QklWNE5heDVQcEk?oc=5",
+     "fecha": "28/11 21:43"
+    },
+    {
+     "titulo": "NVIDIA Soars 20% in a Week on Jensen Huang’s Return: “I Can’t Wait to Get Back to Work”",
+     "fuente": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYWRRRGJ5S191RGZqTUdhdDVuOEt5akVycmhmRnpKMmhQQmg0YXZzbjZMRGRvWnBSYXFYUHVsN0xfOG1SM2Q1aHIyR3Fld0YtdzZCVGR3M0Q1VnVhY0lxR19lVFRzRHVRdnJ1aTdKYXQ4bjBHcTc4ZWpGLUhjbFU2czFmUGZDaG01cktOclMxR096VkFLUGc0cmxNVkJPNkw4NnQzT05lQmxwSlpMRXR3?oc=5",
+     "fecha": "28/11 23:26"
     }
    ]
   },
   {
-   "titulo": "Meta Platforms, Inc. $META Stock Purchased by Waterloo Capital L.P.",
-   "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · Anthropic, Tesla, Meta",
-   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 11.53,
+   "titulo": "Precio del dólar hoy domingo 29 de noviembre de 2026 | Tipo de cambio contra el peso mexicano",
+   "tema": "peso",
+   "tema_nombre": "Peso y dólar",
+   "angulo": "¿Qué significa para quien gana, gasta o recibe en dólares?",
+   "puntos": 12.92,
    "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
+   "estado": "Sigue",
+   "desde": "2026-11-24",
    "fuentes": [
-    "Benzinga",
-    "Coinpedia",
-    "Investing.com",
-    "JournalArta",
-    "MarketBeat",
-    "Moomoo",
-    "Pluang",
-    "Quiver Quantitative",
-    "TradingKey"
+    "Azteca Chiapas",
+    "Azteca Veracruz",
+    "Clarin.com",
+    "ContraRéplica",
+    "Cripto247",
+    "Diario del Yaqui",
+    "EL CEO",
+    "El Congresista",
+    "El Informador",
+    "El Mañana de Nuevo Laredo",
+    "Facebook",
+    "Heraldo Binario",
+    "Imagen del Golfo",
+    "Infobae",
+    "MARCA",
+    "Mi bolsillo",
+    "Periódico Zócalo",
+    "Quintana Roo Hoy",
+    "TV Azteca",
+    "TV Azteca Jalisco",
+    "Vietnam.vn"
    ],
    "formatos": [
-    "Largo"
-   ],
-   "notas": [
-    {
-     "titulo": "Meta Platforms, Inc. $META Stock: Dodge & Cox Increases Stake",
-     "fuente": "MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORU9UdjJtOTZ0ZngxUk9EYnlHN3NFSGhpTS1TakRqdDNoWUo4bk9ENElYRGN3T3h1SEdvQ0QteWx2dTNtS1Z2bDk3amN3V1R0Snc2Umd1NkNtLXpYaEM3U2JKRjFYdTlkZGtCbGZ2WE83Z1ozbEprbExGazlBZl9KYVZ0WjVjRHlsdExSZk5yaDhQVFh2eU5kN19hcmlOU2lQSjVHaXpGek5ob21BYXFSb05peUlUREk?oc=5",
-     "fecha": "27/11 03:51"
-    },
-    {
-     "titulo": "Tesla Stock Premarket Today: TSLA Rises 2% Ahead Of Black Friday Half-Day",
-     "fuente": "Coinpedia",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUVBtRVVLZVF1UHcwbWZwUV8ydlJYZFk5X0tDSkhKRGdyLVFha1EzOFI1ZVJsUzhoY0NXRTU5R1ZNaTJ5T1Z0N0NjMnVMNzlGblcyRXQ4aG1nQTB0N2VaTzVESEhhWnViYXhtenV1T0c3a2pqWGxKdnd0T0h5UjIwRjF5Qk51YjZVNnV6NDV2SFVMay15aU0yOE5SNXNFaGRJU0F4cjFVbll3LTA1d2xoQdIBtgFBVV95cUxOOWNIVDhfQ2Y2UjR6clpLSTBpTU42cnRXaW1hZXQyVGZMUGpGOVBCNW5GNVBLVDlpamJzQXFEOXJQQWhNUUZuVm9ULWNoeVBlYW5aaGVsdWhHdC1kN2dwMUh2bldVbm9hQm56Qm5yTHNTNHYtbmZjR0xVLUxBZzZZSElDcWFvMDVlNGMtVm5JNHc1bFd5TDVMVzFzekhQUmhEVWxMbFhfdnEwQWlZQU5vUDc4SXZrUQ?oc=5",
-     "fecha": "27/11 05:44"
-    },
-    {
-     "titulo": "Meta Platforms plans a 2-for-1 stock split and aims to join the $3 trillion market cap club soon.",
-     "fuente": "Pluang",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSFBobDQxb19aY091ZWRKQW1TMXhnVEM0TDhHRHVhTzNLekpkLXVBbEt0QjNxTXYtVy0wZU51cTlXVXNaMFIwRV9mN3Z3em9INFNrZ1lWTnM4OXRsZmE2OEVibWc1SzV3LVVJckJUN1BRN2E1WkM0YURLWDdtOE1PaGUxT01iWkVOMDgtMFJFS3h0WWk1RzYyVXc4NTU5ZU5tU29N?oc=5",
-     "fecha": "27/11 07:05"
-    },
-    {
-     "titulo": "Meta Platforms (META) Stock: $609.89, Up 3.40% Nov 25",
-     "fuente": "JournalArta",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYzFFQ2Y4MEM2WXVBNkpqRzNnTWtVOURvSHN3TUhZN2pHSVhBZi1icFN4Q092RlJYRmpFNjY3WUE5eVQ1bjI2aWJNbzMzZ3A0UHI1NEVReDNxbVg4dVNVSzU3YjdGY3VzU1hFTERsVGpoelowalI5Z21zektVS3hzck1zaTFKOGM0dzBjTmJad0lna2RtcmI3RlVMaHN1cGlRZlVoNFhnWHh4Nl9WMGpVNVJITkxoZUdjcHJv?oc=5",
-     "fecha": "27/11 07:37"
-    },
-    {
-     "titulo": "Why is Anthropic stock climbing today?",
-     "fuente": "Investing.com",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMTQ1UENhLUJtYW1Xdm5pWWc1dTVrLXZqRDVJOGd0SFV1dldZTVZsWll5blZIeTJ5anVTT2hhX0FzNVpMeEtQNEZTRGlmbGFrcTZWYWN2aDZSclJuYk9NbFNpN3J6UUdJTEJnZlQ1NUtjRGtWc1FYbTBKSU5ZMjR5b1gxdmwwbEpzdWZiamZCNURWdzBfdEN1cnRwUlMtSl8t?oc=5",
-     "fecha": "27/11 09:02"
-    },
-    {
-     "titulo": "Why is Tesla stock climbing today?",
-     "fuente": "Investing.com",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZjRCQ1RTX1RyQ1hQV3FmRExYYnlyVHpaT3ZRazJQeGwxZ2pMZF9lWkNkSExhYmZCRHhvMEREUXdZQjBPejlEdnNBQ092ZEhTRzZvUXRIUm05RWx6VTdjTEFKRUJCem43RG5KejlQMDl2b1lJY3VTSUZTX1JYOVRmSWpnUDBMMWxyYThZS2NjdTFPMFVqMEw1a0VxMA?oc=5",
-     "fecha": "27/11 09:22"
-    },
-    {
-     "titulo": "Why MercadoLibre (MELI) Stock Is Up Today",
-     "fuente": "Quiver Quantitative",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUGltNUs1THgtODdEc1dHRXQ3andJWGFEOHJrQkxpTzdJWkxsUHhhOG5lenRha1FsRmwxSWRRVkxyZTRDa25PdS1KMG5YUjFRSWFxbVFHMENmWWw0QVp5UE84RTZIZWZRRzI2SlF0cTZDQUprUEdUdmlGSzlVN0JTS2NTckI?oc=5",
-     "fecha": "27/11 09:31"
-    },
-    {
-     "titulo": "Meta Stock Climbs: What's Going On? - Meta Platforms (NASDAQ:META)",
-     "fuente": "Benzinga",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbjFJTkRlT3l6WjFMc3hyNWNISGpoemg3S0FROWtKRnU3ck5YY2hTSzRQdnVVTnpabVR4M3d4NEdoVXMtdmdJU0ZkYk45cVBKdjNfSkpXX3VFQjhiZ3dtNVFYOVBtS2xJWFk4OHNxaXNnUWx5Vnh6WVZCUkhnSUx1eWo2UVJjdlMzR2d1R1pmRVJvM0tCNnJ0ZA?oc=5",
-     "fecha": "27/11 09:39"
-    }
-   ]
-  },
-  {
-   "titulo": "Gasolina habría costado 30 pesos por litro sin Dos Bocas y Deer Park: Sheinbaum",
-   "tema": "inflacion",
-   "tema_nombre": "Inflación y precios",
-   "angulo": "¿Cuánto vale menos tu quincena? Cuéntalo con un producto concreto.",
-   "puntos": 11.43,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "Proceso",
-    "Sin Embargo",
-    "Tabasco HOY",
-    "xeu.mx"
-   ],
-   "formatos": [
-    "Largo",
     "Short"
    ],
    "notas": [
     {
-     "titulo": "Sin Dos Bocas y Deer Park, México habría resentido más la guerra en Irán: Sheinbaum",
-     "fuente": "Sin Embargo",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGREblVUdkVsazRRd2pjREt0VTcxaFRBaXd1cGt3MS1LWldUOGpsSzQ3V1JBcGZhNnEzREt3cU1sVnF6STgyeFJlcWlsTUVnZ0FaOFlybFN1OFNVcENTRTQ0MnBOaEFPaXhLRXNicGpOSFZTZ1IxMktTbDFLdUsyb0tUX2pnRUROZU1JbHFNNjM2Vk1QVDNLOXlpX05wa2R4M0lzVTdIQjVyQWFiQTRHcjBJYmZyNU0?oc=5",
-     "fecha": "27/11 18:53"
+     "titulo": "Precio dólar: Peso cierra con ligera apreciación este viernes 27 de noviembre",
+     "fuente": "Heraldo Binario",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYnk0OU5tSER1N2xCRlRQdlZRZUZUbW5zdFN2azB1bElUUlM2R2cyNHlIdDBsZF82V2hSVXV6b0UzZ05QWXkwYm1jbEk1OENVY2laOHRPdjBaUlpFTW14Q2NLQktmNl83XzF4MUhZUTU2Y1Zlb01GTU5KVFo4akRpTlFnV1BiNDQwMlhCSWZoZ0YxOGlVc0tUVC12NG4wX3BIZTVXR1RuYjNFT3RORm01QThjRS1fUV9WbjZTLWlmUW9kdEZLNEVfby1xTU1obnhVQzBJbldnU1J2N1U?oc=5",
+     "fecha": "27/11 16:30"
     },
     {
-     "titulo": "Sin Dos Bocas y Deer Park, gasolina habría costado 30 pesos por litro: Sheinbaum",
-     "fuente": "Tabasco HOY",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGNtbUxJcERfNk5QUXZYM2E1aUF6cktacTFManFDT0RuLWFzb2lHcXZHVW13VkVYaWhzZ0Y3ZUp0QUdSQnRUeExubVY1TkxUb2ZlRFdMYVplakxtcFhYc29EalZYZ3h2S3NIeS1TUDlGY2RKQXp2c2hQYi0xYWNKVzZsTUNxbkNCcFQtVS03SWVEdktxRUZQRV9SeVZCU2Vld3c5Tk0waVR4dw?oc=5",
-     "fecha": "28/11 12:33"
+     "titulo": "Precio del dólar hoy 27 de noviembre de 2026: peso mexicano concreta su segunda semana al hilo con pérdidas",
+     "fuente": "EL CEO",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY0M2cHlZQlhnZFJnYnd4YVVTQk5KZ0RiYU9lRm5tbVRycklnd3NDNHpoUkM4aGliRW5ZckdGR2FnTUJnRXQtQ1JmemRCMHUyd2dxT3I5dWYxcjRfb2EyR2JJa2xOMVd6ZldaM1dKU1ZGVUhSNWM5dVE1bFFpSU52ZExvRnRJQWV0?oc=5",
+     "fecha": "27/11 17:07"
     },
     {
-     "titulo": "Sin refinerías de Deer Park y Dos Bocas, la gasolina habría llegado a 30 pesos, dice Sheinbaum",
-     "fuente": "Proceso",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaHp5UGw0VGVJdlN6LTI1MDllQnBTV1dnWmdkR28tVzVHTkF1NWNiOUYtNUF3bXdhSW1vNEJ5WlVTLXFMb2V1WFFiRVgwaU16X1JjWjFZT0piWlY2aWhETHZBUl9GSjlZbkp6cFRvZjBXS0wtR0YtTEUyRlEzVGVFM0dEd09TXzFHMlZoODRFeFJhdnZLRjNoT1hmTVYxT0lTX1hYNlQ5SmUtU1J3VEZScUl3ZWoxRzMxaU5NN1k2VQ?oc=5",
-     "fecha": "28/11 12:46"
+     "titulo": "Precio del dólar hoy 28 de noviembre de 2026: La divisa estadounidense avanza frente al peso mexicano",
+     "fuente": "Azteca Chiapas",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT1RzLVJjLWRxN0tyckZlQ2tHX01OU2ptelZxdC1zcVY4cm41THhIUC1pLUhVZ1JTTUR1TndLY3ZOY0pWci1iZmF1RWtFcXdOS21vNmRHNzVEWHFmcW9LU01jNjVZZUVJYmFsTW9VSHNjUldrZzA4Y1Y1TjJadHNobTQzSngzNnpWRms1cG9LbndUaHRhMmxjZHdKemdIOVFlcGI5eXZqQWx1XzQ4eVNtSXR5UGE5NWNBRnB4dy1n?oc=5",
+     "fecha": "28/11 00:05"
     },
     {
-     "titulo": "Gasolina habría costado 30 pesos por litro sin Dos Bocas y Deer Park: Sheinbaum",
-     "fuente": "xeu.mx",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObjZrNDNIbnlha1M4cFd6MGNnSzIyMWZuY29zOWlUVUkyTG5QUnhJcTdjV0JNSUJzMXloTV9vQVBWb25paXN3VDFDaDlDT1p1NkxFRkdPRnFhSmozdHpmbngzT2ZvVmZjejZZTkZQMlhNaDlYZ3hfckVkVzZFeUVXS0FVeGxMYXdzVG9nRlQyQzNZc2Q0c3BMMlVBeHVfcW1BeDg1Sm9aMGtmdFpUUlI0?oc=5",
-     "fecha": "28/11 13:28"
+     "titulo": "Precio de la gasolina en Nuevo León hoy viernes 27 de noviembre: ¿Cuánto cuesta el litro de Magna y Premium?",
+     "fuente": "Infobae",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMjZuTzdXMGlaNXhPSnFiekdBZjl6REo5dmZkNUlIbVBUVXFpdVl2NEZnNjNDMGxzZXJNU0pkOWYtWHJQUmZvdTZaelQtN0JteVJQWHA5VmxKNG0xVzNuZGY2RGduX0VwQVFJTS1fdkpXeHBZV2VDeUJkVzZPY0xVVG1taVktMDBLS3JjM0VpM3BjTElJb1FWelNrMmlvNU05bDlZWFROWXh3bUJpaXBkLUdJbUstVGlaVHpBdFZsbVBsU2tXel9BQU5kSmtndlhzbVc5SE9ueDNxalpqUkpsb0RR0gH8AUFVX3lxTE9haWs3TkpNLWxYTzBJNHJicms3SU4xV2VUakY2Z2RjUVBzNEtPX3hsVFR5RHdWRTZfeDAyLUlsdUlHRUp5RmRkcWJaZmdMMGl2enkteUtrMmFRZTF0TEMyZjdWRWVwS2NsSlVpbkNfSVE4eWpudlBWZ1FDZTdDM3p6Y1BicmZKRWRCTWF5SHRXUVFaVWtyeDJ0UVp5ZG5EeEdadDlkQ1habmRZbnNkdzFMa0JCQ0V3cFVOdkdlczJFNm5JVmNxOVQ1elJRUTJIbFQtUlg5OURRblMxYUlKVG4tYTN2VUh5amtxaTN5SnZUbFJ3WEp6UkJXdzZUMA?oc=5",
+     "fecha": "28/11 04:01"
+    },
+    {
+     "titulo": "Precios de la gasolina hoy en México: Litro de Magna, Premium y Diésel este viernes 27 de noviembre",
+     "fuente": "Infobae",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVWlEUUxIb1lxbWg2ZEdYeXFEdExPVjBGVVN3RktuSHM0dmJEY21uRnlOSU9taGVTZVVvcjl0bng2a3d1aDdNa1Bsd19xdGtkRDRya1FxWTZRR2JhYjZSQVlIVS1LYm5UZmNxTUxrUEl3dTJSV2ZEOHdYY1lyZ0c0ejJaT1BTT213Y1lOcUpENzBQVV9GSDNOZWpFVUFxSUgzVnQwUEUzcHBaVlNUNGJLQ1NXNDJqNmVlamtjNlA5eUFSZ1J0YzZCOVJSdFNiakdMUGtBSnJfONIB8gFBVV95cUxOV2RNM0RtX3loVEJOV0tSTTVpNF9ac3BzQW1SazhxMXpJS29JcHRNcHpwNDQ2N0hmbTNpTWxHRmhkVjdLQ0p0QmNiUmNRaUc5dUpSYldoM3ZpSlh1YU5xSWcwZGN0NjJ6WVZTZkk3Yk1tRFE4eGhIQWM2OElYb1ZUZTNRUUs5SjZ6MXFxSkxFaEh6eEJhMFJHdU92amlYTTg4V2JIeGE3TExMamdaYmpXRjc0aEFFTm53WmtlbXE3bnEzNUNGT0UxTS1zdUQ5emFBS04zOEdzZ01MOE94eElqSm9qaXhPa3FlMTVCaHVQMXhBZw?oc=5",
+     "fecha": "28/11 04:16"
+    },
+    {
+     "titulo": "Gasolina en Ciudad de México: precio de la Magna, Premium y Diésel este viernes 27 de noviembre",
+     "fuente": "Infobae",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb2E3M1NMMm82OVk5X2lqaHlKNGN6d3FnOTRxaWhXNXFLcF9GQVFnRnltMU9KRl9pcWlRdFR5SGl1SjVZaW9MdzlZRzVfaXR0NkVPM2k5VzlqLS1SUWJYNnlOQ3BZdkxVUm5RRG5HNXRXUkdXSDRtU21UREVUMlJlZG9RQjNXS0V6QVFvMW5DakpONFJmM2RHZ0Z0c1lZRHo0RS1wUG93WEhubUdLeURXZFNYV2ltVkhkUkh6VlBpMDNMRVphb09xcm9XNDVIa3Bfd3fSAewBQVVfeXFMTzB5NTBoenBrM3U2ZHB5YWlxVlB1OEY1WFJUc3BVNXFMUnhEQWw3X1VDY3E2ZUdUaEk3b3c3SXh0VjF3WkJWX1JmR0lxY3RpdkxQMUdHNEdlTUtkMXJHS25OaFRYdkRzN1pqNUJUSFZxbHQ2Ym9neG1WUFgtdUxacVBudkhEWC1pcnNfVFFhY1JSbllEcVVscXkzSzJUOGg4X2tDZUp3cjlKUnpfaFVmWHJiWDkxWXgzV0VkLTJfTjNXWnk2eG9vdUpzQnJyQUNYZlV2RkRmQXpyd0dFdWZndmlTWXRCVGFuRFI1eko?oc=5",
+     "fecha": "28/11 04:16"
+    },
+    {
+     "titulo": "¿Cuál es el precio de la gasolina hoy viernes 27 de noviembre en Jalisco?",
+     "fuente": "Infobae",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUtJT3pabkowRHp5NmdXMm9Ha2ZoTGxaSktaWUYycEp5NnZCWE9FbUctbmNoQ2VZQnB1VXdmR0xONkRjVE40UTM0c1NxMUFxY19ScmQtRzcwNklTenFuYWNra2JNTERHbk1ONTZ0X2V1Ui1LUGRHUWNLa1pzdWE2dG9sTnhLcnNOMjVwUnIwa0pwS1R2aWcySWExdlRnWFR1M0ZnYjYxYVRBMFpPWE5uV3R4QnbSAc8BQVVfeXFMTTV0a2pSSFVkMzBiNkxiNGtxZE5TQ3RPQTBaeEppeEExam4zNFNtdG1XX2tQNUFCeUwyUkh4SmZqeWpIRC10a296QjluaUJRTnFGRUF6NEdRZHJVQkIwc2E3TUVLdGVBRXZSMm5nLU1SSTJncGZZWkt6Y0lLcm1sRVhMbzVlbWtSdl9vWXBiWDdRbmZYanFSd2ZOQVpyUkg5T3ltV3I3NVoxbWp1UUNWLVJxS0JvVGhIZzZyNHczanZJOU9kdDNFb25uR3ZTSzZB?oc=5",
+     "fecha": "28/11 04:16"
+    },
+    {
+     "titulo": "Ethereum hoy: cotización y precio del ETH este sábado 28 de noviembre de 2026",
+     "fuente": "Clarin.com",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPajhDeEJzd2h4Z2EzWUgtUWc0UTgtekRQbFlONG4zeVNjLWlqeHNfMlRhdnJ0c090T05jc0MxQjJLWUZYb1lmLWpEZ0pSTnNrXy1EMlc4UlBjMGc0Yk1TVVNWNnQ4SjlSNklJeERNSzNDMzZJNS1YZXFjY3c5UjlyUUdDZEJCcUZ3R1RreGtnbmtoNnNrd1UzTWQwc3F1MmY2RFFwTERZV3F4WXpVcFYxMXdzYWVqTS1MSmVaVnFiQ3NTOTZF0gHKAUFVX3lxTE1jVVE4S2pmdTZQSUZFbWtwdElyUHIzYlNzelU0ZGxTQmdjdElGN0ZwSTliZWJJOVNacV9DTFVSTEJUZEpoMS1ncTJWbEtra2ZDWHJsanZtRFBGNEZwbTFlWE5nUzBnb2I3X0c1bUUwRzY4Mm5BdFpkenBLak5GWldNUkZFZTF5NlRtZUF5Uzdocm1wRWJQNnNJeGdySjNwcTJWQUpfUlJvYzhKdGRJRlZhMlJGekdqbnZPSklVcmZUYUZHVlQxa09NZmc?oc=5",
+     "fecha": "28/11 04:30"
     }
    ]
   },
   {
-   "titulo": "India's SEBI Floats Dedicated Exchange to Trade Pre-IPO Shares",
+   "titulo": "India markets regulator considering platform for trading pre-IPO shares",
    "tema": "bolsa",
    "tema_nombre": "Bolsa y empresas",
    "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 11.41,
+   "puntos": 12.89,
    "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
+   "estado": "Sigue",
+   "desde": "2026-11-28",
    "fuentes": [
-    "BigGo Finance",
-    "Bloomberg.com",
+    "Bloomberg",
+    "Borneo Bulletin",
     "Briefs Finance",
+    "BusinessLine",
     "Digg",
     "Investing.com",
-    "Moneycontrol.com"
+    "Kotak Neo",
+    "The Business Times",
+    "TradingView",
+    "联合早报"
    ],
    "formatos": [
     "Largo"
@@ -969,15 +378,9 @@
    "notas": [
     {
      "titulo": "India’s SEBI Weighs Exchange Platform for Pre-IPO Shares",
-     "fuente": "Bloomberg.com",
+     "fuente": "Bloomberg",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVmgwX3RrNk9hZnY0VXVVN1lkRXk4akh2YVIybm02QzFiZWV6a3NHa1FrU181TW93X0pXcF94NzlFa1dKS3E0Qml5WG9CRmNSaERfWUxqY0dtSTNXaFJUaVY5NXZ6VnloX0F0cHFNVGt1ZTVhQkpzTUNnbWZKazRKZHIzTkwtcnI1VmEzamtydXgwSERUXzhqS1hqeDA1WlMyMkpfWndPRW9ENzQ?oc=5",
      "fecha": "28/11 05:56"
-    },
-    {
-     "titulo": "SEBI mulls separate pre-IPO exchange for companies planning to go public: Tuhin Kanta Pandey",
-     "fuente": "Moneycontrol.com",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTzhaUW5qcl9KNXdUQkZzdjlHWGN4V3JhV0ZhNk15WVBjMFJlQmhwZklfb1liU0xMWjJ5dDhNNzZKS3RYWVBDbnVSQkJqZjQ1czg5R1pSUDJhX3Nqb0tnZFRNM29XMEc4RDBuQS1GUHZqZURqQzZVcFhRVjlsTldzdmY5RUtqVGxuOTZwNWdzcWo5MHExa1BkSmQ3aTQ1SjJpd0pxdlVyQ25ja042VDJ2VGdfWkt6VUY3VUNOX1lraGRZZjdkZXJyUXRyY2NRTjl5YUpzTUYwcTI5T2c?oc=5",
-     "fecha": "28/11 00:49"
     },
     {
      "titulo": "SEBI weighs a pre-IPO trading platform, with a selective guest list",
@@ -986,7 +389,13 @@
      "fecha": "28/11 03:35"
     },
     {
-     "titulo": "SEBI Considers Exchange for Pre-IPO Shares",
+     "titulo": "India Weighs Pre-IPO Trading Platform to Curb Grey-Market Trading",
+     "fuente": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU2lZWmRsdG03MHpMYVNoaF9zM3libEpCdnFKcGc4Rk5IenJWalh1MktMaDB5YlpGM05MenAyM1RZZjlLeXFXWkxGWVl3dlNhUm5RcFd4R19ZRkEyaThiUDRUcm14VVh4WHhaWFg1OGxSYnpQWnliYXFTWUlXdTJXNnpjXzFjTkRUcFpRY291T2taUnZGQVJxRUVVUTFlMTBobXFsekdEWU1lZFdqQkc2ZnVmNC1PUkUxNXZvbEdhYnVVZ2k3SGx3?oc=5",
+     "fecha": "28/11 06:40"
+    },
+    {
+     "titulo": "SEBI Weighs Dedicated Trading Venue for pre-IPO Shares",
      "fuente": "Briefs Finance",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORE93dTFXbmdZdUo2RjhpczVTY1NHZER4MHZzWmU2MnFBZV8xY2Z0eXV2b05UNGRLSlhtYVl6NEwwSXFmRjZlLXZJT3ZuOUtudTk1akdNcGd3STUzMlJzc1FKUXJEVTEwZU5BS1R3RXJZNnlSdGxTYjFRVHFlakp1V3ZFYktNNDhmZEE?oc=5",
      "fecha": "28/11 07:15"
@@ -998,94 +407,41 @@
      "fecha": "28/11 07:32"
     },
     {
-     "titulo": "India's SEBI Floats Dedicated Exchange to Trade Pre-IPO Shares",
-     "fuente": "BigGo Finance",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FaXRESXVlWW83UXN1RmNmdVM0V0tIY2FQR3hFajBvRTk0amF5OWc3aFpSMFRIYWswMFlOWjJ2cHBOdXJYNWdORkEzRkF4bDFJcXZNU29sa3dMNGdPanRKUlJTeGhDb245U2tJNnV1UlJwSFE5a1E?oc=5",
-     "fecha": "28/11 07:55"
-    }
-   ]
-  },
-  {
-   "titulo": "Presume Sheinbaum récord histórico en refinación de crudo",
-   "tema": "inflacion",
-   "tema_nombre": "Inflación y precios",
-   "angulo": "¿Cuánto vale menos tu quincena? Cuéntalo con un producto concreto.",
-   "puntos": 11.24,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "El Diario de Chihuahua"
-   ],
-   "formatos": [
-    "Short"
-   ],
-   "notas": [
+     "titulo": "India’s markets regulator considering platform for trading pre-IPO shares",
+     "fuente": "The Business Times",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTEdNRXN5Sk1OcEsxU2tnZ0tvVlZIX1FGanNzUm1xUkkwUkU5ZUJTdERmR1E0SmJKMUs0dmhhTjAyWjJrQzF6eHM3RmxXMHJJTHJtdGJadVNENk5ZWUFuWHFEMVUyR2ktUzJHLUlnNTRmY3FNX1dDcmlqNEYwRDRWOGJfNFl1cnhHS3NidmRWRHRaYkx0UUNGb2l4ZFlwZ3d6NndrTm8xNG8yZ2F6N3kyeTJoLU9aRGwxTV83eHZ3YV9UbnJ6Y3VrVFJ3YU9WTHhCaXBDUm1VQWtLOFFSSXI1andmRzdhclNYNXRB?oc=5",
+     "fecha": "28/11 23:32"
+    },
     {
-     "titulo": "Presume Sheinbaum récord histórico en refinación de crudo",
-     "fuente": "El Diario de Chihuahua",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb2hHOG1qRUJUUWI5dHJ4LTVta3F5Vzl6YmdmazUxTUNRNWlJdXN1cWs3X3NELW41dFRXWXRGeDlzTGRBQWxHMVpXdW1QaDlHYW9CeDE2bXpOSGdXaVNMeXNZR2JVclR2UjFYbjduMXk3TTFtMnBJSklnR0puOFA0bFQtdU9xLXFvU2FON0ZLdzRhWVpQOHlGd1NWY1FzS2xMVGhtYWtpWUlPdXc0S2F6Uk5DTGJEN1ZIR296V2VCVlJNM1pYeWF3cdIByAFBVV95cUxPb2hHOG1qRUJUUWI5dHJ4LTVta3F5Vzl6YmdmazUxTUNRNWlJdXN1cWs3X3NELW41dFRXWXRGeDlzTGRBQWxHMVpXdW1QaDlHYW9CeDE2bXpOSGdXaVNMeXNZR2JVclR2UjFYbjduMXk3TTFtMnBJSklnR0puOFA0bFQtdU9xLXFvU2FON0ZLdzRhWVpQOHlGd1NWY1FzS2xMVGhtYWtpWUlPdXc0S2F6Uk5DTGJEN1ZIR296V2VCVlJNM1pYeWF3cQ?oc=5",
-     "fecha": "28/11 13:12"
+     "titulo": "SEBI Plans Separate Exchange for Pre-IPO Shares, as Indian Companies Raise ₹1.45 Lakh Crore Through 235 IPOs",
+     "fuente": "Kotak Neo",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSExKU19VRkNnWGtZRjFwSUQyLVRyXzVXcm5CZG9FUlF1RGpnN3lSUG1tVFIwcF9Rc3RoTnhOeEI1T2JoUW1PQy1vLXhCVFBJRGhDNGtYVVR4am9ObXVBNTIwSjhERE9Pa24yR1QzazdjeVJMOTJ1d2lfTk5jdW5SblFLamx4RlA2Um5XVm4xTUc1UE9vdzhCQXlTMDN3TDQyN1ZZ?oc=5",
+     "fecha": "29/11 00:27"
+    },
+    {
+     "titulo": "India considers pre-IPO share trading platform to strengthen market oversight",
+     "fuente": "联合早报",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTVR0TkJPMVdrT25zRjl0MWhoUkk0Nk5Xb2pwbFdRemtPamxIbmhMdWkzVjBkdTA4Y2NPN2M0Y1NSLTBPXzBaUEZJMXk2TFZKcXVUZThhQk1vLVp6aFA5VGU2YzRnZGVPYktzOXJ4LWZCTGFEN1pXa0I3UmtMVEoxNTRXRWZoTGswVTJhYUdDMFRnNHo2cjdUZ3JGNi1GZ1VxZUxGc2RaT0JmeWI2WXVoaDU3aXBYRndL?oc=5",
+     "fecha": "29/11 05:52"
     }
    ]
   },
   {
-   "titulo": "Anthropic debuta en bolsa con un 17% de subida y 1,76 billones de valoración: el nuevo precio del exit en IA",
+   "titulo": "Bitcoin vs Nvidia: $1,000 Invested 3 Years Ago, Which Is Worth More Now?",
    "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · Anthropic",
+   "tema_nombre": "Bolsa y empresas · Nvidia, Anthropic, Apple",
    "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 11.17,
+   "puntos": 12.59,
    "oficial": false,
    "estado": "Sigue",
-   "desde": "2026-11-24",
+   "desde": "2026-11-25",
    "fuentes": [
-    "Dolarhoy.com",
-    "El Economista",
-    "Merca2.es"
-   ],
-   "formatos": [
-    "Short"
-   ],
-   "notas": [
-    {
-     "titulo": "El precio de la IA: lo que revela la salida a Bolsa de Anthropic",
-     "fuente": "El Economista",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ05jZEI1ZXprMXNTWnlTeDlPNTZPODZMVWZGVlpjWlczYS03ZlZKaXNXN3lCWk1vOG1VdmduaWxrNUdYODZNclc5aWt4UXNIZ3F5Y2Izb0J4V3lNbldWbXRQcjF3aFQtY2RKcTJ2UGF3S0QyVnZKR0JYQ3R4M2JNQ09ZbndpSFdET1UxbWMzOFV1ZzduVVlhQTZTS09tWFlFWnfSAacBQVVfeXFMUEVUZHhGRE12R3gxUGV0ZkdsUEkwNzN3LXA1ZDY3N0Z5Q2NaX1ZzU1RaOUlSaThWUkRIbDE1RzBaYWFGRzRjaWNVQVk2SVpvZ3FnZXNWb3FLSWJUaHVndXZ3WjZzb3ktSFBnb2JsdlZmNFhHU2NoWWI2SGI4T0F3cmQ2RVJEQVRENVNvX2FUUm9Lb29iajFzWlBQcUo4MTlHUDRVTWtTRDQ?oc=5",
-     "fecha": "26/11 20:22"
-    },
-    {
-     "titulo": "Anthropic debutó en bolsa y sus acciones subieron 17%",
-     "fuente": "Dolarhoy.com",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeXVrc3EtWk0wTENlVkJ3U3NfQUR1WE5JZ0Ixc2ZMcVNLNE5lc0o3N2wySkxyNHhTNU1RdFNHM1pPUWotUXV5ZC1FTkVUN21oN2twTG9ZY1ByaUhUMnRDNlNKdHE2YnU5NnZOWUw3UUhZRlQ0NWdvbkJ3UHlXTGEySzByT3o5LXQtVTZkY2hvV3BpV3hNbXZXeUkxOXd2VXBHZmtvSzJGdGk4dldFbVVBNzZySVRJdEtXY2c2bA?oc=5",
-     "fecha": "27/11 08:00"
-    },
-    {
-     "titulo": "Anthropic debuta en bolsa con un 17% de subida y 1,76 billones de valoración: el nuevo precio del exit en IA",
-     "fuente": "Merca2.es",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tbUk4cWVvUDJIODhFc0I2X2xQbVZ0ZEZxZXZtQjdrTldLbmFZTUlaWHJ6WWpsS1dWRURlaDdRT3h0SkF4bi1vRjd5dDJUTVBaVTc2dlRLdkhLQVdMZVJ5bXprYjdLYmtqalBsbGpkbllGUQ?oc=5",
-     "fecha": "28/11 12:56"
-    }
-   ]
-  },
-  {
-   "titulo": "Aprueba Cabildo de Oaxaca Ley de Ingresos 2027 sin alza de impuestos",
-   "tema": "finanzas_publicas",
-   "tema_nombre": "Gobierno, impuestos y deuda",
-   "angulo": "¿De dónde sale y a dónde va el dinero? Divídelo por persona.",
-   "puntos": 11.06,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "Capital CDMX",
-    "El Congresista",
-    "El Diario de Sonora",
-    "HOY Tamaulipas",
-    "Los Noticieristas",
-    "Periódico Síntesis",
-    "Primera Línea",
-    "Quadratin Oaxaca",
-    "https://visionciudadana.com.mx/"
+    "24/7 Wall St.",
+    "AOL.com",
+    "The Globe and Mail",
+    "The Motley Fool",
+    "Yahoo Finance",
+    "Yahoo Finance UK"
    ],
    "formatos": [
     "Largo",
@@ -1093,167 +449,784 @@
    ],
    "notas": [
     {
-     "titulo": "Aprueba Cabildo de Nogales Ley de Ingresos 2027 sin nuevos impuestos",
-     "fuente": "El Diario de Sonora",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQmllQ2xWeXRmcW5ObmxMMDU2UjBGYUpMOFo2YXpxS3JsakJvMFNoVHIwSDlQWFFUdjVwdkRSeDlCOGlXTHdiR3lNRXREdTFMMDZoaFlULVY5bEZ3STdxQlR0SUhaMHhyVm00WkxtZUpCemREU2UzVFdUVmMxU3h6N0oyMGU2SHNhUTJ0OWRvY01rTUtNTE5VWExlVEN3YXQ5cTlhZDU1UTV3MDVBOUNuNjhGYjY?oc=5",
-     "fecha": "26/11 16:11"
+     "titulo": "A 60-Year-Old Who Bought 1,000 Micron Shares at $192 Just Watched Jim Cramer's Investing Club Call It 'Comically Cheap.' Here's What's Left of His $1 Million Gain",
+     "fuente": "24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOdkVzRlVONHRlRFg5aDV4S1BfV1MtZ1ZDcTRhc1ZyU0pVdHpjYkg0UWx0MzlDSnhkaW01aUxNZG1XSUc4QnF5MHc4YUw5bXpscExUUmZkMmlBVjdqTm9EajVsYlZiOVJ5QmwzS0d0OTlFQVh2VmtYeUN3RlZyQVRQNlVuTEVxeTNMWGdXSlE4MU1qclFpRW0xWHNaOVFUSWo1cEpLQ293SGhhOHU4OEVjTjNSbjRBbC02a1d6c0k5cVNicnRzWktRZGN1V05FYzloU1ZvNGhVc0tjWjhwc1QwT3JRbUxpc0xhSTNuUEdsa3RWMm5YUUMtT2RwSnlWNGNsenBzT0MxNjFFdHRyWU5UTHVrcGxjN2I4Y2NYSV9mamY5d2c?oc=5",
+     "fecha": "27/11 18:41"
     },
     {
-     "titulo": "Este sábado Congreso de Sinaloa recibirá la propuesta de Ley de Ingresos y Presupuesto de Egresos 2027 del Ejecutivo",
-     "fuente": "Los Noticieristas",
-     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWmIwemRXLXhfOTExNS1vQlNjb2kya2VQMzl1SmlkWjNYdElob0YtZWJWMERsalNVMGtXQXJTaXI3X3hRS1h4NFNoVjNjbkYxX3FKMVlFOTduOGhlMGFNcUh2VHE3V0lTdXl1Mmx5NTNqNHRLOTNuei1yclNSc1VYU1V4bW5tV1A3OXpWS2xBc3lqTXhqb0haQzRwa3FFOE5hUVkxZVM0bmlLUmNvbi1CcFd3bWxtazRKclRyMGRnZEc4VGdWZU00UUFsWGFLeVZha1Rvak1SVWstejh5SmxMaTVnUU5Teld2UGdkLTM1b0tCZm5DMmhTOUU5NWRDblU?oc=5",
-     "fecha": "26/11 16:32"
+     "titulo": "Here's What $1,000 Invested in Anthropic Could Be Worth by 2030",
+     "fuente": "AOL.com",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05WnptdlFjVnNMX1JJeTMwNmJBUUNWSXlRc1M3dWZRcVdPTm5PR0hIT0lUdm5DeHhuT2prLVcxOE9tVkl4cHJjSXBVRzQyTk1PVTRyR1VjWUlmU3FlTzJJemhDdVE5VmJybktVOVd2Q2JyUHhyNms1aHl5TGFFNk0?oc=5",
+     "fecha": "28/11 05:33"
     },
     {
-     "titulo": "LEY DE INGRESOS 2027 Y PRESUPUESTO DE EGRESOS, EN RUTA AL CONGRESO DEL ESTADO",
-     "fuente": "https://visionciudadana.com.mx/",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ0NTdFFRX2dTeUQyTk1ORHpNWmFBRGFLcjZfdWllbEtWM0wzcnBEemVRSHhwNWt3NmtXNlp6dG1ncm02Tm4wUmtSbFFlQnJJVnpvQ0pHQXZVUUE2bmxvT3lxY1N5S0FEQVRJQXNoSWl0dEJvTFBRcXBYbkgxTzVIOTJ5ZFUwbHBNU0Y1X0VDdlY2M1R2SkVReFBMbVpaRHRmcjZ4S29sRkFwT1Bw?oc=5",
-     "fecha": "26/11 16:58"
+     "titulo": "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
+     "fuente": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMUhrdzFJSzhvek9UQnBqaFl3QWJVWll4NU5HNm16SzE5d0xiUWV4ZTFzYU1kZXpyY3NfXzNCZGs4RFZwWktYSGpwdlNFYzJuZEFPbnY5QzFPZVd3d3l6d2FtWFYyTUZ1cWc4TlpqempUOFJJNU9pcGJKM1VKeXVxZWFIQTc0SmxCWXd5OU5TQWxxemRhcEtRTFBYRlpDUGswVHVUag?oc=5",
+     "fecha": "28/11 08:44"
     },
     {
-     "titulo": "Sin nuevos impuestos, pero con cobro a autos híbridos y eléctricos, aprueba Congreso Ley de Ingresos 2027",
-     "fuente": "Periódico Síntesis",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlbnBLSTBscjltbVdIWHBxek5uVGtDZzhRNHdyNTJ2T25yN1ZsMjFQRVYyWHZta2lieWRoV3lpMVYwY3RydE5jb1dJNVZ6RUpPLU9BT3BRM0EydXFvSUdDX3F3N01JSmFQakhJajB3?oc=5",
-     "fecha": "26/11 18:19"
+     "titulo": "Apple Just Closed at a Record High. The 700 Shares a 66-Year-Old Bought 10 Years Ago Are Now Worth $1 Million and Pay Him $252 a Month. Selling It All at Once Would Cost $183,000 in Federal Tax",
+     "fuente": "24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNZUhYU1NLdTJBRm1lOC1id1BnUE1zWlRsalB5RVBXS3Vacm1LV0Z5NGQyanZOQlJ6Z0laZGkycTNjSXBGMHk5aFpvOFNSRURKcFdBXzFJT3NyR0FGNEFJS0w5OTdoTTh6b1BVelFzOEYtZXVTd3Z6WnZJM0NXM2pKb181QjJrTmJ0QUVTY2FaTWZ4emJOMm5Sakxfei1ITVo4T2Z0QVNHc1E1bGpTRmZpOUNHSHFlMXZ2Z2xZN1FoMFl4T05SLWZkTEtDbk5Ma09RTUZkMzB6bG5JTXo3QVZWMmFQUDN4WDFfUTdETDhGNjRKTFJjaVBwbWhpUzItTmdJNUpkb1dxdktPX2tlUkxuWTdscGFfdThrTU1zUVo5dVVyS1B3SzZLMW1JTXZ4b01HRWtkN1Bwek9KSzYtaDFwcGRsQnNFSWNsOUxuQncwYzU?oc=5",
+     "fecha": "28/11 22:23"
     },
     {
-     "titulo": "Aprueba Cabildo de Madero presupuesto 2027 y beneficios para las familias",
-     "fuente": "HOY Tamaulipas",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM3RxZ1NvWU5lQWFNNkZNRGxKS0tlb2RUeV9wcFpKaXNKUHpqVmlOTnpaQ010RXF5NUxVeEE4S25sRWpmWmRKOExqbUpTd09oRFRISmJnWFo5aW9HakwtOG0wOXAxQkNmWkVwbWdOZGtPSjExX0hSd1RqcHdCcXAwTTZ4NC1BSmxneUx0bW9SZHcwYzduLTdJd3B6cTd4Xy1LUFptdURScmY2NXA1ek1zVGpEYXo5LTh1Q0M5MXl4VWRxN2tlVkdPZm5nN2U?oc=5",
-     "fecha": "26/11 22:08"
+     "titulo": "Prediction: This Is What Nvidia Will Be Worth in 2030",
+     "fuente": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHBCRzd4aFpVWEJHamdnZWlVRVc1aURLSU5CZzBWazVaLTNMeWF1WU9VZmZtVTdaN0xLazdmUTk2dDVPczQ1NTlycldka3kzV3pzdmNhMDNmeENoX3ByOFdkUzN5ektpd3pJMGJmcnRtRkROb1RMV1pQUF9kc1NoTGdvVE5EZEwwUkphZHZRT1VWWUx3VmVwbVJsMA?oc=5",
+     "fecha": "29/11 00:00"
     },
     {
-     "titulo": "Ciudad Madero aprueba presupuesto de 1,059 millones para 2027, enfocado en obras y apoyo a familias",
-     "fuente": "El Congresista",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xVzVYYU1PYXUwUjB0akd0MXdOdzQ1a1RGVC1GTlVIcDFNRm5YdnV6UHJlY2RuVGRXTHNPblhmXzB6TUVKRGtORzhTY1NkR2ZtdlRTdTFBX3pRSHN5YjlERkh0dlZDRV9xRGttMjdFN2lDYkVk?oc=5",
-     "fecha": "26/11 22:52"
+     "titulo": "See what £10,000 invested in Nvidia shares 10 years ago is worth after last week’s madness",
+     "fuente": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaS1JQ3JHc0wyZEhoQURkWXNnanZWQ3BSRmNuT3d0RkNVS2hSY0ppZU50eXpkMUhyN044WXRyWk5lYzJYT2ZwdThHMDNRUS00b1EzdG02Q093WXJ6bzNLZlBIZnZ6YndNMWdsNWJUWVltVXRaVUExYkhQZF9iRlBReQ?oc=5",
+     "fecha": "29/11 02:08"
     },
     {
-     "titulo": "Cabildo de Oaxaca de Juárez aprueba proyecto de Ley de Ingresos 2027 sin aumento de impuestos municipales",
-     "fuente": "Primera Línea",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUTNBdklvOW45R1BteC1wTG5Kam9Sbm1IQWlEMHZTWm95X2VKLTNyNVBMNk4wV0ZlSXdWQlFRbVpwUTA2UEVLSHpJZ3gyV0lYdUZLRjJWSG9Hc01tc0p5S1o5X0ctUlExb0RvZGUyeDh1S1lTbkpDQXY0MUJmYUJPdHJmZDlBVVV0bU4zODFpY2dWdkZGSTZ2UHRJR3ZaTC1MUU5ZdS1RZU44R0hRUWRwakl6bVJLTEt0Z3AySkZOWEJjdEpYMVZDX0tnUTNKRlFVYUFjRGJlQUZXTkJJSlE?oc=5",
-     "fecha": "27/11 19:18"
+     "titulo": "Prediction: Here's What $1,000 Invested in Nvidia Could Be Worth by 2030",
+     "fuente": "AOL.com",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFVfY0pJZmVPTFAwaXNZUlQzMUM4ellKX0kwN3U3WXhrbG41VUpmNjgwd2JmVnBmS250ZThvZ1JEdklQcjJ0bFNhZjM4NVRab1Y4NzZDajRJdFhQaWhRZXNXMkxCdlk2X01LSGl3cFVzNnZQdkdnY0FMRVpOSVBDcA?oc=5",
+     "fecha": "29/11 07:05"
     },
     {
-     "titulo": "Coyoacán aprueba proyecto de presupuesto de 3 mil 912 mdp para 2027",
-     "fuente": "Capital CDMX",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMjV3RnlaOENwenJaS3hwRFVvOGJQaVp3eG1tcFQ4dlJvb2p2aXhabUJ1WVhtZ3VWMWlMcXIwcVZnNXhuZ1QxcjJlUnZvYVViWHpVRHhENVdUTVk0TVZQang0SGtzX1lwNFBKYzhoV2VFWUxTVGU0VnZCTFBwOXhmUVBDV0MwRF91b2N3V3pwdWFyem02bnNCZA?oc=5",
-     "fecha": "28/11 12:03"
+     "titulo": "Nvidia Stock Fell Below $150 Again, Even With Jensen Huang Back. Is It a Bargain Buy?",
+     "fuente": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcEVaM1hEMDRrWXpxVUxZdzI1UHdHVTdUMHZlX0cxTnp4V2RYWlN5TWVVcEVCY0tTcDkwRnRMWGVHV3pnS1BvNEM2cVc3dXBveWVGSXJLenZnRUE0YVNnSThFYk5nS2w3a2ZNNFRKbXROSEgyM2NEY1pCdUg1SHoxWTJyem1Jc1RCXzFuSjNlM3RpM2hoeFQ1UTRtZmRSWDY5VE81dlZYTnFaNUlmVHgxQ2RYVkRyczZzYjdpRzVGSmlDLXZrN2c?oc=5",
+     "fecha": "29/11 07:42"
     }
    ]
   },
   {
-   "titulo": "Tesla Inc (TSLA) stock price, chart and posts",
+   "titulo": "Musk Says Google “Has Expressed Interest in Renting More Compute” From SpaceX. That’s Good News for SpaceX’s Biggest Business",
    "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · Apple, Tesla, Amazon, Meta, Femsa",
+   "tema_nombre": "Bolsa y empresas · Google",
    "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 10.95,
+   "puntos": 12.18,
    "oficial": false,
    "estado": "Nueva",
    "desde": null,
    "fuentes": [
-    "CNN",
-    "MarketBeat",
-    "Moomoo",
-    "TipRanks",
-    "X",
+    "Business Standard",
+    "Reuters",
+    "Seeking Alpha",
+    "TIKR.com",
     "Yahoo Finance",
-    "Yahoo! Finance Canada"
+    "شبكة تواصل الإخبارية"
    ],
    "formatos": [
     "Largo"
    ],
    "notas": [
     {
-     "titulo": "Tesla, Inc. $TSLA Position Increased by Apriem Advisors",
-     "fuente": "MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVUU4QmRCWkIzZUh5dmFyZjRtNXIxSVk5LXVQdGdiOXllWDBYeExzR0JDQUlkTG81cUoyWlBmRXB1aE1RMU1iUjd3QnZYdDhIUFdYNG1qckc1OHZoNy1zV1hqbXh4aU41dFRFUGY3cWg4SUNiTExWcnJlU1pOTm5DRklSTV9uMU1NMkIwOXFWSVdSaTYwc2tqRUhqbzNhVk0tX2p1dExsZVFsYndRSUNFNFk0NA?oc=5",
-     "fecha": "27/11 02:19"
+     "titulo": "Musk says Google is interested in renting more computing capacity from SpaceX",
+     "fuente": "Reuters",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYVpCZ09wSmxscjVrdGlzSlp3RkN6bXBWY1dmaTlWcUFMamp2MVVDLXRGSG5PakRfT1ZJYUI1dWVtbHlKZXVFMlZ0N3doYVBScXBObXVMeEEwTGxpdWVWWjhNN1hjZXUtZ01WdHBZOGpSZDh4bHFIUjdqSW0zc2lXMHdEMXNCZE83WFQ4bUczTS1HWGdQRFdNU2Y1OGtFQVpySnFGSkdzYnNTSHFxSzFSYW5WSmhveTk4RHliaDRNV1l1ZDVDZHRj?oc=5",
+     "fecha": "28/11 08:41"
     },
     {
-     "titulo": "Apple Inc. $AAPL Stock Sold by BancFirst Trust & Investment Management",
-     "fuente": "MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNW5uQS0zU1dsSW16c1ZRNG9CYW8ya0JGbGVwaGtycTlGOVFTeUx2em83OTR5U1g1bHdEUmxENHhVb3hJd1BuS0pYeHNBSnV4NVlCTmpQalM5MDZFdFdsbkZmeFJzNDhVLUhNZlQtZ3pKSXBIcWVwbVJfNHFUZm16bnZIbTYteTBoVGRpdzllc19nZzJPcVRKbjlQWUk2dF9abGVmeUxXT2FwU090M3VtTTNyUFJrZDQwM0h1amo1ZS1GM2FMTVE?oc=5",
-     "fecha": "27/11 02:19"
+     "titulo": "Musk Says Google Is Interested in Renting More Computing Capacity from SpaceX",
+     "fuente": "شبكة تواصل الإخبارية",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaMF9rY1RvYlZTbWtuZkVQcEotS1pNNjJrQi16dnBpMlVtMjJJYk8tR3d0NHF3S2FoXzQtQzl0MjgtTmJtSkwxMlUwRjl5ZVc2RUpr?oc=5",
+     "fecha": "28/11 03:13"
     },
     {
-     "titulo": "Amazon.com, Inc. $AMZN Stock Purchased by Brighton Jones LLC",
-     "fuente": "MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd1EyNlFEWWhwYi1fQnExQkJqZVdVQmRNT3hfNVdyY3d0TzU4ZlpNQ215eEFOV2ptNE1rVk9uay1pSHpDcEo2WWE5Z0hxNkhYSGRKMXpPa0VRZS1LRUROWG01N0JpMVdSMl9VR3dmcTRCQjFKM29KWVFGN1lsVDdnVkpoVzFfaVlaUVJyTE9Dem45UTduR1gtejBWSVpZbl9iQWxYaUdQS3EzQlhvel9xTkNoRzI4eGFH?oc=5",
-     "fecha": "27/11 02:46"
+     "titulo": "Elon Musk says Google willing to rent more compute from SpaceX",
+     "fuente": "Seeking Alpha",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQczU3Zkx6SU9nWnZRT0JFeFB2VkhjX2xIVjNpWFFURWwyN3BuX29sQVNHZzk5T0VZOUg3cGRiaVFRUTdRekR2THB5RDR2ZUtGRUg0cGt5WElfZlFMT2xEX2JjTWZ4YzVJcHdySkpOdFI0akM2b1d6VWc4aVZNTlM4aktCalQxOTg3NXc?oc=5",
+     "fecha": "28/11 07:53"
     },
     {
-     "titulo": "Amazon.com, Inc. $AMZN Stock: Bryn Mawr Trust Advisors LLC Grows Holdings",
-     "fuente": "MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY1pNQ2tKRVV2MUZGQ3pjcHp1cnBmX0h1OHo4X1NBY3pwbEdNVHhuQUZVNC1xbWFTT1AwX25PanBkRjZmOTFHRENuQU00ckJYLWx4OFpmSXdzeDdvSzBPb2FGSjBiQUVTbDhOd2o2Q3dwMW9IUWkteExyRHJMU1hxUHJyTDZ6UWJYc2toVWlvRkdNSklUMjZNUG9ERWtRWktWSC1nc0JDRlBqLUJTbW1sVFVxWTJxWGsxZDB1M2hLMWpNeVExT2RhTw?oc=5",
-     "fecha": "27/11 02:53"
+     "titulo": "Musk says Google has ‘expressed interest’ in renting more AI computing power from SpaceX",
+     "fuente": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTU1zdzNtem5JT2Z2OWx6WmZJZllZMmNidzBLS1ZmdUFjQUFhOHVZSWNhblRDeUctZ09va3Q2cXNTVENSSGFibFRaT3lnTVI3WDlmSXlOQXlpTS1WTTNXdC1hT3Znb0NYeURLV01yUWJkYmhhVkx2NzVlcnJzU185dDRoZExWN1Fpa1FTekFHTFdYcW40SE8ydnRPN1liWFhG?oc=5",
+     "fecha": "28/11 13:30"
     },
     {
-     "titulo": "Meta Platforms, Inc. $META Stock Bought by FORA Capital LLC",
-     "fuente": "MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNHNiaUdyYjZIbkkwVWR6bWJ5NllHYTUzSXBaWDRmekxTNnBSQmRPSGRuM3UtT19oVmMxclJDaGoxelRNR3dUUVBPZW9Db0RqOGxoSHAwMUNSd1lwcVdZN19FeUpzbmxuTlFmVzlWQkpyZjNxZjAxZEVBUzJmTkZxVkVRQzN0aTlxMXN3ZE01ZkN0RHpMV2ViU2k4aDNxUFp5Z2EtUXhxRzBHU0ZqeG8zRmRFamJiWmdI?oc=5",
-     "fecha": "27/11 03:25"
+     "titulo": "Google interested in renting more computing capacity from SpaceX: Elon Musk",
+     "fuente": "Business Standard",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOa2NGSlJHVURfemd0QzJONnlPNERISGxQZ25xaTlmbXZqX2txUnpiY3c0aElKVkVEVk93U3I0ZFlZZ1E0SHB4M3RxX2dYVXUzV3dWSU1KZm9xbjREek5OTVhlajlLS3dYNmRDbGxVaVhfaWtsTFctYl9uMFl0QkZ4WDNUT0g1M2ttU0NFcXRlY21ZdEVzYWVUMmhMcVhUMVFXQjZQbXF4RGc3aUhxTWxvMnJmNE1ydkJNcHo0cUxrOXhlZk9McjZlME53X1F3aWhHRnk1Q2g3N3Bkb3fSAdsBQVVfeXFMTmtjRkpSR1VEX3pndEMyTjZ5TzRESEhsUGducWk5Zm12al9rcVJ6YmN3NGhJSlZFRFZPd1NyNGRZWWdRNEhweDN0cV9nWFV1M1d3VklNSmZvcW40RHpOTk1YZWo5S0t3WDZkQ2xsVWlYX2lrbExXLWJfbjBZdEJGeFgzVE9INTNrbVNDRXF0ZWNtWXRFc2FlVDJoTHFYVDFRV0I2UG1xeERnN2lIcU1sbzJyZjRNcnZCTXB6NHFMazl4ZWZPTHI2ZTBOd19Rd2loR0Z5NUNoNzdwZG93?oc=5",
+     "fecha": "28/11 21:36"
     },
     {
-     "titulo": "Meta Platforms, Inc. $META Stock Sold by EP Wealth Advisors LLC",
-     "fuente": "MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcTFBVzNRQ2VraXNkaXpGeGY4NVE2MmFOTXZ4bFBSbWxHWVdid05FZzF4QkJ0Nmw4cC1zSTJ0S2xHQ2FNQWZ5OW5YTEVyT25lRjN4TDc2ODdLQmVwVkRZNmY5UC1JSUpkNHNJS0NYajNaSFhsYTlnTExDN05VM09TdG9xRm1uQzQwN2J4SGl0Q0dqSXprSkUwODdPNGVMOXhBNFZiSVhnQU1kN0swOVBYU0pybjNjbF84M1k1RjJR?oc=5",
-     "fecha": "27/11 03:26"
-    },
-    {
-     "titulo": "Meta Platforms, Inc. $META Stock: Flputnam Investment Management Co. Grows Stake",
-     "fuente": "MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMWowZU82Rno3Q3F4RGZBNzZtVDlZMzM4VmgwWnBrUHRLVFpaLXdQLVFabGdXSGxXczRBWkwxWlBBU0d1OTVyQkRIS1VKU05NUGhIcGh1QUtBdlpQOVMxRlYyVnZydVZrelJaWkk4UnNobG5JRVJfTUxCYTFtMjAySmdhNkpoSXJqemxXQVlSS0VGSVZMNTNua0lpMi1aZVc5dDdiUmkzTENaYlJaZ2NfQWhXXzlfRHVHcllQSEQ5d3c4Q1RRRnpIbFNKZkJyQlNhcVE?oc=5",
-     "fecha": "27/11 03:39"
-    },
-    {
-     "titulo": "Meta Platforms, Inc. $META Stock Acquired by Empirical Finance LLC",
-     "fuente": "MarketBeat",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOTRTVi10NnprbTE2YmNOX1FKdHhkMDBXdDRJY1ZaTUpQbUFRV0VkVTY3aFU3RjMtcTIydDVOemg2SGg2MUlYdnJPQWp4bk00Um1od19DaWJQSzlsWDI0amFXNGYtbS0tYUJ2Yi05VG9rQ1ZaV2Rob3c2ZE9BM2xLSnN4OVFzVExuNHBfWGZuNEd5UjFoRmpmRUxuWVh0NE5NV2dSMjBUdVMyMlV5WXBCc2J0RUJ3SVNsdU1Nb0FzcEFkQQ?oc=5",
-     "fecha": "27/11 03:47"
+     "titulo": "Musk Says Google “Has Expressed Interest in Renting More Compute” From SpaceX. That’s Good News for SpaceX’s Biggest Business",
+     "fuente": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOZFZVeEhreENuWGllOGZNMHN2X1pSSFZnSG9IVl8yWHlyV0JSTU80Rl9ocC1KRjJhTEZiTXhwcnBQcy0wTFJIWEpoUjRxWURzbVI2S01SdlNESVB0WlpfOHpnbGFzNkZPN0RyZnJlUDdMWm4wT0lYbGdpVU9QOXotR0JvSzlqT0hrRHUzU2xib0hSaDlaZ2dOeUZ0VXZCbW56dE4wbWNTd3VLS2YteGZRNFhnX0FNV3VfWThMbU8yZjhaM003YXp3ZnNiaG9oOXNaTlZ5UmtJR2I1ekdqV05vak16SGZSRklMX1lpdWRJVjFtWF9V?oc=5",
+     "fecha": "29/11 12:43"
     }
    ]
   },
   {
-   "titulo": "Anthropic's IPO raises $100B, but growth expected to slow with valuation pressure ahead.",
+   "titulo": "Amazon (NASDAQ:AMZN) Stock in Focus as Cyber Monday Spending Expected to Hit $15.1 Billion",
    "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · Anthropic",
+   "tema_nombre": "Bolsa y empresas · Tesla, Amazon, Meta",
    "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 10.8,
+   "puntos": 12.15,
    "oficial": false,
    "estado": "Nueva",
    "desde": null,
    "fuentes": [
-    "Pluang"
+    "Benzinga",
+    "MarketBeat",
+    "MarketWatch",
+    "Moomoo",
+    "Stocks Down Under",
+    "TradingNEWS"
+   ],
+   "formatos": [
+    "Largo",
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "Meta Platforms Inc. stock outperforms competitors on strong trading day",
+     "fuente": "MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdXYxbmJ6aXB0UzM4cWliajlyVldRejNjQzhXVEpUUlgyX3hnQjN0WnAwcjc1TWZsVWtTYjV1SUJJMzNfeGxfZlhtN2MzWnpCaUt4QXUyRElkSjBrSUJJNUpKUURzcnlYdTFRMVRpdzdXbFhBTnRPakJJcUh6ZnFJVWZuamoxbGRTTVZpOG9iWnF4YWZxeG5hNWdHT19YYmxocG02Mm85M0hSNWdHQzVMZEJoMWZKdENCcXdPY3RmNllUQUpRNDM1cjRR?oc=5",
+     "fecha": "27/11 15:31"
+    },
+    {
+     "titulo": "Meta Stock Price Forecast — META ($630.91) $697.50 Upside Target on 26% Ad Growth vs $145B Capex",
+     "fuente": "TradingNEWS",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNVlkSU5YOGRrQTZTd3JCQjBTckxuM1VFMWRxNE9YdkNrQjFUdHNXSFdwVGQ1WWk5Z1kwWmxvemZfdWxkanl1dEZxQ05iencxMEFIUWNuZ0g4RHZadjdad2pzT0VyRkRrRzk2V1NCYklfODByLWJ5MHRNcjdxTGtRVWJVNFNfZV9BNlJ0MHRGSXBhUjM5Q0VjU0h3eXk4LVZLeW9aNWxmS1pROFlWQkJDT0szNE8?oc=5",
+     "fecha": "27/11 15:17"
+    },
+    {
+     "titulo": "Meta Platforms (META) Stock Price Target 2026 & Analyst Forecast",
+     "fuente": "Benzinga",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12QkZNSXR4X3VwR004QWJZeURkWTl6dFRla1Q5WERTWEpqT01Lc1hjc2JZU05mSGtfOURNdjB5aDFoZ00waWJJSEFNY092d0lGOVd0bzVCdVhQVW1hQXc?oc=5",
+     "fecha": "27/11 15:59"
+    },
+    {
+     "titulo": "Meta Platforms (NASDAQ:META) Stock Price Up 3.2% - Time to Buy?",
+     "fuente": "MarketBeat",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMzR4cjhpMHNZRDJ6QlhPM3NkSlRCMzFwUThDZ3RCZ0VuaGFRSm1HUHVBN1BaSVJ5eUF3bXVNUDRyZmJkVnltMFNhRW0yeU9aM2dPYmp1MGV0clY0TGxYcGduakpsN01sZWhPUFhERU9vUnhHRUNrV2IycDA5cEE2OXAzVW1uTjZGcFd0cFNHYVBPbkhpR2tBOFhGdW1PTno3X1NkNm9QeXQ3eGFqMTJIenlWYkJpbGM?oc=5",
+     "fecha": "27/11 16:04"
+    },
+    {
+     "titulo": "Meta Platforms (META) Stock Forum and Discussion",
+     "fuente": "Moomoo",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14QXhQWmJQTUJoY29PSkNnOENvVDkyQlA0RF9KRUdjNGVqV21TTkNRRGxXMnQ4SHJta0FjRGFSVkNScklhR0p0UUlEVW51aFB4R1lQektoc3VrZw?oc=5",
+     "fecha": "27/11 19:57"
+    },
+    {
+     "titulo": "Tesla (TSLA) Stock Forum and Discussion",
+     "fuente": "Moomoo",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43UllZNkR0OVRhOEp2dWMxSEp1NkNzOUtxYzE4ZUVINFVMaXJaVjh6bEc3UF95WDFGWi1HUFlkbTdoRHBsYzhqWUN4UXNoTEN3UEpPem52bzBQdw?oc=5",
+     "fecha": "27/11 20:43"
+    },
+    {
+     "titulo": "Amazon (AMZN) Stock Forum and Discussion",
+     "fuente": "Moomoo",
+     "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPNlFpdnZ2UUlLWTBkMjRiNU1PWXdhdWplMVFKeEl2cEEtcFptTFVUVy1JY3Jkd1NFWE1iZDVYRkZ2eUdLOFJPVGpob1dRWkxEWlFvU2pMbkl1eWY4VTQyUTF5Ukl5cHJlTlBOaVdYaHdKNlhKWjhiVC1acVZSZFNMdTNXay1kT2JMYzVSNG1mNkpHYzVCbDdsN0NIcDFfd2VoVTJCVGZ5bXowVkZMT1locTJmODlSX3Z6M08wekFxRnBMRF83NEZJOC13YkpEQW5wdEZvUGd3ZnpleFlQSHRER3Q2b1NxM2dzSEdReXMwZm9FSnV1cWNFZFpFQU93bmEydXpnQl9YYkJhZVdaczhFOU9mcW9ZSFJlLWhOYlVhR0RJVENKaDhnanF6elJrUFBXdk9raFZ6YjJrNDBmTTEyUHVYRW1BLUFfcUNTM3Z0anZaRzlna3NyMDVEbnhOTDRGQTFWcGFxSHpsVnRIR2c5MTlaUXg?oc=5",
+     "fecha": "28/11 00:43"
+    },
+    {
+     "titulo": "Amazon (NASDAQ:AMZN) Stock in Focus as Cyber Monday Spending Expected to Hit $15.1 Billion",
+     "fuente": "Stocks Down Under",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tNkZReUJqOUttVXp3Smo5SXNxa21fSnE4X1ByTmdtdXNhRDdhVE8zT2hEd0FLV0ZWb1ZxMzZWYU1vNHA5ZTFsZnFJbTVxVlBZbDJnZm1oaDZKWndsQWRvNTh6YnVGVzRBdElVMENGZVJHUUJZU0ZqdzRZeW8?oc=5",
+     "fecha": "29/11 12:35"
+    }
+   ]
+  },
+  {
+   "titulo": "Alcaldía Cuauhtémoc propone presupuesto de 4 mil 642 millones de pesos para 2027",
+   "tema": "finanzas_publicas",
+   "tema_nombre": "Gobierno, impuestos y deuda",
+   "angulo": "¿De dónde sale y a dónde va el dinero? Divídelo por persona.",
+   "puntos": 11.93,
+   "oficial": false,
+   "estado": "Sigue",
+   "desde": "2026-11-28",
+   "fuentes": [
+    "ADN Informativo MX",
+    "Cafe Negro Portal",
+    "Capital CDMX",
+    "El Heraldo de México",
+    "El Sol de México",
+    "HOY Tamaulipas",
+    "Los Noticieristas",
+    "Luz Noticias",
+    "Por los pasillos",
+    "Radio NET 1490 AM",
+    "Reporte Indigo",
+    "Ríodoce",
+    "https://www.elexpres.com/",
+    "www.elexpres.com",
+    "www.noroeste.com.mx"
+   ],
+   "formatos": [
+    "Largo",
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "Hacienda entrega al Congreso de Chihuahua la propuesta de presupuesto 2027",
+     "fuente": "Radio NET 1490 AM",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS1p4RVZ4NHhtY1VFT1c3WlVXQUt2WDNjN0J5bTlENG5jTml0NEJ6TUFDNmp5ZHdrM1NKUFZEUXlVY0lOaVRHdWNNVUpxQlBCRl82Z3VodjFmSjgxczdwVzJhV054d3VmSm5xN0lDOW4zenAyYWZ4czZDSUZGdloya1pLZXZpaWpwR3YwY2Q4eWJoUQ?oc=5",
+     "fecha": "27/11 17:20"
+    },
+    {
+     "titulo": "Ley de Ingresos de Cuauhtémoc 2027: proyectan recaudar mil 8 millones de pesos - El Heraldo de Chihuahua",
+     "fuente": "El Sol de México",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUjNTLUY5OVFrNl90LUNHV0JrQW5TY3NDQlBoNk9uUGx4UFUxaU01WXdUdnZjbVZBZEZTMnd1MmRFSFJnVjhONG5HMkI5eENjeXRaLVdseWdJREVJM3MydHNYWmNlVDdQMnpIeGMzWVpSUEJIbFdQVlkwTTl5NzQ1N05lUXlmV3RKTHJMeTRRaUdMYXJOTTg2QWlfRk13MURRbEVkWkJJMGVxSzE3djVHS0p0RWcyZV9YbmNuOG1jY1Z0RXUxTDZqQ08xb3k?oc=5",
+     "fecha": "27/11 18:07"
+    },
+    {
+     "titulo": "Presentan Paquete Económico 2027 por casi 74 mil millones de pesos en SLP",
+     "fuente": "https://www.elexpres.com/",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QZUxQQWotTlFzenpuaHNkRnlsaVl4c19jSEs3MDRxcXZUejJhVUQ3Z2dxem0tMUptcVFtcExWNGdveUVGUVJSQ0R1QjFTb1BTZXZXTVJLUVkwVHZad0E?oc=5",
+     "fecha": "27/11 21:03"
+    },
+    {
+     "titulo": "¿Cuánto presupuesto tendrá el INE en 2027?",
+     "fuente": "El Heraldo de México",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVDh5NEVwSG9qX1BFb1o5TDhsb0VKMzk5Zmxqa3hZR3FWdkxnei12dUZGWHJDMkd2Q28wNlFOekxxaDBkYVpTdFBDdVNfVndmZzkwWTNYYkVCOTRmS3VuNlY2VGYxRTdtMmhCNHc2MU5FbEZnTXpKMV9OOHFJZnVWcVA2OFVYY0gtNnc1TWJsSVMzaE0yWWRDZGV0OGJ4MUIzWnFSdlVNRQ?oc=5",
+     "fecha": "28/11 07:22"
+    },
+    {
+     "titulo": "Coyoacán aprueba proyecto de presupuesto de 3 mil 912 mdp para 2027",
+     "fuente": "Capital CDMX",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMjV3RnlaOENwenJaS3hwRFVvOGJQaVp3eG1tcFQ4dlJvb2p2aXhabUJ1WVhtZ3VWMWlMcXIwcVZnNXhuZ1QxcjJlUnZvYVViWHpVRHhENVdUTVk0TVZQang0SGtzX1lwNFBKYzhoV2VFWUxTVGU0VnZCTFBwOXhmUVBDV0MwRF91b2N3V3pwdWFyem02bnNCZA?oc=5",
+     "fecha": "28/11 12:03"
+    },
+    {
+     "titulo": "Aprueba Cabildo presupuesto de egresos 2027 para El Mante",
+     "fuente": "HOY Tamaulipas",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnpMaVFEZ0tvSW5rZC1vZkNjb09QZWVxRUdrY1YyRWV5NGxYWkkzUHZNekFKNFh0eTZTNWtld3dPUWN3OG1OOHdiUEUzSlNMNVdqOUV2ZXhmLS1aeXJuQlZ5RzQ1Ty1TYjYzZ0pVUFRJczhDMFVRbTNPczVuVjBBN2dxQUZxN3VNR2dvVDlfeFZyVGp2Qm95NUw4TUlUVkZjTHFaQWg5aXQ?oc=5",
+     "fecha": "28/11 13:12"
+    },
+    {
+     "titulo": "Proyecta Sinaloa presupuesto de $80 mil 949 millones para 2027",
+     "fuente": "www.noroeste.com.mx",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORkFUdHU3Vlk1VV94YmRmV0JtS29mSEM2MW9QcDN0RllwWjQ5cUh1WlFkaFU5MXMxUE4xRG1QTE5GQXp6YUxVaGlUdVRaM0Nlc0NKRUZqYVBOWldyTEZ3enh3M1BYZXVlUmdVUnd4SlJQZlMxcFFPWHNfQ2thZ2ZWbVRXcUZkT2lJeTdHajB2YnVFTjNxdk9KUkpNMnFHM2NVcHVpV25FSUVNX0pFRkHSAbMBQVVfeXFMT1pxVklaX2FCUUs4WVVKLWVscWFya3BkaEYzOTRSLXNueThweUhwbnFrMlRpZnM0aFJ1cjMyc29qWFRnSzZhU1lCYjNzWWNUay1QWVV3N0kydUUyT3ZLRXFid0IwMmYxVGdsUXdxd1JoZVNMTnNYY0ROY0JmeGRhWFBQbENEOGdxYkhxM1E3LXpwYzE5V3ZTclFKY0lPSUFCZXhhb3hhcWVNOXNHdzFRZnJtZkk?oc=5",
+     "fecha": "28/11 16:42"
+    },
+    {
+     "titulo": "Gobierno de Sinaloa entrega propuesta de presupuesto por 80 mil 940 millones de pesos para 2027",
+     "fuente": "Luz Noticias",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZVBHdFZiZlJWSm9GZy1yNGJhYXotSWd5aXpWeE1GblFaWnFHZlFfVUhFOFJmM0xOZndQQlZvdTBkcVk5SVA5VmZmV2k3aUZJOW83aEl0T1ppcXI0WDY0endsZFFPcEhLY0tuMVlwTGVqbEJzRTRtWU9BNl9FZHpnWlVWV1RldkVCeWo1NG1rcjBnSE5MZnZTV0xHaXJneGJEMk1LT19DdWNkdzZfWFNiQ3VKQUhRc0puX0Rwa2dBNWkwNU5CSkIxR1A2SDNHcXlqalMxQV9mR3B0TXBKM0lEN3Nn0gHnAUFVX3lxTFB3d3F6SldIM19xcDNvZEktWFlTcElldWZnVUsza2ZfWC0yQmxBUUpZSWxjWUFrSWdsR29fci1xOUdGdVVJNGJYcndsRHoyN1JDaHU1VTVDaGRVNy1qVVFMRnZWbVJ1d3lmd2g2VEUyckIzS3dYVk03ekdycTV6azVybS1kZ3FWNVJDWWd0U1V4SFQ4RS1LendINVFNemFYMFlCYlFMYUd2ZGxlR2JwZXRvY2pyMW5BQjhhQ0h3N0NiX2MzVGpDUHliaHF3dDg1X2gxcEFDekpiaDFfdnVHQnZZV25ZQXhXMA?oc=5",
+     "fecha": "28/11 17:15"
+    }
+   ]
+  },
+  {
+   "titulo": "Anthropic stock ended its first full week at $91.88",
+   "tema": "bolsa",
+   "tema_nombre": "Bolsa y empresas · Anthropic",
+   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
+   "puntos": 11.62,
+   "oficial": false,
+   "estado": "Sigue",
+   "desde": "2026-11-25",
+   "fuentes": [
+    "Around Prague",
+    "BigGo Finance",
+    "Bloomberg",
+    "Briefs Finance",
+    "MLQ.ai",
+    "NeoTeo",
+    "Peradaban.id",
+    "Pluang",
+    "Tech in Asia",
+    "The Globe and Mail",
+    "Yahoo Finance"
+   ],
+   "formatos": [
+    "Largo",
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "Anthropic Finishes First Full Week Above IPO Price",
+     "fuente": "Bloomberg",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeVhwM1d4VGtCX3pRUlBUcWljb2JSOENMbHhNcW9WRDFCNnBrd2I5MzdkLVdOSkViVWFXeHNPQ1lwN0Rwd1kwR19XdGs0Ykd2NzBlNUVoaUMyVW5GRHFWYTl5MHlPQ0dibURnUkc5al8xczVnMmluV1ptWUhDVkQtNm9VYl9RWU1VWnVtQll3a0ZMQjFERHQ0T3F4ek80MjE4bWZWcHE0MF9Eb1ZZSzVuZk9EVHNSUQ?oc=5",
+     "fecha": "27/11 16:41"
+    },
+    {
+     "titulo": "Anthropic Stock Is Up 11% From Its IPO Price, and One Analyst Still Sees 63% Upside. Should You Buy?",
+     "fuente": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQnVRRktwajNYOURkR3lPSDhPbmJqcmJNN3RoaUlDR3FwNHk0U3hXbjFjcl9nWTBBSVZ6Qy1GTVFhUzUtb1ZGaUJhSlJsOXRvR3B1ay1XeFhHMG5rOVdMbll6elVrZlY1bnB1TWZEN2RFNk9kMU82bTZQZ09FdUJXb1lzN1YtbUFPa1NNQVhPaERXNXFqVUlUcQ?oc=5",
+     "fecha": "27/11 15:23"
+    },
+    {
+     "titulo": "Anthropic Stock Tops IPO Price After Volatile Week",
+     "fuente": "Briefs Finance",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX1RyMlhERjZwTklTM182djJPSFpyYm53YUxYZEpoVkNSeHBvSzdTdUJmekhtUlZjLVBYdHJMUll4azlqZnhNQllvSUEwVlp6NndIZE11bjF4TmFzSDBWcDF6bk42OHFVRkpJaDhoSEZwbFFlcVpXYUw5ekxwVzl2YS1wVmFLNm5aS1E2QVp6X2ZDQQ?oc=5",
+     "fecha": "27/11 15:24"
+    },
+    {
+     "titulo": "Anthropic shares jump nearly 11% amid renewed A...",
+     "fuente": "Pluang",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM294UFBObzM3M2dxbTI0U1BQWUI3ZFVKOFlsRUZZTjZDdkZqS1ZXOUhrMWtwUHRtZkdVOTd0Y3V5d2ctUm9iRXhGVlJDcEFEZEFxUW91VkoxY2o1WkkxT0JiTlFBcFhmRllxakJzQ01kNTJHMW1YX1VKN1ktTm50U2MtclFQR1U1RXI0VUVrRnVOQQ?oc=5",
+     "fecha": "27/11 16:05"
+    },
+    {
+     "titulo": "Anthropic shares jump 11% amid renewed AI stock buying and optimism on Claude AI growth.",
+     "fuente": "Pluang",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTk9LZ3V5XzQ4VDdZZTB4R09LNmZUcjk1cXA0dUNRRFg2dUFNZl9yQ3B2VDhQSk1iTnB0cUdlTFd4OUw1ajRhUGEySkt5RVJYR2ZIVU9JVDBhdDdRSk9KM0RjbF92VG1nc2o4bDlLYXhTRHFrX2FLY0NTcVRaLTdyd1lwR05ya1o3OEFRMHBXTjAtUFBvU3JLeXVzTW0?oc=5",
+     "fecha": "27/11 16:17"
+    },
+    {
+     "titulo": "Anthropic Shares Surge 11% as AI Stocks Rally — A Sharp Reversal From Below IPO Price",
+     "fuente": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUdzZfMUxJMGpiazllVEEtQUNDc19RT1BKamNycHBBaG54UzJ6c3VMZmQ1Ums4NjJheEZjTmtHQWRla05OWnljNkNNRTUwRjB0UksxNkNSYUtiUEM4bkRFOE9zaC1KTl92RHo0R0NtYTBPVmJYckE?oc=5",
+     "fecha": "27/11 16:25"
+    },
+    {
+     "titulo": "Anthropic Jumps Nearly 11% in a Day to Reclaim IPO Price, Ekes Out a Gain in First Full Trading Week",
+     "fuente": "BigGo Finance",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwRWFqUkE3UG5PV3B6Y0pCUy1SYkFDZUVUUjQ0QmtVMDVpUUY5MVlmSHI1WVpwSEhTd0FiZ3hIXzRYbzNZd25VYW5vanFiZlg2aWk1UFNxaTN3OWs5cS1Xd3Q0ZVdPNjdhR1FQazR0TUZyemxZZ3c?oc=5",
+     "fecha": "27/11 17:35"
+    },
+    {
+     "titulo": "Stock Market Today, Nov. 27: Anthropic Jumps 11%, Reclaiming Its $83 IPO Price as Wall Street Rallies",
+     "fuente": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxObXNTY0pLc1lpRnVaR0VHV3BIT2NFVkRSYkRVNjBoa3JXcnVhRzZIaW9JckpJRnVVWDF0eWxTX3BxMHFGWnhOOHRXT1pEWGlCT1Z6OWhQdWtHUmFINlZKMU9KMUpOTzREa2FYOEFVajdjS3NpN2FwdkhXM2ZWXy1WdS0ySW1FQXE5cS1NazBVMjVJWXZoN3Z5TXd3SkdNVGlMLU5aZTZjOXFYQmExZnIzSXJnUnpIdnFETkxBMVd3NDI0Qm5CVUhxdnRvMXNJZVJhNG94clMyUW9HdXNSSkxCQ0JWbERtYnczd2ZNX1VYbTJVc19CY0stdERRaHoxSXVuYkJUUVJqdFhrbEE?oc=5",
+     "fecha": "27/11 17:45"
+    }
+   ]
+  },
+  {
+   "titulo": "El peso mexicano cerró la semana con una depreciación de 2.63% frente al dólar",
+   "tema": "peso",
+   "tema_nombre": "Peso y dólar",
+   "angulo": "¿Qué significa para quien gana, gasta o recibe en dólares?",
+   "puntos": 11.6,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "El Comentario",
+    "El Congresista",
+    "El Economista",
+    "El Financiero",
+    "El Heraldo de San Luis Potosí.",
+    "El Imparcial",
+    "Fortuna y Poder",
+    "Investing.com México - Finanzas, Bolsa y Forex",
+    "MVS Noticias",
+    "Palco Noticias",
+    "Potosinoticias.com",
+    "XEVA",
+    "Yahoo",
+    "elespecialitodigital.com"
    ],
    "formatos": [
     "Short"
    ],
    "notas": [
     {
-     "titulo": "Anthropic's IPO raises $100B, but growth expected to slow with valuation pressure ahead.",
-     "fuente": "Pluang",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80ZzFhcDJzY3hkcHVDY2xobFV0NHJpd2loNWNFM2FjZ0U5QlRYOFJmWEtkaDJVUi1wa2x1TVJ0QUxXUVFGY0wtSHBfLTd6VDRvRlhqNEwzRk1iUnpYRi1aSjZyRzdXOU5rTzRtY3ZlRDJ3VDdXc19XZmtib1c2Zw?oc=5",
-     "fecha": "28/11 13:32"
+     "titulo": "‘Black Friday’ para el peso: Pierde 51 centavos ante el dólar en la semana",
+     "fuente": "El Financiero",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWUxWVjVnSjh6Y29Zb1QtYjZHWU9uSzJMUEhCT2lrODNCTC1MaW1nNmtTVjVFWTJraTNfODEwMFlKTkt5a2FnRzU3eDJncGxoNW1rUTQwN00wUGdOcTRkV04tUWlLbXBJUlRoc3lleFJpZWVxaHdPaWFUU2liWGhDUjFxSjBIZlB0NGI1YUo3dHVoQUl4dFpKRHFueVlQOHFUZGF1ZjBUZXZnTERneXdFblhwdw?oc=5",
+     "fecha": "27/11 15:39"
+    },
+    {
+     "titulo": "Peso mexicano interrumpe su racha de pérdidas frente al dólar, pero pierde 50 centavos en la semana",
+     "fuente": "El Economista",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNmtPQ1F2SzI3WlBpWHphaWhDeTJzU29xY3hSV2ptdzhrc2xIYlVjdmVfRGk2SkQtdEx0LXBZRkVqQ2d0b1NrN25xNGpUU1Vwc25pSk5MWDF5MkNMa3VlYk43NDREU09UMnZxVlBDSWsxaXZETXI4TUdyQ1c1SXlGa2JJWTdpaDdZeUlIbXB5aG9ieUtQcWtvY2J6RFVKakpIcHhvc0NpVFF6TmtuR0hwS2VtWXk1VkpUWC14WjNPY1p0c0lWOEtiYXRVamdlN0Raa2pqRdIB2gFBVV95cUxQdVBwVVNkX2o3MjlDUllRSHJ0dHhEa0oxNFBWcG1mbDdrXy14VDVldnZyM2lSenlDZ3E4bERvZVZwMmpiYlQtVkhlM2FoODJIU0FrN0htQnowc3NnZzZQb3ZEX3JpRGdQMHFFV1RsSW54TzhZQUJZQ1gzdXV6eHg5cmtTQ0RiaWE1R1Z6QzFqUUVOM1N3RkIxbnJYWnM3aWM5cU1jemRGdE5Ed3YyVVV5THozZ0FvaF9lZGlGbGQxU3doM3RVM01ia2JJd25fazl1aGpjTU1Sb0pWdw?oc=5",
+     "fecha": "27/11 19:41"
+    },
+    {
+     "titulo": "BMV interrumpe racha negativa: gana 4.41% en la semana",
+     "fuente": "Fortuna y Poder",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZm9FME9XU2FtUWtfaXNNWUNObHNYZjFCN2lqUDJPWFBpSUZtLTg3WUtpdzJaVF9DQjBxNEJHek9kY3pFdjRZM2pIenZrQ3dOd1p3Si1DM2Z3VVhYOVh4UGgxd3FreG9WVVY1MGtyTUxMb3VNcjB5Y0h4cGZVR1BoTk9Ham5hZ3VJNHVidUZTbS0?oc=5",
+     "fecha": "27/11 15:30"
+    },
+    {
+     "titulo": "Tipo de cambio peso dólar: la BMV gana 4.41% en la semana",
+     "fuente": "Palco Noticias",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMGFodG54U1hzcFhoc2R1Mk5mZ2lLVXo3S19LSXRMb05HeC0tRFFwME9oR2FoMThKdFZHTTFUd0ZOV2FKVXR6VUQxZ3hwT0NybzExM0JIdy1ibHpLVEliRkJyNEtlQmJfdHNORXd1ZkNQUGtMYy1FVEtmd3FJT2xMazdFM1ExZmhFTmJBVGRCaHJJY2FBZm5zOERJMA?oc=5",
+     "fecha": "27/11 16:42"
+    },
+    {
+     "titulo": "El dólar logra su mayor alza en dos semanas frente al peso mexicano, desde junio de 2024",
+     "fuente": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPN1c2cFlYMGtCb2FSbW12eWJ6WHFwSGxDNWRUX2tUTUFNalItckdZMHN5MkkwaFZKbnREM1B1R3dBY1l3aFNoV3NERFNNWTE2eUNOemozczk2aU9tWlNtTC1qTDBLbkVHVXRzLXZJeGd0dWhtbzJxTlZxRzJ2SXpiM2ZDcEZuNlhZd1dDdA?oc=5",
+     "fecha": "27/11 17:48"
+    },
+    {
+     "titulo": "Encadena el peso 2 semanas de pérdidas frente al dólar estadounidense",
+     "fuente": "El Comentario",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kaUhabS1kLXZzMUNtMVgtRlhlSGlaalJBQkxXbnhpOWhwaGZZUGtRQ0xvS1Y1ZlNKQnppYmpfUkxOczZHLTFGU0MtMW16VmM?oc=5",
+     "fecha": "27/11 18:56"
+    },
+    {
+     "titulo": "Peso mexicano acumula dos semanas de pérdidas; dólar sube 6.15% y se acerca a los 20 pesos",
+     "fuente": "XEVA",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQlgzMndSOTd5REZxQWhTeHVOWlV0VHdwMDFPaWhfakpmTHMydERJT05CWGZ0QU1jNTlfb2NnZXdndndfUTA1ZlM1dWQwT2lCSDBkU0p5dFZKTEstMFNxRll5YWs3N1gtWngxTVN2dFFFbjZrWk5NazRpeDRFbzhVVDlGQ0JwNzc4d1o4bGZpUm5iRS1laFlPVWUxOGdzeDNmMkRuNUExaGk5UmZPSlQ5NWc5SDJhOVpXYk9Ea25BdE4?oc=5",
+     "fecha": "27/11 19:11"
+    },
+    {
+     "titulo": "Peso mexicano encadena dos semanas de pérdidas y el dólar sube 6.15 por ciento",
+     "fuente": "MVS Noticias",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYXVwVTYzV2hUaGhMdFhXZGx2aGsweFlnMllxbWRMbUctX1p3TXktLUV6UjM3NXpOdWZMWXVIN1Y4b3ctMmlobnp4YXNvd1RpajNXdVFFUWR5Tk8wRDhOamp4Vjc1TTc5OWJ0WVpQT1RNLUh5c0NGUmpoZ0FJNkhhcm5TRlRBYjFLQ0lFeWxmZTNmX0R2VGtyUDlMSmhTWV9QQk13SjFnWHdKZl93a3JUbEdqbHVpY1g0OWpzeFo0QUIxT3hhaHN1a0FMcnFzdw?oc=5",
+     "fecha": "27/11 21:59"
     }
    ]
   },
   {
-   "titulo": "Precio de Ethereum hoy, sábado 28 de noviembre de 2026: ETH retrocede 4,34% y cotiza debajo de los USD 1700",
-   "tema": "cripto",
-   "tema_nombre": "Cripto · Anthropic",
-   "angulo": "¿Cuál es el riesgo real y cuál es puro ruido?",
-   "puntos": 10.65,
+   "titulo": "3 Reasons to Buy and Hold Alphabet Stock Right Now",
+   "tema": "bolsa",
+   "tema_nombre": "Bolsa y empresas · Anthropic, Meta",
+   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
+   "puntos": 11.11,
    "oficial": false,
    "estado": "Nueva",
    "desde": null,
    "fuentes": [
-    "Clarin.com",
+    "London School of Business and Research (LSBR)",
+    "The Globe and Mail",
+    "The Motley Fool",
+    "Yahoo Finance"
+   ],
+   "formatos": [
+    "Largo",
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "Here's Why Anthropic Stock Rallied on Friday -- and Why Wall Street Analysts Say It's Still a Buy Right Now",
+     "fuente": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX0tBaVVMMEhVcW8xV0hHZkMtTHdtcmd6QXBGTnhnd1NobXRYa0hwcThnR3hjTGFoWHZRaDhYeVIzc0RacTN2WExzVHQ5MWFidmtRbkNwQkNCMDYwcnZsTE9ka01uMG1XMVA3NTRZcUIwT2hiWkczRVJnNG50NDlPOGo0VllVUGpCM0ZxQzNZZS15Q0VIOEVFbWhQeTF6cW8?oc=5",
+     "fecha": "27/11 20:15"
+    },
+    {
+     "titulo": "Here's Why Anthropic Stock Rallied on Friday -- and Why W...",
+     "fuente": "London School of Business and Research (LSBR)",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMDJWOThUVHJBcUdONlA5VHBGYzZjQWZ4WXI2dGg1eGhpWE5tVDZ0S0ROTHY4TEpiY1pFUzdVWk9KamFkeG9Mak1mZVVZcVNFdWhZbFoxdDJlZ2RIdV96X0xFOEVrZU04dXpYTFR2Q0NFOUJWVzF4OWJ5U2k5VE9VS2dZWUJOd2UwM3NseFpsRWxXZlFFWU9ibGFMQVFzTWd5clVUNWJxaVJMQmNFX1E2d2FoOHRBQV9LMHZfWFA3QzdFZnFxdjdEOQ?oc=5",
+     "fecha": "27/11 20:15"
+    },
+    {
+     "titulo": "Not Alphabet. Not Meta. This Is the Magnificent Seven Stock I’d Buy Right Now.",
+     "fuente": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSFREY01GdUIzUVRqSlRkMlRTeWdqQzBhZjNDU0ZXeExMT1hYQlVGRm83QkVmdkZXUV9GT2IwNnNXYlJUTFJRaFR4UHFaYjBpaXB2YjcwZnoxYk9EakdzQmZyZnZjajB1Wm1sVXpianZHajZvYllUTks5OFBKNFdlcWU3NXFaeXd6cEE5RHh0U05nYlRRa0ktS183LW5TNTUtSS1ydnNxZ0E3czIybDZhZV8wQWtpYkNuTzJSWnJkX1JTLXJoTDZxMGxMM01HNnctUlphNm9QYXBBR3RiemdPcndXakZJNVVRc1A5TFQwMFRjbmM?oc=5",
+     "fecha": "29/11 09:43"
+    },
+    {
+     "titulo": "3 Reasons to Buy and Hold Alphabet Stock Right Now",
+     "fuente": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcDhfLV80LUhybmU3LXlJcG1PN3Ywck91UHBiZV9ZS0Y0VFdqa0hBcW1Ed29ha0ljMzYzR3NmdkpVU0VQdk5XUUUzaGIyTlRmOTc1V3lSbGVMNnpwcF9za21PYXlRNVF6RjVMWWYxQlRJelFKU3ZEVVpYMi03ZmtvMjlBNmZONmlOMkp1SDg3NDNGbHNfSUhmQg?oc=5",
+     "fecha": "29/11 15:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Anthropic IPO prompts San Francisco real estate agents to rethink traditional home-selling calendar",
+   "tema": "bolsa",
+   "tema_nombre": "Bolsa y empresas · Anthropic",
+   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
+   "puntos": 11.09,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "The Business Journals",
+    "Yahoo! Finance Canada"
+   ],
+   "formatos": [
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "IPO Calendar for:",
+     "fuente": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVVdSdFJrV0IzMXJNYUExWTQyVjJRbVVWRUprb2c4RlFRblQ0WHlBcl9NOTBDRWJ2Tlp1NHFKY2VBUXV3b3N5VUZBRmgzN3Z4b1Myb0FRb01FOWx5bllsTFNsd2RUT2FNRHlueGM0WGJuZ2hCSlh2QzRqTzhkQzhmNnNXZndiNDZwVUszSjBNQQ?oc=5",
+     "fecha": "28/11 21:32"
+    },
+    {
+     "titulo": "Anthropic IPO prompts San Francisco real estate agents to rethink traditional home-selling calendar",
+     "fuente": "The Business Journals",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemRCUXlpeHdFVzMtOEhhUi1lY2J3dENaeFFqX1d2aWw2RHlEci1ac2dMN09USU9TV3FsZkNPQnVSUTVrb3hjbjhnUHhGNndtZ1hMU0NZdkRSbGh0TlZLN0tXLVZQaU9SWVJ0SkliTllPUFF6cmpOLVNyZ1Z2SnZ0b2VQdHMwMnpaZVA3dGt4cFk5emh2Rlc0QTluYzFZaEpsS2lqWEEzQzg?oc=5",
+     "fecha": "29/11 14:41"
+    }
+   ]
+  },
+  {
+   "titulo": "Dow Jones gana un 5,4% en la mejor semana del año en Wall Street: Nvidia afronta ahora días claves",
+   "tema": "bolsa",
+   "tema_nombre": "Bolsa y empresas · Nvidia",
+   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
+   "puntos": 11.03,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "Business Insider España",
+    "Identidad Correntina",
+    "Merca2.es"
+   ],
+   "formatos": [
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "Dow Jones gana un 5,4% en la mejor semana del año en Wall Street con el resurgir de Nvidia",
+     "fuente": "Business Insider España",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV29rdmNvd3diRDVEWG5WdkQtR29NcUlyZk92Wm91eE1hNkkwYkZJM2NYMXpJQ0hPN1ZiUy02QlhLQlZlSGFVRWFvNjJUOUh5dkhLenlWQXlha2NiTF9VZ3pFT2d1d0s0blE1Q2hydGFlQVhSNU8xd2FXQU1tT3JacVZRSjh2eW5WYk8wTm4tZ2U1SGd0VkQzVDQxVHM1OHVzMndwU2t1MnBLLVUxdGx6ZkRBVXhGSFBVOElFb3dBZE56Yms?oc=5",
+     "fecha": "28/11 01:31"
+    },
+    {
+     "titulo": "Nvidia dispara la bolsa IA: Wall Street firma su mejor semana desde 2022",
+     "fuente": "Merca2.es",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWDdFQ3pxYmdtUlZra0pQNHdLRjBPWFdUV2dXaHF4dlFaaDdvbV9BSHN1Ymd5Um1qTjFSZkVhN2tBSHFPVXNYN1NmYUx3N2xLM0ZBcmI2bUR2RDVLSGtVbHBzMk9kU0ZwN3ZwZ2FNYjhXbTlZZjFoZzB6elFrTmc2dVdn?oc=5",
+     "fecha": "28/11 01:44"
+    },
+    {
+     "titulo": "Los sacudones de la semana y el repunte de Wall Street",
+     "fuente": "Identidad Correntina",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcVRFQ0hYSU1DVWpUbi1xNWhhMWk4c0hrWnZva0luTjVqdW5MVlVacHpwNEFPSXZmcmxhdGJVMXZDeW9ydElsendxTDhGdF9HUTk1MjdUdlc2THczUWFSSTMxREVTWXRoeXkwRkhJUUhyQjVDX2lvX0FvYXFqZFp1OEVQZzNDR2ZHbWZRVFZEWmRiUkc4YnJIMHJpU0lhTFczWjRMWUdGb0Q2cmFfYjc2Rw?oc=5",
+     "fecha": "28/11 09:57"
+    },
+    {
+     "titulo": "Dow Jones gana un 5,4% en la mejor semana del año en Wall Street: Nvidia afronta ahora días claves",
+     "fuente": "Business Insider España",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOclY1QmVEc0x0cTRLVGgwS1FqY2VOM09Gd0tHMEJXSTVWOTFLZTJZYUxhWThqcnFVOGp6dlVmdnNzOHFLUXdrTy0wUlp0MER1VWFuR0pLNDZJT1RLZHRmSTRQYlRNU3Y5MzhmRXV2THFlNVJDV0RKMzBpenZZX0VObUx3bl9Od0szeTFUdFBIcG9hWjlBN0pSYXd5ZXg0a2dvemxHYThDNHhpWVFFV1poTjJfdWRDRkJ1YkE?oc=5",
+     "fecha": "29/11 12:18"
+    }
+   ]
+  },
+  {
+   "titulo": "Precio del tomate en Los Mochis alcanza hasta 60 pesos por kilo",
+   "tema": "inflacion",
+   "tema_nombre": "Inflación y precios",
+   "angulo": "¿Cuánto vale menos tu quincena? Cuéntalo con un producto concreto.",
+   "puntos": 10.93,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "Debate",
+    "emsavalles.com"
+   ],
+   "formatos": [
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "¡A 60 pesos el kilo de tomate! Heladas disparan el precio de la canasta básica en la Huasteca",
+     "fuente": "emsavalles.com",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONGRrZVBBSElBUWhUWk9WcmQ5QjY4WEhtZWhOeUpqRXBEZW0tSEJxMHFyZnNsY2d5RGdXX2JFYlV5VXR1MUtuSjh0Sl9SUlp5STRWRktCZGtWX0trZlF2YlRTUzdlY0FDVmNSQ1JmN2ZGbFJsYnVhMTZiNmJsZkJOS2t4ZGNmbHJpclVsLXNxV2twLTY0dVZPS0JKbmdHbExQeHJNMXFYcFV1ZzNuTS1EZGNjYVpkMW43eldfREhGeUdFZkJWMXc?oc=5",
+     "fecha": "28/11 16:23"
+    },
+    {
+     "titulo": "Precio del tomate en Los Mochis alcanza hasta 60 pesos por kilo",
+     "fuente": "Debate",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZV9wQjkyRng0U1N3SVp6aXY2VlM3bVBCdTZ5Y00tZlJVbTFDSDhQUXlXQThXWTRBTVo0M0VpWEVIZFc5UDJuQVdGZ1RVbmNwUC1ndDVHcXNkYVhYa282T2Y2V0FqOTM3Z3RwSFJUMVd0aUp4cDRqZG1aUWlzN0l3dmVLR0stSURidUw0Z0JwOURqZ18xbDF1c3VyM19mYUFYaFl5Zm9jZDZ3MUMwcllaNXVKUmRqRW4tWjVEZEdVNVlkaEND?oc=5",
+     "fecha": "29/11 13:41"
+    }
+   ]
+  },
+  {
+   "titulo": "Al 72% de los trabajadores no le alcanza el sueldo para cubrir la canasta básica",
+   "tema": "inflacion",
+   "tema_nombre": "Inflación y precios",
+   "angulo": "¿Cuánto vale menos tu quincena? Cuéntalo con un producto concreto.",
+   "puntos": 10.93,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "Agencia Noticias Argentinas",
+    "BAE Negocios",
+    "Elonce.com",
+    "Hoy Día Córdoba",
+    "MisionesOpina",
+    "Primera Edición"
+   ],
+   "formatos": [
+    "Largo",
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "Advierten que el 72% de los empleados argentinos no llega a cubrir la canasta básica",
+     "fuente": "Agencia Noticias Argentinas",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdkRKSG15d3Q2bks2dW5JeXp4Tzc1S3dDb3k3Y3g1cW05T3BNV2pONmZGbHZzMFoxTGJuWjlmSkI0b3Zxc3kzLXNoa3Bic0NCckpGLUtpUUhLTFdYVVZpdDNKOUZ2U2JlemVuZGlMUVVNNG1jWXJNckFIWlo3X3k3Snc4VnVlMmdQckJ2T0JkcTRaZ0FzS3dvVVRQNlNIZ1RyaExTZ1Q2S1k5RUd1RkJ6eEJwYkNVMlVXVDd5bU56a0dWM3FUcDJhSm1rMEdvOER0M0FzaVktVG85NXJ6Vjhaek1IUUXSAfMBQVVfeXFMTm53Y0taWlNSWU1WdWZJRWdRVTF3U3NKeXRTMVVRM0k0TmhaWkI3Vk10VDdNQUU3T3VqSE9LUzJUSFRZMlMwd3Z1M1BYVG1UVkRWaTFPVHpwMjVlMFFlQlNFal90ODNUOENkV0lSdzJ0eHFBV09NcFdiallEZ0R4TmJBR0tQdllHSlY2R1dkYkt3WGQtVnpKMGZQNjdadDl1emR3UEFfMzdhY092SkFxUkJ0dmV1NlJYVEpYWm5PWEZYSG14ckhlVDU1TEZJQVItbGVvVXJIelBCMzVzSXJNZmVmMnNGdzR4MUc5M0pKaVBmUnNB?oc=5",
+     "fecha": "29/11 07:30"
+    },
+    {
+     "titulo": "El 72% de los trabajadores argentinos no alcanzan a cubrir el costo de la canasta básica | 29 de noviembre",
+     "fuente": "Hoy Día Córdoba",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaWF4MmN2eFVqc1NHbGZkUFBTVmpLOFNWQzAxUERsUzhNRXdZVmdYY3RER05wRDZlRWZsalNmUkJKNFJlck1adzk1ZGpBNEswM1BVb05YeS1wQjVsTUw5RzF0WHdsMWx1aVNOUktJTnZ5bmJ0OGNmSFZnSTBMMjduUXpBMkNWOTdkT0sxd0JVbThaOFNmVzFtWXFyeGs3TEF0MlZURk9xdXh5WG1EaUw4Yld3VkJLSXZtTV9J0gHAAUFVX3lxTE05cERiTzBQVGlQQ0lHbXZ2NWZENGtWYWlfNG5WeW0yb2FiWi15M2hFN01ZcTRRczFMUmlJb2JVU1NDNGVHeDkwbGo5aV9ON1YtTjVoWnV6dWUzRktISDU4ZXJDQVZuOHEtN1JQb3FkNlZzV0VQN2hjZ09ZQm9ROUN6RWxXWHl2QmcyZjlGT0JoQjJNMzdyVjJ1QVNfZ295SG8xMldUSkVIcU5DXzVtZ2d0NncwdUVmbHhzYjZPYnRobw?oc=5",
+     "fecha": "29/11 08:38"
+    },
+    {
+     "titulo": "El 72% de los trabajadores no gana lo suficiente para cubrir una canasta básica familiar",
+     "fuente": "Primera Edición",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXRVZlFEckE3cG40dXZ5WEp1NnhRVnVkcmttTHEzczJvWGVhVVVLY28tbWlocDhLM3hLZlR5YWJXSTFkUFIwNGRkOUowNDBscl9RNkxJUzFKWm4xcXA2WTFacWtzQjEtNXNsaTRZX2dmOFJpM3JyX01zUmRDeE5vUGk3V3VzTmJ3TXJwcEJVd0xSSU5kcEtCNlgwN3BqMXBfRFNRdk5QV3o?oc=5",
+     "fecha": "29/11 08:42"
+    },
+    {
+     "titulo": "El 72% de los trabajadores argentinos gana menos que una canasta básica familiar, según la UBA",
+     "fuente": "Elonce.com",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOM1BvNU5aOFNzYnNxTlV5aTgwTnE0WXpIWFdZbUtJYjZMZVJoUEpvTjZoZWRwajNPZkFsSXRnZE9hLU41bXpiaUM3ZlEtajAzZW1aTWZZZ2JuQmhOLWJuTTZrUm5GUXV1M1ZNUWlEWDdVT3d6cXc5elR6NWhRZVFFRVZIcTZ3TDktUGdUVmltWk9IM3NSSGUtek9sMk0zUERyQUFjZ0pqOGdnY0h5WXU2Nk4yNWFTZmlncE5TRkNSYVQ3WDVuUWZF0gHAAUFVX3lxTFBTMGlvdkVZTFBrRGRzcjVJYlNNVm1YaGhiZGw0d1NpblZDYlVvSXkwMk9hZU9nemMwMGlNNlM5dU80dWZoQmZKeUlHQmI1N2U5Y1hiTWZoUkQ0cThMWTlMNzdVNmpGSUR5cmNFdVdFLXhqN0JqdGFFcTJnbFZMRTJsdl9qUy1QQ1R2X0N0MDZmTUdYRUF3S3VydXQ2ZTVIU2QzTDFmZ2lBSkptUWhqbDRIN0g2YVk2VjUyLU1NN25hLQ?oc=5",
+     "fecha": "29/11 09:05"
+    },
+    {
+     "titulo": "Tener trabajo no alcanza: el 72% de los trabajadores no cubre la canasta básica",
+     "fuente": "BAE Negocios",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcG92V0NZR3RDRzhEbGp2cEZWVjFlYWd0cEg3blZiR0ZCMG1YOGp4ZFI0eUJzRUxzbjU2WXpjNjBJQjNlcXZpbWdqc29PSjl6VUVCU05BbkswdmY5czltcUgwaXZOTXA1enAyMWpPNEw1dThidVhqT2RROWFXa3ZkcnVDVE5ELWd6UXZTTjZrcUZISGtnaWxtSm81TXcwTUVqNkJQcVNEZUg0WUx6ZHVkdjlxQ3VJQdIBrwFBVV95cUxOX1lTY1EwWXFlRFpVWkJaT3d1QTd1Wkh1Qm1mUGJneDVuc0o2U3hjLTFVTVVFb2xvTkpYYzZEb281SlRTcjB1UDZIcERJeU56UHZwQ19DWkZnTnpjVHE5VG5JallZcDRlVG1hWngwdlAtYXdybmVmME51OVpxMDlWWUlpX1lKYVd0UHlrLU0xci1GOTkzZVJtbGswQWFzNnBjMndjeG5qT19IbnExRlZJ?oc=5",
+     "fecha": "29/11 09:18"
+    },
+    {
+     "titulo": "Al 72% de los trabajadores no le alcanza el sueldo para cubrir la canasta básica",
+     "fuente": "MisionesOpina",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUk1pSDM1WDdrYjZYMFpKWGhjMExRNGItN2R5VG5MbHNRMy1HUk5EeDFWSnlIUDg1bDMxMWROcHdfVWxZY3RZRWxoMjNVQ2Q0NE5ialJFMjEwckprdzNxMDVQeFotc3gxUE05NW5XRGNDTDh6cWdSQ09taE84Sy1DT092clF2dG1mMU0tV0RCbWNCQ3NEblhCbDE5R1Z5RkptZnJwRHVuQUdFQnE3MmpCaHNiQQ?oc=5",
+     "fecha": "29/11 11:00"
+    }
+   ]
+  },
+  {
+   "titulo": "América: El equipo azulcrema pierde con Monterrey en el Estadio Banorte y se despide de la Liguilla en cuartos de final",
+   "tema": "bolsa",
+   "tema_nombre": "Bolsa y empresas · Banorte",
+   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
+   "puntos": 10.9,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "El Sol de México",
+    "El Universal"
+   ],
+   "formatos": [
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "América vs Monterrey: EN VIVO los cuartos de final vuelta desde el Estadio Banorte - esto",
+     "fuente": "El Sol de México",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMy01VndMTW42OUF0dzg4UkhtT1FnUk1TaGdSQXVpZG0wS1RUdlh3WTIxX3JDc3BmSm9vaVRSdVczXzdDOHJBc3FqNS1ydGpVUUd3WEt6a25VNDVtbVdsUk5lODdEOWxPMi1iWnJqLWJEVmNZdjJjemZzVjB6VXE2SWJvU0pYdHJLQjhNZ1k0RWhUNmRlcm84c0JlbzFmZXk4aU9WSTM2bnpudm94VUkzV3pGTjZkdGhrSGc2cmgzSQ?oc=5",
+     "fecha": "28/11 20:31"
+    },
+    {
+     "titulo": "América: El equipo azulcrema pierde con Monterrey en el Estadio Banorte y se despide de la Liguilla en cuartos de final",
+     "fuente": "El Universal",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVUczRHg0Y0Rib3ZxeUJkTnF5WUY0NEJNb0d5QnJENUs0cGFHUVFxRDBGSTR3WU9VOWZyZFpQYTBFamI1NjhZWnUteURZUTh2ejlXT3BsNXlNUFNfS2JOQUpRdXR5ckxrSF81cFU4TDBvR29XVWt4TzhvZDhEZTZZeGtyeEl1Zmw3dGRia0VvYVZ2eGc3bEszY1NVWktmb3JFME9DOFYzdlhtY1EwelA3TThuZXRORlpjX0RvZk44b1B0UVZ1S0VrTG1VN0tVR1BSbUhv0gHnAUFVX3lxTE4wa3dQSlNtMVZNU1J1cEZXWGNVSUtJeWlyNmFZWG5ZSzNHNXVnMlVkeUZaOTBVQ3FaNzVZWlFfVEtQU3ZwcFVEZGlwSnR3LVk1VjJfSm5FV0xfdWU2VkxTNGtkQ1dsX0gxQk0wdS1QYWo4ejF1c1c2T2hQUDl6dlNfbVhnbkxUYnQwdEZFYzQ0ZXFnNVZ3aGpzZlh6Q2hjdmo4d25ZNkZpb19JVmFId2VLZkpOeUVxa19OeGpIODNmUTNWcmxJWWFvZTctUC1ycUR5QlR6RHBtcm5rUmVaQkotVFJWQnJDVQ?oc=5",
+     "fecha": "29/11 13:28"
+    }
+   ]
+  },
+  {
+   "titulo": "SharpLink CEO Sees an ETH Rally After Anthropic's IPO, Citing Ethereum's 40% SpaceX Run",
+   "tema": "bolsa",
+   "tema_nombre": "Bolsa y empresas · Anthropic",
+   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
+   "puntos": 10.63,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "CryptoDaily",
+    "Stocktwits",
+    "TradingView"
+   ],
+   "formatos": [
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Points To 40% ETH Jump That Followed SpaceX Listing",
+     "fuente": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPNjM1bXdmRkYxWXFtOUxEWGptbHJQejBUM0ZkbGtRd0xRcHlIOFBWaG5EQXBJMjQyWkNHWkFSTm54LUQ5aG1aa25fMXJwMHZpOWZLWjZFaVZZN3Q3eHQxbUZPTnBJb2w3RU05ek9QYlVjOVU4TS1qVWVHOXRzcW0yQjhjVzdnWUs1RUlaa20ySkNQZHJXTTAzXzFKQm1CUG4tOGZyRTk4ajFPTVI4OVZRTG9DTWY5R3dqQlVPTGZLa2lnN0hRckFYYWNiR29ERGZTYkJ1LUF2cHYzRzdnRjlwcGFuaTFVVzFVRlQ3NGtreHA1cm9lNDhjUldlSGxWb1paNVU4aVcwQQ?oc=5",
+     "fecha": "29/11 05:10"
+    },
+    {
+     "titulo": "SharpLink CEO Expects Ethereum, Bitcoin Rally After Anthropic IPO, Citing SpaceX Precedent",
+     "fuente": "Stocktwits",
+     "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPSXRmSC1qUC1tTHhsUG4zOG0tWjZSaG1xUnBGT25ybFZwRU80Z1ZiU0JPTXNKWC1MdjZRVXR5S3BpcTBzMFI3T3VMeGU4Tll0WDE1VFZsQ1c0RXFYTXpyMVBYZEM4MHRmbjJWWWV1THJmYk10N1FETDNxblZCYnl5WUZNcmo0OWZjN3NBVlpGczlSWExqXzJBMm84NG13ZC1veE8wdjZzM2ozbXNaRlpoMmtQWTc1MUxrODdMMVhTSFR3V0tsWGNLWU9fRURZamFNakh6amRFZ3pQak9yWmJhaGtRTVU1TXkyeEg1UlpuWWE5TnB2NnhIYWVLTnhHZ1lnbDlPdjVFbjI1OU1VTk9BYkFQUUtXWElH?oc=5",
+     "fecha": "29/11 05:12"
+    },
+    {
+     "titulo": "SharpLink CEO Sees an ETH Rally After Anthropic's IPO, Citing Ethereum's 40% SpaceX Run",
+     "fuente": "CryptoDaily",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd01IbXhMRUpCUVdBR3o2cTVjdE5taXVWSUpCS0NjTDV4Q3NFV09oRUczZ2M1Q05jUEhvcVdfREk4STJsMk1UNldsSDlOVUxIMk14MEpESEFoYWJBdEhUSk51V05qa1A0cFJKdzFlZ2Q1UXVpVS1MWXJ0b2paR2ZFNk1xTl8tMXdvY1U5V2N3dXFfYVhraHVWQmhDLW1Yd3dzb3k2c2ZsZWl1cXpOQ3NZMjJlS2JpcXRs?oc=5",
+     "fecha": "29/11 07:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Piso de bitcoin: BTC ronda los 59.000 dólares y se intensifica el debate sobre el suelo del mercado",
+   "tema": "cripto",
+   "tema_nombre": "Cripto",
+   "angulo": "¿Cuál es el riesgo real y cuál es puro ruido?",
+   "puntos": 10.03,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "Criptotendencias",
+    "DiarioBitcoin",
+    "Investing.com España"
+   ],
+   "formatos": [
+    "Short",
+    "TikTok"
+   ],
+   "notas": [
+    {
+     "titulo": "Bitcoin cae bajo USD $60.000 y cinco lecturas del mercado amplían las señales bajistas",
+     "fuente": "DiarioBitcoin",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdk1tbTJaY3plUHZrdG8tOW9hUjNSRUJQNi1EWHNGTGZnUGJmMFJxMEIyS3ZDQ3RIeDE0M3FDMjZRVkFkSTBEWF9IUlhiX25vNmlQdDZEWEJkQjhQNTAyczR4T0txTkVqeG96YURKa1V2OGRyZ01obGpvVDJSc0JOeUJrejdCbmZQSTAweUgxZUthRHRZdURoeHhKTHBFQUpyY0xIYmVYdUZPS1RRWDdlbG9FX1RJTWZYSklJNXFQVklFd00?oc=5",
+     "fecha": "28/11 08:19"
+    },
+    {
+     "titulo": "Bitcoin registra un récord de 11,1 millones de BTC en pérdidas tras caer por debajo de USD $60.000",
+     "fuente": "DiarioBitcoin",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdzBaZ2RydklxemlUYVI4SlNjaEZ5WUtDeGlPUXNxZV9NbTdCNUlHV29ueVRNa2F3VF8tM1dudE5yQm9yN3pYaWVRTjJQdUw5Z1ZabEZnVjNMYnJyWi0zZ3RXRzROQk9VLUFBTFotMTNWZ2lEalNwa25NRUhHLTBIb05HZHQweENYaW93SHBIV2ZyRzZ5LWhQRXhVajFYQmcxOU9Pci1zd0ZDb1RJN0w4VG14TG1EMFdiSUFzZFBKSVVXLVBDVUR4SXh4T19wSVRSQjZiY2ctRVU?oc=5",
+     "fecha": "28/11 14:29"
+    },
+    {
+     "titulo": "Bitcoin BTC el 28 de noviembre de 2026: presión bajo USD $60.000 y señales mixtas",
+     "fuente": "DiarioBitcoin",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbUZ4dUl2VVYxODA0V3FRR2drZEU1M0xobHRnOXJFSG52TExMZjg0UDlIejcwdXM0WE9WVWdlcmNXdi1sTE1tWFNsLXR5V0hVZ1diLWotRGpSa3AyNHd3NVRZdlQtTmk4NThOcXAtQkZSZ0ZKU0cyNXlNMjl1Qm9MVzFvTkdOeXlLUnRwLWRZVHNPS0hyWFlhNHFlVTQyNW9CRU0wUEtmQlNieVZtb0RIMVZ1dDdJRThFZGZR?oc=5",
+     "fecha": "28/11 17:04"
+    },
+    {
+     "titulo": "Bitcoin (BTC) el 29 de noviembre de 2026: cotiza cerca de USD $59.000 bajo presión",
+     "fuente": "DiarioBitcoin",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORlVSdkhZQmtULUZ1ay1HcEx0OU0zVXlhaU1ESUo5S3B5TmtjUUQ2YlNESG9Gb0J1VTdtR29YVVdPMl9Sbm1hU2RZQkhqcTA1UlMtNURVTFZLZzlNclhtaC0zTlY0OFV5STJ0WGJCN2hIZTVieV9US3lfT0E4ajF2cTZJR1lDSERPaldkdzlXamk5WDZFM01CVmhveW81TWZpTmM1X2dBT1ZJTS1xNGJQeF9YdkptN0d0dlE?oc=5",
+     "fecha": "28/11 23:04"
+    },
+    {
+     "titulo": "El precio del Bitcoin ronda los 59.000 dólares en medio del debate sobre el suelo del mercado",
+     "fuente": "Investing.com España",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWWtPNHBkOVdjTTNzWWNxdHFQZWF2bHAtV2t0bUFES3YzQkVVWGhpb0JQamx1YmlNSXJOWVhQY3c5VjNpeXRsSHZxa1FQdm02U01jNVJuWWhVRGx4eUg1Z1RISjl1OUNzZklrMWo1RTlEakE3YXpXQTF2ZkVZYlNGeXc5dnJfRDM5RWotei1ZMTE2WXF5QVVGc25uVEozU0IzVHE5X2ZaU0FxSk04bThvVXd6VmQyN0FiS0hFdVY2TU5RMTlSaVRaSF9jV0NhRHdRWnZDbERNb3BwSlV0YkE?oc=5",
+     "fecha": "29/11 00:15"
+    },
+    {
+     "titulo": "Piso de bitcoin: BTC ronda los 59.000 dólares y se intensifica el debate sobre el suelo del mercado",
+     "fuente": "Criptotendencias",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DY0s3Y0lpWnBlcmtwOTlsQW43Umx0MUJTSlVzNDlvQjItbGlBNGw2b3FveTR3NjBHRjBvd1VjRDI2YmpRbUdUX25mQTc2SFhnWWJQTnVKSWp6aXZfYmtkbERVRTluazBO?oc=5",
+     "fecha": "29/11 12:01"
+    }
+   ]
+  },
+  {
+   "titulo": "Bitcoin hoy: precio, cotización y variación del mercado al 29 de noviembre",
+   "tema": "cripto",
+   "tema_nombre": "Cripto",
+   "angulo": "¿Cuál es el riesgo real y cuál es puro ruido?",
+   "puntos": 9.93,
+   "oficial": false,
+   "estado": "Sigue",
+   "desde": "2026-11-25",
+   "fuentes": [
+    "Bitcoin News",
+    "Changelly",
+    "Coin Edition",
     "Cripto247",
-    "Economipedia",
-    "FXStreet",
-    "Traders Union",
-    "Yahoo"
+    "Criptotendencias",
+    "CryptoTicker.io",
+    "DiarioBitcoin",
+    "FM Del Condado",
+    "Infobae",
+    "La Nación",
+    "MEXC",
+    "The Coin Republic",
+    "Traders Union"
    ],
    "formatos": [
     "Largo",
@@ -1262,132 +1235,73 @@
    ],
    "notas": [
     {
-     "titulo": "Bitcoin BTC (BTC-CAD) Precio en Vivo, Noticias, Gráfico e Historial de Precios",
-     "fuente": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LS19VOXhaNmFScmFJbklLd0V1azdSTkFxODUzLUo4LUlaSG4wQXRFR3dvYnhCT1puUHozaGFlT2hhQ0l0RVQybGxHREUwRUs2QVZkOU9R?oc=5",
-     "fecha": "26/11 15:52"
+     "titulo": "Ballenas de bitcoin compran más de 121.000 BTC pese a una caída del 29,5% en el precio",
+     "fuente": "Criptotendencias",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WVzRpaF9GTE03RkV0ZktKR0p5Ry1SRzBZNmdOdjJmRXNINWozQzJOdGxXS2tUaDMzb09fWHlXWjg1dWFMcTFjLWd2SDlzWHZTNFdKVE5OeVFQMnpUbjAwcFdSZ0Z2WTJMYjFsQWQzdG4?oc=5",
+     "fecha": "27/11 19:01"
     },
     {
-     "titulo": "Los 3 principales pronósticos de precio: Bitcoin, Ethereum, Ripple – BTC extiende su rebote tentativo, ETH y XRP suben ante el debilitamiento del impulso bajista",
-     "fuente": "FXStreet",
-     "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQbmZtT0tScFRJdGFMV1BmRjRUZFpMMlJ5dVY5MjYxYmFzZWlMNXc0Mmx2NFI4QXY1aVBwckRrR2JhYnpqVGdEZndEQ2F1cUxud3I3SXcxWUNERU5kYl9FYXd5aW9ZczgyRS1pak4xT1dSLXctMUJHd1RfdlZ5amJ6R1lzd0YtZUt6YVhib3Y1dFEzcjR0cTdoek9PRzNuTzlNVTdCd29TYlBqOC1aY0FxSVFGekw4clpuUFAxUVBjQjdVX1I5M0tJOWNXcExLWXhsaXZ5TktaX1B1bExBVExoTmlrcGxCTHJsb2NOcFBGZDRxM29IdDdmTE5nUWQxbnFqR2ZIU0J1cVpDZ1liOWM0VnVEU2FMdkRPdExkWGEweFRMQzNpeUN4algwbWVaMGRSazhfbzc3blg2Zw?oc=5",
-     "fecha": "26/11 22:11"
+     "titulo": "Ballenas de Bitcoin acumulan 121 117 BTC; el precio cae casi 30%",
+     "fuente": "Bitcoin News",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcWxkRjVvdlBaLXhyVmpTdGtMcktGN24yME9DYXMtVjBXWjg3UWZoNGVzRjRSUWVtQlBWNXB4MmhzX216dG1NcENwWEZkeEFJTGtKeGllOHAtckQxbXh6ZUpCSU1hemV6VGpsbkVldXRxcFo0TnMyOVc1QXpubUViYXFtSkZBTF9UckZuQ0ROMlpic3RUandZRjNRQk80S2lvZGR4RGQ5UjEtc055MHVYN2NkOFM?oc=5",
+     "fecha": "27/11 19:16"
     },
     {
-     "titulo": "Bitcoin BTC (BTC-ETH) Precio en Vivo, Noticias, Gráfico e Historial de Precios",
-     "fuente": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fNmRRYnVuX3lSR05sSWtkRHFUeTlnbERUNGNWVkhVQ3ctcFk4NUdNN0xOLWNqa2Q2aDBoWER4MWUxRllhM1d2VWtSdjBoY2dnc01DY2JB?oc=5",
-     "fecha": "27/11 01:41"
+     "titulo": "Precio de Bitcoin hoy, 28 de noviembre de 2026: BTC cae 3,74% y perfora los USD 60.000",
+     "fuente": "Cripto247",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWnE4Y0kwYUtpSWh6dVFuc0puWThCd21Tc05QQnJUeUplbVMxZVdTdm5ZczI1QWFMaWxfcUVTMUs4dW9pVE54ZG50TW9uc2N0dHk2dkd1T3VsaURaQ3Ewb3piakxQNnFCQzlxclBzT1AwM0IxQkl5YnRwNk84V054Uk1fZnBrbjFycGVHaG5hV09oeS12UV8tdzRqZ2VhT1RkcFI4bU0xd3hLVFpkOG1mUi16b2x6UHZuRTljMzNJR092N3ZVdDhUTA?oc=5",
+     "fecha": "27/11 21:19"
     },
     {
-     "titulo": "Anthropic ya cotiza por debajo de su precio de salida",
-     "fuente": "Economipedia",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcWY4b0k2cnQ4T2pObVBodk1tUnJCMVV0VnFuWWh2b2xHekk4Um1JVzU4S0hySHlIbVV6aWJjQkN5NFZUTlNpSnRnY1pHM0VuTjgwMVRxb1ljOUw2WFlWVEhCNlpFRjJnZjBIUEJCRUVFbUVMQmFBOWJhSUFPMTJIZFFEZw?oc=5",
-     "fecha": "27/11 04:10"
+     "titulo": "Bitcoin (BTC) cede terreno y pone a prueba soportes técnicos el 28 de noviembre de 2026",
+     "fuente": "DiarioBitcoin",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOHB0VTAtTVhUaXQ2STZ1Z3pjS3RmMEpaTjlYUlhQZDVQM3ZqYmVGWVJNU3IxVGZfZUwzenAwUFd0QkpjMHFYaTlPWDk0QWw2VWtQenhIYkVybXJNbFF6aXM0OVpYTlNDOEZuYmZMU3JZZnlncWxjYURLWDUwVHRyVENCR0w5NkdPT1dNZEVvLW5PVHk3dkRXbzFwT1N4d3pYZkQtV0RvVDRmUXNhNWF6RlduSVpRNld6ZHAxN1dmaHFHanM?oc=5",
+     "fecha": "27/11 23:04"
     },
     {
-     "titulo": "Ethereum ETH (ETH-BTC) Precio en Vivo, Noticias, Gráfico e Historial de Precios",
-     "fuente": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lclh2T3hzQmk2RmROQWdicDh3UzhtTThBN25BVW5GVVpseEpfTWN5d1RrRDJuLXo1SWRJX2JNX0ZXb0VaZkRoeXJHSXhzbjdYZE9BNU1n?oc=5",
-     "fecha": "27/11 08:56"
-    },
-    {
-     "titulo": "¿Por qué ha bajado hoy un 10,8 % el precio de Official Trump?",
+     "titulo": "Pronóstico del precio de Bitcoin: alto riesgo de nuevas caídas si falla el soporte de $58.105",
      "fuente": "Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLVV1V1cwNXhEblZYaVd4aXBHNnJWSXo3MldIMmNoYXdTekNyd08wWndTeURJaHZ3VlloVF9SVlRES1VrQVFGMlZpVFhhYTlEMGtUekNHbFBWUF9mekMtaFlFVWZTcG5GU3BNcnFacTBsdWpGMDBJVERtaVlYMFdhbFhkcUkwRThqT0JSOFNTM3NvSllNdFctTDVzV1lTTGU1ZEpvSC1FUlBMa2M?oc=5",
-     "fecha": "28/11 02:03"
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY1FBNEhueGY2V2hfaUwtMVNlOXE0NmFxbTlVckhXR25uRTh1TVFDUWFHYVFLQmVJa1h5cFVES0o0RVIyeXZCYTJaMVdBS2FNc2lEbVJSSnBqdmhoQ2JWX0JCOWlSWXJMZTk1Z0VnbTM5NExCMlJSZ0JiRFZKaTVldi1Od0lzOTNPd3ZtMHcyTElsNnlFRTY0REJJYUt6WDNkSVhnblRhTQ?oc=5",
+     "fecha": "28/11 00:07"
     },
     {
-     "titulo": "¿Por qué ha bajado hoy el precio de Ethereum un 4,8 %?",
-     "fuente": "Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOREdsT2c2TWN3MjdFZHltLVY3OUpaX0RiYjY5WEY1TUJFVEZaLU4wNUxkUks3TG5FOWhTb2RTYnBDcll0RENTOUlwSEhLWlY5cnB0dFVLZ0tlT3J2WkswYmdmSi0xZTJOOFRLUDFDRVdFQ3lrX0FiTGN1empuMy1yLVQtOVd2NTZJUFpKY0V2WDBZaGV3QXJJdFowR1NNdldmbVE?oc=5",
-     "fecha": "28/11 02:25"
+     "titulo": "Precio del bitcoin en 59.600 $: 8.º día de salidas de ETF",
+     "fuente": "CryptoTicker.io",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOEFhNWxveTR0T3piMkUzUTVkd3BsUUxPVWd2a2kyVUJKSC04d3pXVkFLd0NxMzVuZmV0Q3lhOWpxRnNtN2lwVjQxWHphY25YcHpIYmdpY1YyeExwOG9BeGZsLUpCaDdBaUtfVnNjMkZ3VzVsRVNiTFZWcHZ5cVNjelo1dXFnQQ?oc=5",
+     "fecha": "28/11 03:22"
     },
     {
-     "titulo": "Ethereum hoy: cotización y precio del ETH este sábado 28 de noviembre de 2026",
-     "fuente": "Clarin.com",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPajhDeEJzd2h4Z2EzWUgtUWc0UTgtekRQbFlONG4zeVNjLWlqeHNfMlRhdnJ0c090T05jc0MxQjJLWUZYb1lmLWpEZ0pSTnNrXy1EMlc4UlBjMGc0Yk1TVVNWNnQ4SjlSNklJeERNSzNDMzZJNS1YZXFjY3c5UjlyUUdDZEJCcUZ3R1RreGtnbmtoNnNrd1UzTWQwc3F1MmY2RFFwTERZV3F4WXpVcFYxMXdzYWVqTS1MSmVaVnFiQ3NTOTZF0gHKAUFVX3lxTE1jVVE4S2pmdTZQSUZFbWtwdElyUHIzYlNzelU0ZGxTQmdjdElGN0ZwSTliZWJJOVNacV9DTFVSTEJUZEpoMS1ncTJWbEtra2ZDWHJsanZtRFBGNEZwbTFlWE5nUzBnb2I3X0c1bUUwRzY4Mm5BdFpkenBLak5GWldNUkZFZTF5NlRtZUF5Uzdocm1wRWJQNnNJeGdySjNwcTJWQUpfUlJvYzhKdGRJRlZhMlJGekdqbnZPSklVcmZUYUZHVlQxa09NZmc?oc=5",
-     "fecha": "28/11 04:30"
+     "titulo": "El precio de Bitcoin se enfrenta a la prueba de diciembre tras un noviembre débil",
+     "fuente": "Coin Edition",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMHlVRVY2d1VaOUd3U3lsYlFwb09ibENRRUNtbDRtY2pCcWpwVG5UcFhqWmdyMk1Zb1RTU2VaMVl5cExOeEhkWWphRHVCd3o3TlBJZWpDa2dNdzY0c0h2VTF4dTN6YUxjRnBnLXNWU004Q3BNM1JKa0ZCQlZNZFlPNXM1RE8td3Z4S09QRDZMeEdvWDk1a1J3VllodU0teTRiZmJGTEVFRnZwVUdmMXc?oc=5",
+     "fecha": "28/11 04:03"
+    },
+    {
+     "titulo": "Bitcoin hoy: cotización y precio del BTC este sábado 28 de noviembre de 2026",
+     "fuente": "FM Del Condado",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYXctb3ZjUTUyTEFGeFJ0NE9NcnFJcHlob1VGajl1V2JkREdYS2lSYUlNZ1haTEFsbWk3M014a2ZNaVNRbDhPMFM3S0h1bFJscTBnbm1DcHprTWl5eC1XREF6SUxlSUstZVN1NDZBRWgxdTVWLUxkN3FBTFZPb0Q5blpkSkllQjRHeHFvZkpIUHZ5cVV4cjFGOFhNeF8tS3lYVGQwdXhB?oc=5",
+     "fecha": "28/11 05:30"
     }
    ]
   },
   {
-   "titulo": "Bitcoin rompe la racha: primera semana en verde tras siete caídas y cierra noviembre con -20%",
-   "tema": "peso",
-   "tema_nombre": "Peso y dólar",
-   "angulo": "¿Qué significa para quien gana, gasta o recibe en dólares?",
-   "puntos": 10.6,
+   "titulo": "La economía argentina pierde impulso y queda fuera de las 100 con mayor crecimiento del mundo",
+   "tema": "mundo",
+   "tema_nombre": "Economía mundial",
+   "angulo": "¿Por dónde llega esto a México y a tu bolsillo?",
+   "puntos": 9.86,
    "oficial": false,
    "estado": "Nueva",
    "desde": null,
    "fuentes": [
-    "El Norte",
-    "LatinUS",
-    "Merca2.es",
-    "Periódico Zócalo"
-   ],
-   "formatos": [
-    "Short"
-   ],
-   "notas": [
-    {
-     "titulo": "Peso liga siete caídas al hilo rumbo a su peor racha desde 2021 y cotiza cerca de 19.70 por dólar",
-     "fuente": "LatinUS",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUXN0YnJHb3ozSjZSRTJ2REZMOE9Zc2ZRSEdicG5zcGNodzQ3OXl6cmtwLUp5MXV0STdJLWJub2ZadEF2VWZzR0xmZEpzcWstMENjcHdJS2hRc1UxZEFpNTJDLVlNdUNUMzFmdzZXTmhtdWZZMlJMbzdpTXkycDJMdnFtNHJrLUdacUtjQnYyWm1wTktLUUxnd0M5TVB4d3E4d3BpN2NSWjUtNVQ3dEVKeFBXb0lCVmx6R0dFOVBPemliYW1NQl94ek1mNkFIRWI1YVlLa2Rfak1OYXVsRV9NRg?oc=5",
-     "fecha": "26/11 17:04"
-    },
-    {
-     "titulo": "Frena peso racha negativa; cierra dólar en $19.65",
-     "fuente": "El Norte",
-     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc1NQb2MtSGNQcWVpQThsd1J3R0Y3V0pOX3loSlBJMjRXa0tiM2s2ZWpVQ2drbWc1Tk1BYy1EY3NvZUltNlVGdTlOS0hMb1V3aVJUeHFxdlJDcVMyVXg3UEJkbEwtWmRGMkRxMmVJYjI3SzE5a0xQcWJQR0pFMUwwY3J5R1VqY1VyS1pWQWpn?oc=5",
-     "fecha": "27/11 18:09"
-    },
-    {
-     "titulo": "Peso frena racha de siete caídas y cierra la semana en 19.67 por dólar",
-     "fuente": "Periódico Zócalo",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdDl5dnJzY3NrNldYQTBUWGlwRjNiMVRuRE5oUzl0WTFfV0JqZVJNU0VUekY4WGN3cEZPR05rb2JGTHhzdTZENGhnMFJBWUdOZTAzT1BvcVlKWGd0b1ZWVGxCVXN3dk1yNUo2SXc4REo5ZDNTaWxxdlhGY1JvMEMtcHQ0VmlLSlhjS2F3OTdnUW9TTlQ0aFlUYUFLazh6QQ?oc=5",
-     "fecha": "27/11 19:40"
-    },
-    {
-     "titulo": "Bitcoin rompe la racha: primera semana en verde tras siete caídas y cierra noviembre con -20%",
-     "fuente": "Merca2.es",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBoa3U1WXc5UlJxdnJibXRicmF6aGhPNWNzQ0ZlejBCZzg2QXZBT3Y5S2t0bVlaUTFpTDA3XzhtT2xSbEpkMGN4TFhJbzN6YXFocXBESFh4LTNvVWgzcFk4WFNkOGZBSmJOSDFRdDdlUU1ySXNDaGZBRnd1cEM?oc=5",
-     "fecha": "28/11 14:31"
-    }
-   ]
-  },
-  {
-   "titulo": "Banxico eleva a 1.9% su pronóstico de crecimiento económico para México en 2026",
-   "tema": "comercio",
-   "tema_nombre": "T-MEC y aranceles",
-   "angulo": "¿Qué productos y empleos se juegan aquí?",
-   "puntos": 10.13,
-   "oficial": false,
-   "estado": "Sigue",
-   "desde": "2026-11-26",
-   "fuentes": [
-    "Alternativo.MX",
-    "América Económica",
-    "Chihuahuaexpres",
-    "ContraRéplica",
-    "El Cronista",
-    "El Financiero",
-    "FintechExpert",
-    "Heraldo Binario",
-    "La Hoguera Mx",
-    "MVS Noticias",
-    "Mexico Business News",
-    "Nación321",
-    "Plaza de Armas | Querétaro",
-    "Sin Embargo",
-    "Tabasco HOY",
-    "UDG TV",
-    "UnoTV",
-    "eltiempomx.com",
-    "https://www.elexpres.com/",
-    "julioastillero.com",
-    "sipse.com",
-    "vanguardia.com.mx"
+    "Ambito",
+    "BAE Negocios",
+    "C5N",
+    "Diario El Norte - San Nicolás",
+    "Diario Río Negro",
+    "Diario de Cuyo",
+    "Infobae",
+    "Rosario Finanzas"
    ],
    "formatos": [
     "Largo",
@@ -1395,69 +1309,73 @@
    ],
    "notas": [
     {
-     "titulo": "Banxico eleva pronóstico de crecimiento del PIB a 1.9 por ciento para este año",
-     "fuente": "El Financiero",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQU3NYRGViYVItZ2tKNmUyUVRXdW5sTnB3a05PbUl3cGNoRUI4UERsSlBlTmg5VTkybnNRRl9wSWpMUkZQX3VReE1Cbmd5X2taM3lvaTRabUNuS3pyNVhnQWxiRVducWJFLUtuOVFSdWphYWtkOTltUDhYZkxTck92N1hDSlJsdkFOYXhCWGdxc085b0Vpd3RvbkxwTmJrZjhOVkNnNDcyeDRsZ3VXQ3JKQ2V1aEFKTmUwMDREX21NYVNuV3NzXzltR0VR?oc=5",
-     "fecha": "27/11 03:05"
+     "titulo": "Argentina quedó fuera del top 100 de proyección de crecimiento económico en 2026 del FMI",
+     "fuente": "Infobae",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdlltYk1oUHdoOGtvWFo2TklFQ2w4MjFDMEZ5aGpqZ0xURXpVWEw5YTF6UnRfc0lObHRud2dPRWhaTWRDd0pkM0t2UHBzWnNYeUNzZnBmREl0T1J0eWpaclVpZHpSMFM2MWRXbUFFU1dMT0MyanJpQlE3QmlrVGVIZzd1LXRkN2IyQzh4MHRpYlRzLTU2b0pXYVdVRHY0X0JGY1I1Qm92LThaTVVPN2NOeHZSb0N5ZkEzek1zM29vTk93a2lFbnJOUURsWTJXZ9IB6AFBVV95cUxNV2VleU9pSFh6X1JFRnIyMFhIc0tsZExtTFdzc21NWVNDLWZTTUliNTZXSnB5TXFfVy1fNEtwejRHR0NEaF9rTE9UUXNSckt4QUN0WnFCMV9CbG1uQzJZeHFBX0ZnSzRmWVQ4S3haTkg2OWFzQzFFcGZpcFQtcU1QbFlnMllKOHMxLVFIRFZral9nVF9GZ1czWjRvSjdQSnBxMXpEdHJETHBNZUd3Wkk5Mml1UDFzVzJDYnF5WHNrVTdMU0hrUXRRYjJocDd4d2FMY1lMM1NEcms4OEpMRFBubktxcVNjRk40?oc=5",
+     "fecha": "28/11 15:12"
     },
     {
-     "titulo": "Banxico eleva a 1.9% su pronóstico de crecimiento para México en 2026 (nota de Miguel Ensástigue en OEM-Informex)",
-     "fuente": "julioastillero.com",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZmVNS1F4UG9rdFhiTzJuVk1YUHZCYVRDbEFZRnFuSVNCbUxVZkVXa1hDN2VRdFZ4aVloMlFPR0hENTBJeVFQUTZnVUswQkZmdjlyTFdYMDhXUDBsZDNDblJua1hYTVZUNmVJTWl0QndLejFJLUZnY1hUbGI4T2todjVGcUFzQVdISUhFcUg1N0R3a2JreDBkbFBHZzE?oc=5",
-     "fecha": "26/11 14:55"
+     "titulo": "Argentina quedó fuera de las 100 economías con mayor crecimiento proyectado para 2026, según datos del FMI",
+     "fuente": "Ambito",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc1djZ1N4WW1DOHZLNFlocUhrOTFlVzJQQjA3V05JMG5kTVdONU9Xai12N01Zak94WExDaU1NZ21ZNTV4dzh4cjNlMVNJRnFBX1JUSi02WjRQTFFmQXFNQ3IwZEtIV1ItYm84cjMwbWdDRWtJbnh4RncxN3RxYXFWaFZZMmJhV3J1OGF4YXdhZkl4dXNFR1BoUDhRdUxjVWlZMmJLNW0xcERDS3ZkWk11Y2tZdW9lQlJ0UGFzOGNjc0xUNnBX0gHKAUFVX3lxTE5rZThuLTRyQnZjX2oycExEUV9tWUNZWFJ1aHcyZjNjMnh4TEMtN29HZHZ6WDY5TkMwZkNwWTNkYXViQldrWURkcFF2VTBfRzl6Zmd1XzFWUjhua1NBbUs5VlF2bUlyNHo2X1hFb2oxb19OaUV2VHJKM3NiRXVNZmwzSWNYaFdQQ25YUktfX2dTVDhvZ3hWT3BNQVBMTlBlZDRqT2haXzdGdDgtTHlvb2R4a3JSVG9HdTdIc0RCRld0blFmWWxrakQtclE?oc=5",
+     "fecha": "29/11 06:56"
     },
     {
-     "titulo": "Banxico mejora pronóstico de crecimiento; prevé PIB de 1.9%",
-     "fuente": "vanguardia.com.mx",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHF3bzFQVlVkZUR2XzJqQjB6N0hNQjZZRFF2OGxfQmt3eXhqaE04RjV6SDhiSzJLWE80Z3d5blRPLUxieEVXek44aFZwZ2pzeGJfMXJhdGNTNU9BTTQ0OWQ0UGNvSXoxSTZPSGZxZlM0NDNqWlF0SVFWY1NXaWIxd0tVVWJmc1FvOG8zWkZqZ051cWdsbzZqTFJ3VTJLOU9JTXc?oc=5",
-     "fecha": "26/11 15:00"
+     "titulo": "Argentina, fuera del top 100 de economías con mayor crecimiento proyectado para 2026 según el FMI",
+     "fuente": "Rosario Finanzas",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYjVlNmhWZjNITU1mb0RULTdRMmtNM1htMEkwd2FCYmhzNnNwU2Q2V2p1Y01IaW5XM2RWZkUyTklJUkN2cEpSSXVlbXBRbzBvOXhQMURqcUs5YTlEd1FWbkFhR3JjdmtNWGZUWC1GREkyMWRqN1ZBQkYtSm9HQnNza0dWSE03X1ViX3RWSFVTdTJPZkxmMENOd0VvcHEwN0ROaGg2ZWVFcHVJZGprcXl6c0s5bWYyaVZNWFVva0Ztak1EazJvZGRaVXhmQXI?oc=5",
+     "fecha": "29/11 06:56"
     },
     {
-     "titulo": "Banxico sube a 1.9% su pronóstico de crecimiento económico para México en 2026",
-     "fuente": "Nación321",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdTJ1V1dyMThjbDNnTHhFRnM5dlBxSW81ZFVtSEEtRFVjYmtxcGtab1FwS1VNN1Foa2dEZDVmZEVKVm5XZUlIekZ4djBPN05FRUZkVUN3QS1FUWxHajFIZjVZUHpiV2djOURuQVdoa2tZQmlWVDdNQXd2WThhazc5VGVCWnJ4YjZpZk13aFcwYmNMUzZEWXExRkJVN1hidW94RUZ3V3VCekR4MUdVbVpGTFRfcWZVZUxUZmJmWGVoVnU?oc=5",
-     "fecha": "26/11 15:03"
+     "titulo": "Argentina quedó fuera de las 100 economías mundiales con mayor crecimiento proyectado por el FMI",
+     "fuente": "Diario de Cuyo",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTHhjQlFvdmVGQ1Z5eFowYWszbHpZcVg4dEJySnEwa0pBOFFtTnJ6SDZYZkRPZkVOdy1YdlJWTHZ2UFBBRUhhVm45dnhqSkNOaFZNY2IyNWNYWU9ZaV9FRk5BX0RPaGZKcWZvN0NaanlfQ2JYbDNBeFFDbTNUZ1FZRTlZeFlLRkQ2bjhzU01xRXZoRHRGRWdpRk1iaS0yNG8wdW9hcnpGempiaFA4TF8zS1NuZ1NSNHN5N01lclVJUHpPcU5HYjBLRUlrRU1Eb1VN?oc=5",
+     "fecha": "29/11 08:10"
     },
     {
-     "titulo": "Banxico eleva previsión de crecimiento del PIB de México a 1.9%",
-     "fuente": "Mexico Business News",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFN0VGpYcmRPenJwaDR0cHgwejd0a2FfUUpFY3ZCa2wwUy1oR1pEQ2ZkZzB0eXdCRVhMbGFpb1d4ZDkwZ1lGN3B2NXVoMkNRejB1dnZhQWtqTWxMXzRUcFB2UWIwWWE0ZFZBS1FKODdZOV9CS3ZVbW1kd0tjclNrbzRxQXh5Sl9QTC1nY3hCRWlzbVVwbzJHcHhCVEtzTFZrNlFqNGhB?oc=5",
-     "fecha": "26/11 15:31"
+     "titulo": "Pese a los datos de recesión técnica, el FMI proyecta crecimiento para Argentina en 2026 pero fuera del top 100 global",
+     "fuente": "Diario Río Negro",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSUlLU3ZtOFM2WElYNGNsaGtFTlN6Nk03WUk5SW1PWmZXaEZlR0lsSnNVekdEZV9zWUZiNUVjNGpudFU3V1RQemVHY1NfbXA4TFZnclJ1N0RjblNvX3RFNmhiLTY0QXA2SzNVWVRCZFZvcmtYSHlrSnhsbHptZWJKc0FiclhMY1d1THN4VFdlOXIxdWx4ZXJJMThhMEowRk9DS3pzcWpHaUxlRk9BWlliaDZVbVpSRkxUeDZEdmVBTEU5UG1GN3FVbWdzdkNBQ3loaXZCVHFsc2Mxakc2V2U1Rl9SbmtxTUZpZ0tQQjdpNVl2bmd4VnfSAf4BQVVfeXFMTmVJRF9KbkF1aTAtWmktZ1VfRF8xY1p0dUFTMWh4YnVsVUg4bmN6bTBpSDAwZlJ0M0lzaTVNSmpkdEg2amF4bGNpRzhIT1VMZHlGZWM4U3RMMktxa0YwZmVZbktpM2R3elFaM3hLdFJ1ejBPX0tuRGp2eHpSU3V5VllfQTZyRmU5SS1vRHlqRVZqMlhYV0xBQVhwVlBNTWdGRzZVd1VERWFsN2pLWHV2MUU2QUtGQUFkRXNkNEg1VldCUlk1NzdhVGJTWDZjaDJqd3Y3Qmt5REVFX3hqMTlQUnp3bFhKeXA0T2h1d2c5U1JVSXRiQTRGOFM5Y0xBN1E?oc=5",
+     "fecha": "29/11 09:08"
     },
     {
-     "titulo": "El Banxico eleva de 1.5 a 1.9% el pronóstico de crecimiento para México en 2026",
-     "fuente": "Sin Embargo",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY1Zzb1FKUDFqX2VTMDVqdnJvSERfOGdfelU0MjhTc243V3ZOaXJtM19iUjFhbkluWXNPcGhZNDZxdzVDemcwWjh5cl8zTFJfNnJDUnlYSFk1b3FxR2ZfeVBUY1dfMFlrYjd3NGJQNFhkUnRIbkJQbVhhUlhhMkZNa1R0by1WUlljUjI4aVFhclB3Wm4wRnNldkxZbkNvRU0yemVxWm9udzIwNzFoQk1neXJFcw?oc=5",
-     "fecha": "26/11 15:38"
+     "titulo": "Argentina quedó fuera del top 100 de crecimiento del FMI en 2026",
+     "fuente": "BAE Negocios",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSnQ3MXk4TW9Zc3l4bTBTaS1iYmtiWkZFUlNwVkxJZW81WFFscUNIRFp6S0xzMXJzdWdyQ0xqLUZpWE0xWU91NkV6MjhjSEZ2V3c1Nm1OMG9fODJjSzNlSU43U25hWGRZRFVzVjk2cnlVVnNnaklWbXRoQkphOGN6ZDdNNDJRdVNnS2lScGZoeG5ZUjJvemZObjlGRUtJU3hVNmxyMnVMZTdiMFBaUnBJLV9lcjBYUl8zZW56WUJqaVRwb3pvcXRHa25aUzNVSjlMVXfSAcsBQVVfeXFMTi1mMVU5cDRDb1RieWJMT3FNMEZHRmMxa2NCMFNyRFhfMjJpMXNUS0JlSXNzUU1sN0ZhS2M3Q05pRlQ4b2RBTE9iMXNuMG1kZUxzNnR6Z2ttNDhjVVFPNWZQSFJ5ckNtanVFbV9NZXBjZkh0ODRBQzAzQ1RJNHlhYTc4MExGMFlUalI0ZU5EQzF3NkxxUXRXZGpGemZJdGpPR1RpUmRGVkVlaHVqWlpXbGpPMlFYeWdnSzJUQzZlU0FpNWNyaG9ZYXZkMEk?oc=5",
+     "fecha": "29/11 10:40"
     },
     {
-     "titulo": "Sube Banxico a 1.9% previsión de crecimiento del PIB en 2026",
-     "fuente": "Plaza de Armas | Querétaro",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaTY2ZzRTclRNWE5nMmt3ck5uc3lLeURzRXBnd1YzZElhZlhpRDdZQ2N4Y2hVWXMxdkRzMVlKX2pueWVuQkZoUGRpdWhFMXZxbHBvTklneG85LU5RSEk3RWdSYXhuZkN3MXcwUmk0VTJlaml6Q2w5ejBVVXViRk9GZmQ1LTZWSS1mUERmY3NUY1cyUQ?oc=5",
-     "fecha": "26/11 15:57"
+     "titulo": "Según el FMI, la Argentina no estará entre las 100 economías con mayor crecimiento de 2026",
+     "fuente": "C5N",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMHNsaG9jX2duWDlNc2hQcUhPSExhd0x1UG1ZU2ZWT2h2SXVIOGlvWmhBQlE0MWl1WHM1WWdSZU80QXZxRGhoVmpOVEtWY0dVb3FWazk2cG5uZ1g3OU9DNk4zZmtBeGZZSmJUQXlUVTZ6M1c4Y0xPZ2dpVGt6MlBxMzZXNk9FdXdVSndEUmN3MkQxZVpURUNMeS1NVk8zSUpQblkwYlRZblAtMW9kMW5BVVE2NNIBuAFBVV95cUxPeEo1emhuaEFUVlpVZHJPZ1lOM1ZvZDNiX1VRN2VPMDFkX3FOS1Jqb2lkZC1IMTZBbmdqUHNnLXdJMVp4UHdCOUdGcDZ5Sm4tWGRpejNUbTZ0ZERubVVLS1hLNDRPT29KTHNFSzRneHdhRFBvdW5EOHJnUzQyeWpUMmNuaWgwZWVTMmo3UUcxbmlva0ozMGNQaDhrcjdJbUs0MTBSVThpa3BrUnQwdmhheTdVQ2lMaGlV?oc=5",
+     "fecha": "29/11 10:57"
     },
     {
-     "titulo": "Eleva Banxico su pronóstico de crecimiento económico para este 2026",
-     "fuente": "MVS Noticias",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNkNGZ2RPUXNEUTkyb2M4dEN5VmZqdzl3bGxuTlVGeDFtYTBXb1JxdkE4Qmt4TDc2TXVyWDNXa0czaXpyMHhNNVNBSFVnUTNsOUZhZ3FUWk5rcmFKU3pUWDlYRmE1ekhLS3ZERHNOa1IwZE1Ua0Ita2V1YjBCQTNReXBJVC0xLTFaR0Rvc3V0QjBndTVxV2JoQ3RZNWswaUMxVmY4NjNBNC01bklYdWI4TnE0anZtUXZNY0xKbnZMSkk?oc=5",
-     "fecha": "26/11 16:19"
+     "titulo": "La economía argentina pierde impulso y queda fuera de las 100 con mayor crecimiento del mundo",
+     "fuente": "Diario El Norte - San Nicolás",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT0JGS3Blbnppd0NXdFBqRnptOS1aYXhTZGVaT09iSFdIVFMxOVFjeWMyLVZXOFlWYzVRcmlpTFFYbHJXSXZjakVHTTZLRjJhTzZJMElJd3FMdE5WR3NSaW1fOTU2T1lPQ0d5YTJnZFJDamw4SS0zc0Rpck5SWnBQRl9QUjQ0NDhtaUF3UDBKSEVBVWlSU2FXYUJBQ1k1anh4ZXZCaS1uQVg5SjZjNXp5OGloSlI2RlZtaFpKTXo1aGQ?oc=5",
+     "fecha": "29/11 11:54"
     }
    ]
   },
   {
-   "titulo": "Oficializan presupuesto federal de 10.6 billones de pesos para 2027",
-   "tema": "finanzas_publicas",
-   "tema_nombre": "Gobierno, impuestos y deuda",
-   "angulo": "¿De dónde sale y a dónde va el dinero? Divídelo por persona.",
-   "puntos": 9.41,
+   "titulo": "El FMI ubicó a la Argentina en el puesto 127 del ranking mundial de crecimiento económico",
+   "tema": "mundo",
+   "tema_nombre": "Economía mundial",
+   "angulo": "¿Por dónde llega esto a México y a tu bolsillo?",
+   "puntos": 9.56,
    "oficial": false,
-   "estado": "Sigue",
-   "desde": "2026-11-27",
+   "estado": "Nueva",
+   "desde": null,
    "fuentes": [
-    "Columna Digital",
-    "El Heraldo de Saltillo",
-    "HOY Tamaulipas",
-    "sdpnoticias"
+    "AgroLatam",
+    "Cuestión Entrerriana",
+    "DameNoticias",
+    "Diario Huarpe",
+    "Diario Neuquino",
+    "Diario de Cuyo",
+    "El Liberal",
+    "NoticiasNQN"
    ],
    "formatos": [
     "Largo",
@@ -1465,336 +1383,280 @@
    ],
    "notas": [
     {
-     "titulo": "Presupuesto de Egresos 2027 se publica en DOF; gasto superará 10 billones de pesos",
-     "fuente": "sdpnoticias",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPS1pzbWRjRzV5U0VDeFc4T1hkZkY4REZTVkRrR0J2eFlqLXFWYUhpNGtMV3NhcEUzQTVjdzI3SGVQZm5Ya3IyWHZ0aG9CamZLdFZpZlUwQVR2aEpyQWM4dFVta2dZTEpzak4wVy1aMDhuUDFkSGFOLTlsLVczWG5vTlliTDM5SDBLSzNQVDYxUkpsQ1dkaUVMVWNFX0xJUi11N2hoNFUxWVpSZjFJNWFtbWhGVE5iem0y?oc=5",
-     "fecha": "27/11 08:54"
+     "titulo": "Argentina crecerá por debajo del promedio mundial en 2026 y quedó relegada al puesto 127 entre 191 economías, según proyección del FMI",
+     "fuente": "Diario Neuquino",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZ2IxNFA1LWFqc041eGhrSzh6OEFnNjRKR19pSGpCelRMSFdTaEJnZ3d5NUpRZ1NOOWNEeGdlY20zU2NMTFhNWW42N0ZuVG1MT0dTdnNKU0VpajFWNTBuREFDbmNleXpoa3l4aVotdndpOE10Z2czRW1xbjVZMEhBdTA1RVBWNWhZdUNsQzIyZERka1FmbmQ1Q3hpNUxOTnptdy1Pc0FXakg0SVBrNmI2b3ZSM2pDWGNYUDhWbUpoMldrOWdlaHQ5RFgwT2lIbWdEdkdCRGlVTmFSNFBWWElyY2pXb2FuRDdwRmtfVTMyNU1fUnNtUWJn?oc=5",
+     "fecha": "28/11 15:47"
     },
     {
-     "titulo": "Presupuesto 2027 se publica con gasto de 10.6 billones y déficit récord",
-     "fuente": "Columna Digital",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcjhNbWFrUHJuUnQ1MTRNT0hxS3Q2SUxmWXNHUExaOEJGaEczbzBSbWZzMWN2TXFyemVWSUJXbTItc29sNkhCQnE4UVFMd3JRRVl4ZHBmM2NIdlRkeW1IeFlQY0g1M0FRazNqaC15ajlmNWZscGZKRGJNdTFCVUxxVnRZN3FQSHJWc3o3UTJPZ2Y?oc=5",
-     "fecha": "27/11 08:54"
+     "titulo": "La economía argentina quedó relegada al puesto 127 en el ranking mundial de crecimiento del FMI",
+     "fuente": "El Liberal",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaUd0TGlMYXh5cjR5Q0VJLU5UenAwVDRnbE9ReUVSSVZPbmdnSVpGa09iY19HOFh2Mk1tQVRROWJFZy1vdTRKVXkwOEJKX3o5OWp2X1BXVG5QVnVWT3VxaXBZazlYdnNnaTlhR042UVpSb012akY4Rzh1WFdTNkRzOUZlSExKNWdxWlJQTUtid1JHYnBJLVZMbXNnaXliVTZlNldxcEx5QUFDRVk0TjYzcV9YZ3pRdFIxQTUwN3FWY2RweTd0eXQxc3ByTXl3QTlaamd1RF9EeGRZR0HSAeQBQVVfeXFMTVg4ZmxmSC1oZ1Z3OUlSRkh1Wk83SVV1X0hqdlNzOXNrRVhfSHdLWUdUUmc1U1JTcTFyZXdHbzhhNzZhak1RckYwMzJzbkRBY1pkdXdQTXQ1SGJ3UVNtcUthUVVCd09zalFCOXlHdVR0S2tEamY2aEo5SmoyZTlxZEg0VWlDMGU4MFl2WWd0aHlGMlJOdk44cmNMTDhGYWFGWVB1aTFaV215TC1SYmNBMmpKSHRTSVFUQkdaOGZLM3BkVWJjNHFraGFUVC1jUDNRMnlaZ2ZYV0ZUcGJETXc1QXdHamVj?oc=5",
+     "fecha": "28/11 16:30"
     },
     {
-     "titulo": "Publican en el DOF el Presupuesto de Egresos 2027, contempla más de 10.6 billones de pesos",
-     "fuente": "El Heraldo de Saltillo",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbjVfODViQ0dBTzJvVTVMaTRtMlhBcGtKa1lFc29CZlJUdzd1ZTZlY1hEQkhQblNOZFZrTkRSN1FuNU5DSlFfS1FhMEtxZDJscVdLR2FJaS1CWHBVejV6X0M4dWZXVUFaQlByWk9XMl9qTmdOT2hhYWRYOXdRT3FpLWtBZlN5VlpIcFdld3hMYmtqU0YwUW83V3dyYzNocURxYVlXSFFtdENZMEpHUVpueVV1Z1RGcUhRd0pSbm5WUFJkZ25pZVdWbFRHS0s?oc=5",
-     "fecha": "27/11 11:52"
+     "titulo": "Crecimiento económico 2026: qué lugar ocupa Argentina en el ranking del FMI y cuánto crecerá su PBI",
+     "fuente": "Diario de Cuyo",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeTFlcHB3U2dnQlNMZGFDOEpCck1pNUo5QmJlZDVxZnhxdGh4OE1xdURrcU43cGtUNnE1bFY4bGdBLWRrRlNHQnUwMUczbzdFQkM3UXVVUmd1czIxeXY5Vm0yWmotaHhvakJCWFZGX2JUVFZnM2RneGlSMTZqN0ljMnRIeHF1T09KbEJZZmpJLWNXSjVkUnRKVVhjV3BXUlZiNGhCTVpJaGg3R2M0SklVY2pmSHJpTTd0dVIyc2ZMYUZYQlpoajJJZ0tBSllPOGdkVlNMX0R0RV9XcWtQWFE?oc=5",
+     "fecha": "28/11 17:21"
     },
     {
-     "titulo": "Oficializan presupuesto federal de 10.6 billones de pesos para 2027",
-     "fuente": "HOY Tamaulipas",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQTZxUm0tTGdUMjFxNXpOQnVUekhnT1VSMk8yaDl3YWpuYjQwMlVCVW1nMUdLbjBNU1BNSk1aSHpSSDdya2c1N3JfRVpHSVBUY1lzOHRiaThDeVp4ZDJCQjdqT2ttNVNwemRZVjNlOGxGTFFmbUhncE5lLTYzZUtWYzJuanZOcHFKNEF1TVVVTUtrdWNJZG8zWXNtdEJnRExxdHZxVkdzZlIzZGlyZV9DaVo0TmZjZw?oc=5",
-     "fecha": "28/11 10:03"
+     "titulo": "Argentina cae al puesto 127 en el ranking de crecimiento del FMI para 2026",
+     "fuente": "Cuestión Entrerriana",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOGFLNkZJU0pWOF9XMjlqQi01bHZWWTNBejdiTEdndm5EMXdVU19sYU9kM0pNT2MwN2RzTmp6enlJelcyWDlFMWsydUlCQzlSQ1dqeU1oMmJuVktGOEN5WERIQ2hPaVBXS1Jsc3ozRm9NSDVKeEVUWHZlT1BUcmJ0WEg2dGVJMlJ3NjcyekptMGFvYURacnZqdlJNdXB2V1dEY0RYNmtJVnlUeHBEa3Ew?oc=5",
+     "fecha": "28/11 20:19"
+    },
+    {
+     "titulo": "Crecimiento económico: Argentina pierde posiciones en el ranking mundial y el agro podría impulsar la recuperación",
+     "fuente": "AgroLatam",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPb3VFTGdJZzRKeTJ0Rmh5b2M4c1RWN1g3aWhvZjhXQW5OT3V1S1lERW9TeEIwTGVZOFJ5d2twZ3N1Nk9xd1E4WFlSZU9jWkZEd1pXMmVIX2NkQnp1dTVzWFIyQWdQdXlNbnhSNFhSTVpES00zZGphMVhlQTdDS0tqbC0tNWl0SjhHdDU0ZlR4WjFxd1FFQ2tKVjhWYmVOZFZ6X3dOZ29sVUhNUzN4X0NpYVZBR21abEpkWlQwYW9XRHhIZGQ0aTFSeEFmcEhOTUFfS2IzU0o1Q0JUR18yY2lhaU82UmNXZk1NTldXZ0NId2txZzg?oc=5",
+     "fecha": "29/11 06:34"
+    },
+    {
+     "titulo": "El FMI bajó la proyección económica y Argentina cayó al puesto 127 mundial",
+     "fuente": "Diario Huarpe",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWGVWa0ZXTFN6UC1nV3ZRN1E0UFFVdFVVLVhmaV9rR2JjN2hqQzMxMWxySkdXVkpvSVZCVXZLa3RwMThMYVE4b2JHWjE1THFkUGlCSGVmal9qS0UybXh3a3RaQnB4bjUwLThCZ1V3V1FQdUhmQ3lHcW1JTlRzWnlZeHZua3dhLW11MzE4aTFoZUF1MEJFXzJjWXNMTjM1dDZPV1I4aXE0Wl9ZcXZQZUN0RGprcWJMQV9nbjBB?oc=5",
+     "fecha": "29/11 07:51"
+    },
+    {
+     "titulo": "Argentina quedó relegada en el ranking de crecimiento económico mundial para 2026",
+     "fuente": "DameNoticias",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY3Z4UW9KakRaUzZKa2h2S3BSWUQ3RjQ5OTc1TUVvdG9CR0FXNF9FS1d5dDY0STU4Ym9OTzVCYm9tZ0pwa3hNOGJveUNzYWZaMnFhZjJtUG1zckR4cnZldGszUkt2aGVVeFc2UTJJVGQxWWViVWl0azR5Nk9ZUEp3ZHR0dFRka203M2pBTzlnSXJCRWliVVI0X3Y3S29oVTBlSlVjQ25VMjJhSE1rbUpGZnB1YmJWT2k4UjI1N3RWdw?oc=5",
+     "fecha": "29/11 09:19"
+    },
+    {
+     "titulo": "El FMI ubicó a la Argentina en el puesto 127 del ranking mundial de crecimiento económico",
+     "fuente": "NoticiasNQN",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeE9XWTNYTHpULXhlQ0RrM2JVTVVueGJLb1dES09na3hkVFhHcmJPNm1jUUNLU3FMREZIWmF3Yk04Y09tMWdhc0lRVDljWjkwWWdfMWlReUViYnR4VnV2NThsRExoYzJTOFAtb0l2T3c0V0toaDZVSTI4MzBHcU9UaXJsYnR4RUhLSWUtRk5vZXJ2ZnBBMjJVM093RmZ0VGlIdF82LWtBY2dDYjl4SDZzWkdBTDc1YkVPUzdzdmUwejlwa0Nfbm1LYUlQaHFaTi1LU2M3Q1N0STliZk13Ym81RtIB5gFBVV95cUxQaDlhLW5PbTlQWDlzdzRhQzVPblh2aEJLMGc2Vy1sVml5S0RBMXBXcXBJMFpVTXhtSXpMSmpTdmlUX0YzVVdFU2FxNUJLeUVmSnU5aUt3RldlN1M3SG5QSmlFektpTjZMSC1sbE0wOXVpZjNZTHdNMlVPRVlGWktyMFgtZ01LU2hmcjhFZFVfc0VGME5QSVdtQ05BWWt4bENvOTBBUFNmelFGYTIzQlgwSG05dEVkQkc3RHZpZDJJU1EzTmlkWXRGYnZFQVJNeGIxVnd4TmRYdG5qVWNlUEotcHFzeTZnQQ?oc=5",
+     "fecha": "29/11 09:46"
     }
    ]
   },
   {
-   "titulo": "¡Te cambian la tarjeta y vacían tu cuenta! Alertan por fraude en cajeros de Veracruz",
+   "titulo": "Recibe Condusef un reclamo por fraude cada seis minutos",
    "tema": "proteccion",
    "tema_nombre": "Tu dinero protegido",
    "angulo": "¿Tu dinero está protegido y qué puedes revisar hoy?",
-   "puntos": 9.27,
+   "puntos": 8.91,
    "oficial": false,
    "estado": "Nueva",
    "desde": null,
    "fuentes": [
-    "xeu.mx"
+    "El Mañana de Reynosa"
    ],
    "formatos": [
     "TikTok"
    ],
    "notas": [
     {
-     "titulo": "¡Te cambian la tarjeta y vacían tu cuenta! Alertan por fraude en cajeros de Veracruz",
-     "fuente": "xeu.mx",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVi1HQVR5elRqZWFqYXZHaXd4blhYVVRBM1ZxUlFsX0NDZFNuVzRlM19JNU85UU9LenRTdm5ydXZyZWJUYmNmc2NPcGZqVTFLS1hjOGx1MjE1N0NwM3p1amgwMnQ1QlZsdENTbzNlUlJsRHpnQXNEZ0lJRHN5VWtxdF84aENPWnlGcG54MXhaeXljZzJGXzZlZjhjQ2hvTXJoZHNpWFBzenV3ZDhSNUJFelBlbHk?oc=5",
-     "fecha": "28/11 09:34"
+     "titulo": "Recibe Condusef un reclamo por fraude cada seis minutos",
+     "fuente": "El Mañana de Reynosa",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcl82NUpsQjJFSlhrcEFtR1FKVXVFbjZmUTBrVEdWbW1QQXlna1BPSWd3RHh3TjN5clZFNjhkZktJSzUyN2ctSXpXMVZha0dHamp6UF91T1VwdjlGNV9WNzZVSElZc0Jwdzk5bnNWdGhmcmdMSndoeTFNd2hJY0I3SVFObjYyRWpaTENlbUJkdllBbmRoZjhlWHVydnItVTUwb0930gGoAUFVX3lxTFBDODZqT2JYbm5VX1NOSXhFUlB5Tm1TOXFxcEM5RzcxU2ktdmlEZ2EzczVEZlZwYldsNnZNT2dXcnhRNWttZEFSMEdna2VtV2FUVm1HclZ1WHNGeTd2NGVjZHBvSWl6MWg0cHdEU0pJc3l0c0R4ODJFLUl0RVFScDh0SnpYZXItbF9WWk1BajZ5LXFaeFVQeS1qazhXSWtacHBVbGczUW1uaw?oc=5",
+     "fecha": "29/11 10:44"
     }
    ]
   },
   {
-   "titulo": "Estados Unidos presionó a Venezuela e Irak para que consideraran abandonar la OPEP, según Reuters",
-   "tema": "mundo",
-   "tema_nombre": "Economía mundial",
-   "angulo": "¿Por dónde llega esto a México y a tu bolsillo?",
-   "puntos": 8.77,
-   "oficial": false,
-   "estado": "Sigue",
-   "desde": "2026-11-27",
-   "fuentes": [
-    "Aporrea",
-    "Banca y Negocios",
-    "Benzinga España",
-    "Cactus24",
-    "El Cooperante",
-    "El Nacional",
-    "Informat.ro",
-    "LaPatilla.com",
-    "Noticias de Israel",
-    "Reforma",
-    "Yahoo",
-    "investingLive"
-   ],
-   "formatos": [
-    "Largo"
-   ],
-   "notas": [
-    {
-     "titulo": "EE. UU. presiona a Venezuela e Irak para que abandonen la OPEP, aumentando el riesgo de una ruptura en la organización petrolera",
-     "fuente": "Informat.ro",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMVhvektPXzM4SnJmWWUxSmkwXzljTlR2dl9TRkhpUG5OWDZsLXczM2xpTER3Q1NJbkQ5UUxZaTNVZlpzRWhGU0xXMktDd3Q4WFI1WHVhcDc1MEtVUXk5ZzFYVWRnbHFsWS1IQUFkQWdYRTNzSElraXFzZkdIZlp3RkJXZ3ZTdWh3UEFtb2p3OWRQWlQtc0ZQa3RnUS1MLUU1VWVkalRhaw?oc=5",
-     "fecha": "27/11 01:30"
-    },
-    {
-     "titulo": "EE.UU. habría instado a Venezuela e Irak a considerar abandonar la OPEP a principios de este año",
-     "fuente": "investingLive",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbDRJSEswbmJBOEd2WVFoUTVkWEtaOG0zSGlETGJQWm8xVGxram9pZnVMTEgzTEpJNVJ2NTY4NldsRVJpSkdPaDZNTDBENkJsTHNMMU4tOTBhWHF3NGRFdzk3NXBHS2sxUzdPTkJXMVZjb1E1cDFYMzhvaGZQV3BYQU13SkM5YTBKQ2EtanIzNnpSS3U4SnpTcW1NVEFZaG55T1p1UjdfNmlic09aZUJwbTFCQmdQa3RaWXRhZ3NGX0tsdlhNeGdpV2ZYX2N1UQ?oc=5",
-     "fecha": "27/11 01:33"
-    },
-    {
-     "titulo": "Rusia dice que no está al tanto de que Venezuela o Irak planeen abandonar la OPEP",
-     "fuente": "Yahoo",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa3VmUnM5clZ6SFNVMjA3Rkg4WVRDdjNwTVVkNS01dEhrOG54d3k5dFcxS21zYWRwSV9EZ0VuTnc1M1dydzZJeGhfc1dwT0JNVkpnbnU3eGNzOFZpY0w4VGNIcFdkR0R2a18tQnV5WE1HOFBPeDZqREZINXp0MEFBYVFTUWNpTWp3RXl5Wk1ISjJKTTg1UGc?oc=5",
-     "fecha": "27/11 04:26"
-    },
-    {
-     "titulo": "EEUU presionó a Venezuela e Irak para que consideraran abandonar la Opep",
-     "fuente": "LaPatilla.com",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeDNHR0pET08yLWJjVzNHSnBFbFRBM3VPREVpMlRLZUtKcTRSX05ZTnNkal9oS2dSWWo2Y0gtd253dThsYzdHdDFfMkR5Z2hDY3VHQ0RDRG9qRDV3cUdMQmM2WjZDOTVYRGJXMEJBc2hDeDhraUxnQzE1QXFqejRabktPanB4bDY1a3NPaF9JUUNENE5TVDhhSFdNOXdaa2VrMWtHUlVZRkFlQQ?oc=5",
-     "fecha": "27/11 04:53"
-    },
-    {
-     "titulo": "Trump presionó a Venezuela e Irak para abandonar la OPEP: ¿qué consecuencias podría tener para el petróleo?",
-     "fuente": "Benzinga España",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeVRZSllIQlR3OXBtZkZnMi04enJNTEFNTDZwSWFzS1JnN2gyai1UMXRSWVNVX2pSb1dKSnN4VlJ1cE9mZG03M2FSRE02NE9NbjhsYm9qU01VdWJDYVlZREJZd1VhMGhZeE1UcTBFdExLWDFYWmNLeDhGN0RqYTJDQVVyMmZNV0RzNWtjajJFZG1FWndndWcxVlRFT0FuaDA?oc=5",
-     "fecha": "27/11 05:30"
-    },
-    {
-     "titulo": "Washington instó a Venezuela e Irak a dejar la OPEP para impulsar su producción petrolera",
-     "fuente": "Cactus24",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRy1UMDdfeHE0Mm5rcjdkdDlSdVlLVFE1NVJPY3VkQW5sQXpyOVBGd0hkSXA0aXlKcnRYbmJwMEtGRy13Z0lsblUtenhwZzMtd2JtOWFpaHNRd3ZfeThyN3g2QzAyUG1CTWVWSFBadTlmTkwxZldtcFRUTVd3cHhGRHBqUHRvNjV2UFdTRTNTWlhyTDNDWHpfUkVPMGd6Znk0OVVmYWhid21sbmNoejJ0THZzZ0c?oc=5",
-     "fecha": "27/11 05:40"
-    },
-    {
-     "titulo": "EE. UU. presionó a Venezuela e Irak para que consideraran abandonar la OPEP",
-     "fuente": "Noticias de Israel",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbE9GZm1STXJvOFc5akRXb3ZNa00tV0R2TWNtWEdlUXhNcTJjLUo3SENhT0VvcXBGaDB0TXgydXJIcVlhQ0ZnbGZmZEJ2TVNxVng2NkozejlubTl5N2ZwMWhETExZSkVXallIdDRsU1BHMDRIWHdoeURna3BET2tSeUhGSERBUnBoajFpemo4MTRNajJXMXVPUmZ5dkxIak1FekZ0OGxGV1BRRjFqVHU4?oc=5",
-     "fecha": "27/11 05:43"
-    },
-    {
-     "titulo": "EE. UU. alentó a Venezuela e Irak a dejar la OPEP y frenó el pago de cuotas de Caracas, según Reuters",
-     "fuente": "El Cooperante",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZlcwOWN0TUt6R01uZGE5eEs3UU1vT1BnMWRodlo2WXZENnlsOWhNcGlkS2pUakMyYVRZcE4xNjh0eTJndndzT1I0dUNtajMxUXRuay1tMWJLNTBPSlV5cnpLaWt6SFM0RlpwNGNpRjVuQ0QxQldoaUZITU9jTEVJWTQ3d21aNWdaVWlNNnZjcHl3Yk9Nbk9xU0VSR2x3Q2p0a080azVsenI1S3lTZDkyemdPZkdpNmVzdGI4VnR3c2lYQQ?oc=5",
-     "fecha": "27/11 06:04"
-    }
-   ]
-  },
-  {
-   "titulo": "Sheinbaum confía en alcanzar acuerdo con Estados Unidos para reducir aranceles en diciembre",
-   "tema": "comercio",
-   "tema_nombre": "T-MEC y aranceles",
-   "angulo": "¿Qué productos y empleos se juegan aquí?",
-   "puntos": 8.68,
-   "oficial": false,
-   "estado": "Sigue",
-   "desde": "2026-11-27",
-   "fuentes": [
-    "El Imparcial",
-    "HOY Tamaulipas",
-    "La Silla Rota",
-    "La Tribuna (México)",
-    "NDT Noticias de Tijuana"
-   ],
-   "formatos": [
-    "Largo"
-   ],
-   "notas": [
-    {
-     "titulo": "Busca Sheinbaum acuerdo con Trump para reducir aranceles en diciembre",
-     "fuente": "HOY Tamaulipas",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOC1pS0xZODM3ZTF6ZWJ3VWxYZHlOWk9lXzlIalN2X2JWVjZWM2tnalh0QnJxYUp6SW1Eemo5Mm4tSzhTUUNkeHZvdElDRjloM0xOcHQ4dFl1ZjhZUFFqQ3BOWU9pTUY2LW5MTzdQWTN1Vklrc25OMVg0LXB1SDQ2R0pvcGotVXIzcTRBcXFabXNaVm9HY2FQNnN2MXV3YXY1OUZ6U0d1eFVza2U3dEhkQXBzYldONDBm?oc=5",
-     "fecha": "27/11 09:24"
-    },
-    {
-     "titulo": "Sheinbaum busca cerrar pacto comercial con Estados Unidos y bajar aranceles en diciembre",
-     "fuente": "La Tribuna (México)",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaUdjT3J3QVYwWmY0UHlpTk40VzA4YkRROGRmTVZ6MFJkRjhLMVpIeW9fR2ItLXN3WnZETzA2bElNNDVjQU11RzFwc3VqVm1BZUxWZlFhV2pHX0dpX1VWckFRNHJYVDBxYndfOWNhaHJFNFAxR3liVUlBck1YS2dXODRUcXRCUkhFRzVtcVEzY3RkbmNpVnEwdE1DWUJMVVBPWlVsQVZCVmNUXzhMRTQ3VGFsTVNlbzhPdmczQVM1TVNwaE5iS1RfYy1paFVDejRreEMw?oc=5",
-     "fecha": "27/11 10:02"
-    },
-    {
-     "titulo": "Sheinbaum prevé alcanzar acuerdo sobre aranceles con Estados Unidos, en diciembre",
-     "fuente": "La Silla Rota",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMVZEbTRTWlRGa0VxdThkdkM2RDFkMzZuUzdub3ROQWJFX191dTZHUTY0WWluOEZBbF9ScWowU3lhcjNIMWxFY3g5am5TOFEwWS1Wbm9hSmZ2Q0l0ckVQbEZBNl96UzYxeEtsRHozY3JhZ2JKNTVXTk1DWDMwX295SkJqRVBIamdodEVEQmFEUjN2bHh1OFY0TUhKSFBVVkoxdHYtQ0NuOTdRa2lIWUVFcEN0MHZ3Q1U?oc=5",
-     "fecha": "27/11 10:55"
-    },
-    {
-     "titulo": "Sheinbaum espera alcanzar acuerdo comercial con Estados Unidos en diciembre y busca reducir aranceles a autos, acero y aluminio",
-     "fuente": "El Imparcial",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQenZsZFB3NmRKNTlHUmxoT241elVjU2R6QmZ6eF9CNC12MENJXy1FRmc0alNaWHBRMTdJUWIyOXFHd3h5RlJGOGtBM0V5M2doeEZVNzZvSFBnNFZBbS1hbUFkZHJLQW9id2xkejh5RWpqY1lPcjJyZEFKQUVxWVBaN09zZV9fV0FQTHhBZ2szNDUzMDdfa21LejltcXZOMmZVOXd4QU9nSW9fd0QwTEhUdjdBSDJTV0ZNTzJzV3I4TGZDejhXd2JYREJzQWJPckN4YWZTVURZaFlfbzRNbVVxcXMwR0xaRDA0WXdzWElzU3ctTDFBZUZzZV9oMXhsOUdPYlRZ0gGeAkFVX3lxTFBOUktYVDFpa2poR3RyZVlBSUhVODFscHJqNXRKUWhDR1JlYm9rbElvUkV1VTJMVWJPVVVkcEJuaWM2Q09ZWGRMZmM0Z0dfRW56eUNLU0VPZDBnYlRRRVQybUVIczd5Zl9INFBSeXh0VEFFRW5XQ25DRTVIdTk1ZEtpSGQ0dk1jZXpDMzlmQzFZeW1uUENVSFJsUDFPVjBtcUk1RWtaUTBkQjliZGZObVVkRHI0TkxxaHBnbzg1TXcyVml1ck92azkzSzh4dzhwV1RiWTEyZU4wWDNVSGVLaGlMUWwxTXU0Z01tbjFsNFVpLTdodXlTUmJOOXpkek5pRzY3S1UxbUNXTVZXck5UWmc0Q1JyRkQ4UmQ2SWlTVHc?oc=5",
-     "fecha": "27/11 11:33"
-    },
-    {
-     "titulo": "Sheinbaum confía en alcanzar acuerdo con Estados Unidos para reducir aranceles en diciembre",
-     "fuente": "NDT Noticias de Tijuana",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRUFkaUI3LUVHMVMzSmJSUjZuTjk2eUZmNnZQZVU2MXY0WTBXY0tXMGszM0VPbVYwVk05NjRsRUpDQkRwN0h4SUdoVnk5NkNOdjlVUmhlNTA4bzhTa2ZEeG54OXo0QnIxUy04Rl8yekRMQ2ItX201U3pQY0ZXRGtlRERvaDExdHpmR0hGc05Ja3dFa2Jsc1VONHgwT01KVjdJVHk2bGNFSmg0WmlLWlZWOG92akpWTlgzVk9MSll5eDNpNzA?oc=5",
-     "fecha": "28/11 11:22"
-    }
-   ]
-  },
-  {
-   "titulo": "S&P Cuts France's Outlook to Negative as Recession Bites",
-   "tema": "mundo",
-   "tema_nombre": "Economía mundial",
-   "angulo": "¿Por dónde llega esto a México y a tu bolsillo?",
-   "puntos": 8.57,
+   "titulo": "Alertan Profeco y Condusef por control financiero y llaman a prevenir violencia económica",
+   "tema": "proteccion",
+   "tema_nombre": "Tu dinero protegido",
+   "angulo": "¿Tu dinero está protegido y qué puedes revisar hoy?",
+   "puntos": 8.44,
    "oficial": false,
    "estado": "Nueva",
    "desde": null,
    "fuentes": [
-    "BeInCrypto",
-    "Daily Voice Of Asia",
-    "France 24",
-    "IBTimes India"
+    "MILENIO"
    ],
    "formatos": [
-    "Largo"
+    "TikTok"
    ],
    "notas": [
     {
-     "titulo": "S&P revises France's outlook from 'stable' to 'negative'",
-     "fuente": "France 24",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFljSm1vakZOOTViaVZnaEZDMklIdUw3OVlrZ1k4OXpkbWJVMzNicWVnQnlSTVIxdXJiV21lNzJVZGxaRUpsMldaQ194Ny01bFpuVHU4c2lBZVFhSUJzd3hlWU9ZN05QdmRMSERsUG5IcU51VGlhVjJ6QUtyOXhVZ1NHTURKQUxKU0l4SjNsbFFfNHBuMnZZeHBDcDk?oc=5",
-     "fecha": "27/11 16:00"
-    },
-    {
-     "titulo": "France Enters Technical Recession: How Bad Is It and Is America Next?",
-     "fuente": "BeInCrypto",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80R3p1bFEyal9HVU5Xclp6Zi16OV83VWhaczQyNjZnUTE2ay1uOGRVZ3ZnTWFhanBrbl9EY2RDWEUxb3R2TTlhbWI1N1B5ZFdlQ19XTXlBd1gzelhqRFBlWGFoTm9WZzRIeWRwRDR1T2VTczJO?oc=5",
-     "fecha": "28/11 05:37"
-    },
-    {
-     "titulo": "France enters technical recession as S&P revises credit outlook to negative; how India's economy continues to grow at a faster pace",
-     "fuente": "IBTimes India",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaVd1T3dWNlJYeEFTRlJFLUhpSzVPcGNQSVJ3Y3BVN1ZDcXd3MFY3bkF4T0E0ekt1U0lINXdWQ2ZlRHQ5aXRXZXk4WUZCQVkycFBGVWZCRm5SQWg3UTg5Ym81dkNET1ZJNVhEOGZ5ZjdKTG1PdVJVZTRkcEV2YzVWemt6Sm1rbzd4WG1JcU94cEd2dXMyUWowTVJjbVFJcWMxV1hJZnFybGhBZklPcGhDMGt4RXotWm5aTmVHYg?oc=5",
-     "fecha": "28/11 09:31"
-    },
-    {
-     "titulo": "S&P Cuts France's Outlook to Negative as Recession Bites",
-     "fuente": "Daily Voice Of Asia",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeHFxRkp1V3JfS01ZQ09uUlpRZ2lwYnVqNWQxY09ZTUJYa2wxZWZNcjlfd3FQaEhiamIwajBWWnlMQ1FKOUZtdGExeGJHd3YzeVVycEZHTlM4R09fRVA2SFNZdlpaUndtNHZyOWNnT2g2ZDBoRDRsZElXVEJacHNVWEx3R2Radk1OdmlTaFlmSXpiUQ?oc=5",
-     "fecha": "28/11 14:13"
+     "titulo": "Alertan Profeco y Condusef por control financiero y llaman a prevenir violencia económica",
+     "fuente": "MILENIO",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYUt4TTlhUnl6SFpsdHMzSnlxazJpT0REZ1lIYVdGUGxjZ3l0VmNlUnQycFZ3VlFCZnA4bzFqWkcxdnlLRzdjZEY2TTJWT3J6RmZEOTRKb1ZQdWhwcUl3V0VHOHliWVYta0tzMzJUWDVzNzA5LU0xeGsxajhnX2JiYTBuY1NHMmNfME5RT3RBUlVOX280b1I3TEdTa2fSAZwBQVVfeXFMTVZWUmFESk9feWNwZmNDYVhLOTRvWXJWT0NUa1VRT2Z6TEsxSXVSLVNaUlBpaUg5Ulk5M3djOUp0Q0FQYTZJOEs4ckVFOEttZC1HUFBrTHNrSHRSajZRTzNTZTJBaDgwUEtKRHgzT3NKa2trTU1FMEVINjRSMm1pb3hxTVhtYVhYU1ZiRjdSMlQyQnk5QVBtclhHWDBW?oc=5",
+     "fecha": "29/11 14:43"
     }
    ]
   },
   {
-   "titulo": "¿Menos colombianos ganan un salario mínimo?",
+   "titulo": "Banamex acusa contradicción de Banxico sobre el dólar y la inflación",
+   "tema": "tasas",
+   "tema_nombre": "Tasas y Banxico",
+   "angulo": "¿Qué cambia para tus Cetes, tu tarjeta y tu crédito?",
+   "puntos": 8.39,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "La Política Online"
+   ],
+   "formatos": [
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "Banamex acusa contradicción de Banxico sobre el dólar y la inflación",
+     "fuente": "La Política Online",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdFFSeUdQSGtkVDZiVnFXWHNnalRhUHRWbnZIVENqMVdtb3RnWHlKWlN4a0xDQzZNZ1JSZW9PNzZteUhYaHE4T2Q3UU9TdUZOV0xDdDJJRWN1eTQ0eWpYYm1xcGIzYlB4TFhNbGN6WXZkeTkxcWpNbnVtNUhPalUzRVNVbF8xRzNqX0lBVTJ6bS00azhRRkVSNncxT2xjbVcwaVRBREZ5YXpaUUNQNkFrTVJwdFJmMXlBOVk4ZHlkb1dCcnBXdjB6OThNY3BYRktYajZiTDk2RzhRUmV6S3VkZUNhN2txbVA3VENiS3FPV3Zlc1No0gGzAUFVX3lxTFBwbFRrS3FnU20tNEhNcjdsYU83ckFhMTBvUHhxOEZDcUJMSlgyUk51U2xtdDlrTWRxWTNocURJdkxmbHpfSERNeEdpNTR5MVB1Q25wVlF6eFVpTmhreW1PM3ZrRXQ3OEtxc3IzS205MktSZC1jQ1ZtT2U1dmhWLWh2VkcxMXlzaFVGa1BWcnBRLWw0M2lUeWZtaEdhSGtMNjZxUE9famJGVTNOd0p6SUVsN3ZN?oc=5",
+     "fecha": "29/11 10:18"
+    }
+   ]
+  },
+  {
+   "titulo": "Colombia busca que más del 80% de sus exportaciones entren sin aranceles a Estados Unidos",
+   "tema": "comercio",
+   "tema_nombre": "T-MEC y aranceles",
+   "angulo": "¿Qué productos y empleos se juegan aquí?",
+   "puntos": 8.21,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "Diario del Yaqui",
+    "El Imparcial",
+    "Infobae",
+    "Líder Empresarial",
+    "Vanguardia"
+   ],
+   "formatos": [
+    "Largo",
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "Colombia firmará un acuerdo con Estados Unidos que permitirá eliminar algunos aranceles: el ministro de Comercio afirmó que el trato se hará en diciembre",
+     "fuente": "Infobae",
+     "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOX0Q5dFBHTXlXamtxT1NHX0Y2aDQyRWpESmNsS3hsTWdaMjRyRmJqd3JZZkdIZEVXelVXZF9Qc0Zpbm1hTE1XNlBhcGFxZi11c3FoZnJRd0M2d1I4WG4waDhyMTFtR1BPdkxodTd0Rmd1cjNZa2lPVXlJRENLWDFmMFgyNUlMX0RFVnpGWlR6X3JIU0o4aVNjMkljQnNUOWZIOUdyemEzVkUtcGVpOGVCUk9NSlJRYWpsZVU0OHFoRFkzblhmQjdwMXRVS29iRWRHVUYxQlBhdzV3ZzNsOTRHS2xvVWF2VGNuOVRCQ0h4YzNhSThrcjdaM0pkSkE2djFMckRXOW1UX2tmRGRMSzlLQUpOUUloUnVBeFl4WlBOYm1HbkHSAb4CQVVfeXFMTTl3SnY0QkhYU2tTNGptWjBjdERhbHJKXzVaNlRyclViNXVmNUhiQWtIMFRvWWZuLW1HV2hCWE02SGFhUUtJRWhQSHp5ZEFaVWhpcU8yMmhlQ3hqY2FKSFBwbGRqMnFFMFpuNEpiMFduUUdUTmctdlFpcktwdHdUaHNLRWpfMG9wbFBQNkIyZzFPSzJfSnZPdlRBNUpoRWcxbm95ZFU4RUVJeXotcWNSdmNkd1RFNkJxbVBRYjdpOVFoN21Ta0dlV1FaVWMySjNYbHRidzhmdkxZSUtpNWxGZ2pnMjZxNEdGVm1QQ1BWZ3VzUkg5YzdzdVdheFJyMHp0aFZWUEdMbzdxQi1Kb0xMTkR6VEVFWHl4ZjRaU3h5Q0FFTFZ0LW9saWx4OElJdmNBd0ZKcU9aSDNfMWRwU0xB?oc=5",
+     "fecha": "27/11 16:16"
+    },
+    {
+     "titulo": "¿Qué aranceles busca negociar Sheinbaum con Trump y qué productos mexicanos siguen pagando impuestos en Estados Unidos?",
+     "fuente": "Líder Empresarial",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTnowQzF5dUNHUkV3T29VVzEtNmQwV2dyaXpycWZ3RElNMjNjU1o1b3RtUUdobldiUEVBU3ZyakNyVjFFQmV3MG56QVBqaHUtT3NUTVFoOXFITUNLOUJqTWZwb2xxSURjNHFsOWJLTUQya1JVQmZFdWljNVEtczMyMU5GcWNmYVowbHFyTklEOFhjNHNMX1JPbmFucUNYRlR1VHJRajV5NTNlaGpuZnd0a1BjWUVsLXQwUlQ5d0NqRjZwUFRhT0NkUXFRUXAwbU02aWxLb1QxUU1MRm9wU2hjQlNPWXcxQQ?oc=5",
+     "fecha": "28/11 08:30"
+    },
+    {
+     "titulo": "Colombia busca llevar a 0 % los aranceles de sus exportaciones a Estados Unidos",
+     "fuente": "Vanguardia",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFd1YjMyN01LT3JyOWYwZFRiUFVtOWV5TFNuR05qQlpEcndlNzFPQlJHM3N6TGFqdUFOV0k5S2V2LWRYYkRyYjYtWFJqd3hhOXZKREdlSFdKc0dhekgwNzlEOVdiTGFhRTdla0wwZWtUdGN1VG1rd1N2Z0F2OEFWNHR5YlFveUhDTFNET1VuNHhTQ2xYeFFQTm5uZ2Jxanhlc1UtQWRHcm1YUWRTVWpxWkZvaG9GU1FZOEpzSnBndHRlREU?oc=5",
+     "fecha": "28/11 18:16"
+    },
+    {
+     "titulo": "Colombia firmará en diciembre un acuerdo con Estados Unidos para ampliar de 69% a más de 80% sus exportaciones libres de aranceles",
+     "fuente": "El Imparcial",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQYzBLa0V1eXVBdmRMLS1SZDhMdXctVzZINUNvUmxQYjRiT0hvUFBYdGg3Q0dDNExtaU0tNnF4N2l6eUhuRVlzTElFY3ZfU1FPaXRncXB4MU54dm55RFd4Zlc4Qm84Q2RVa0k0WURhUkhIaTBQa2Uya1o2dVRhOG93bjZRamlKampOa2xBX2VxT19ib0tvcHBCUUtQNE5pZkZiWnVXTy1vdWppVE1xSm1IelptdjgtVVFsd1gzTTVfQnVSTUlYTV9VRE1YZUdjeFpDOFJEeXFlVE9HX3h1QkVWTEo4M0dScGYxTm9UTERER2ZEd0ZFNkx4WFFKVXFlcU55QWJzetIBnwJBVV95cUxNV2NlRjhUbTdkQ0Y2d1gzaWFuSzFGQ0VrMGFCdmRPS2IwZldfYjdsYXhERDVjZ21RZlExblRKd1FieUh4MnpFMy1Ua254T08wc1AxSlZlR1B6ZllOMzRiYVBLWXdTSVFkblFVOFN5RDB1MUNEb0pOV3JPcld2dUczWU13ZHhqcE5jeW1Kb2w1OUNTTTR0cjQzejBfQU9VaHFIZ05SZ0dGU2ZFSjRMLUVFQXZKRXZFcWJVTzZNN1JRRjNKdWZPMFdHR0szRTM2aVNEWGphU1pEZ2lYZXNoSUwyeUl4S3h3dGoxS2gwQVQtOWlkR2VQNkZDMlE1djY5VjRPTGVwUjF0WFJNRXNvWGNvV1J4RGgySzVKS0IxV1Jkdw?oc=5",
+     "fecha": "28/11 21:08"
+    },
+    {
+     "titulo": "Colombia busca que más del 80% de sus exportaciones entren sin aranceles a Estados Unidos",
+     "fuente": "Diario del Yaqui",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRFpFeXNzOHJsTE04RVJOeWFleTVrRXVzYjkwTUcwNTNRaTNyR2hnTFU2MTVaVVdYRVRuem9aQ2JiLXpSaGZFUnlBbjVucUlLZVcxeld0bTBmZjgtZ3cwVnNQWGc5R1VLR2VmbHhVazdPR09MYjhlUEFmeWRCZjE0WlVfN1QwZmhlUTJmdzlCb05LUWs5ODVpR1RoelB1bWkybHA3b3lOWkZsQmIzcmRxUlA5Ty1yTFh0ejZOdFg5bm1rWXVWUzJMSDZYMW1aYUxq0gHWAUFVX3lxTE9RbktPWmUzYW1VLU5zTWNXazBVblZ3bjVVRjVJNGdsRHVPRU9rZlY5YjdBdUlUcUZUQTJ3M242M2NGajJ3b2lmY1hYSTctSHV5bXVmZFcxd1ZCdEdLVUZ6a1VCNnFwUWIyY21OWmVlZ1NxRWUwUFFBeThKdGdUd2tiMnk4S0pta05YMTRxWGFRcmNDMWFLOGE5NzdiWmlEUElhYWdCYU1ldk5SQTVkaHZoRTB0VEpOYTJYaVpld2JnT2NfUGkzbmV2VVItTHVIc192UjdFcnc?oc=5",
+     "fecha": "28/11 22:38"
+    }
+   ]
+  },
+  {
+   "titulo": "México desestima evaluación de EU y exonera a Carolina Performance Fabrics tras queja laboral en el T-MEC",
+   "tema": "comercio",
+   "tema_nombre": "T-MEC y aranceles",
+   "angulo": "¿Qué productos y empleos se juegan aquí?",
+   "puntos": 8.12,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "El Economista"
+   ],
+   "formatos": [
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "México desestima evaluación de EU y exonera a Carolina Performance Fabrics tras queja laboral en el T-MEC",
+     "fuente": "El Economista",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQS1VlWldLYlZnWFFmTE5wM0JQZ2ZvdDJrNnlHc0VmUVpDV1pnWFdKc3Y1RXRpSGhxNXl2aHNCYzJObFRUT3dWdjB4Y3NBYWZsaXNjaUFBVUREak5INjRwRFQ2S09CT1RsZU4xdFowTmNFLXB2UVlvQ3dpSlladDdDd2ZnX0NhTTByX1J6UU00cjR0ei0tbWExdEIyVWJ4Zzd0SXpVWms5NHJ5UDJRazJGMHhSQ2tJblVrbW5IRTBUakNnd2RadG9aY3A2d3FLOW5JNDNsVTJFZG42LTRxMjFvZUFXRUtNem9z0gHoAUFVX3lxTFBLVWVaV0tiVmdYUWZMTnAzQlBnZm90Mms2eUdzRWZRWkNXWmdYV0pzdjVFdGlIaHE1eXZoc0JjMk5sVFRPd1Z2MHhjc0FhZmxpc2NpQUFVRERqTkg2NHBEVDZLT0JPVGxlTjF0WjBOY0UtcHZRWW9Dd2lKWVp0N0N3ZmdfQ2FNMHJfUnpRTTRyNHR6LS1tYTF0QjJVYnhnN3RJelVaazk0cnlQMlFrMkYweFJDa0luVWttbkhFMFRqQ2d3ZFp0b1pjcDZ3cUs5bkk0M2xVMkVkbjYtNHEyMW9lQVdFS016b3M?oc=5",
+     "fecha": "29/11 12:00"
+    }
+   ]
+  },
+  {
+   "titulo": "El “error” de Banxico y las tasas de interés",
+   "tema": "tasas",
+   "tema_nombre": "Tasas y Banxico",
+   "angulo": "¿Qué cambia para tus Cetes, tu tarjeta y tu crédito?",
+   "puntos": 7.35,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "Pulso Diario San Luis"
+   ],
+   "formatos": [
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "El “error” de Banxico y las tasas de interés",
+     "fuente": "Pulso Diario San Luis",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTVdUblA2bzZNNkw0M2FIQ1pDMmZST3VlaUIyRUg0SkhMbUFnbmlVa3U0aXZIR0phTGN5ZDlHTjN5WEJwWk01UnZCWi02SUxOVXhJVUJaSzBlM2UzRTdlYmw3WmxHa3BXZEJnTzNrQ2VGTmREeG03aEtZTTluRDZ3RnhBODdRNFI5WFHSAY8BQVVfeXFMUFM2VlB0SHotMmR0eUhiSDFneXR2VkZnZllVUzd6UWRMdjJZTFk4bExNMHRZb245ejRNa2EtZW9uaTJ3Q1k0OUtKSTcwOXpEcHV2SXgwNVlobEwtSWFGTE44U25jM05BbXdBbkUwb24yTkxGS2hyN0RUQmxfa2FfOUhHb2Y5ZVBlS0Z3VjN0THc?oc=5",
+     "fecha": "29/11 02:00"
+    }
+   ]
+  },
+  {
+   "titulo": "Subida de 23% en salario mínimo tensa posiciones entre empresarios y trabajadores de cara a la negociación de 2027",
    "tema": "crecimiento",
    "tema_nombre": "Economía y empleo",
    "angulo": "¿Qué significa para tu trabajo y tu sueldo?",
-   "puntos": 8.43,
+   "puntos": 7.06,
    "oficial": false,
    "estado": "Nueva",
    "desde": null,
    "fuentes": [
-    "Bloomberg Línea",
-    "El Expreso",
-    "Valora Analitik"
+    "El Colombiano",
+    "Portafolio.co"
    ],
    "formatos": [
     "Short"
    ],
    "notas": [
     {
-     "titulo": "Por cada trabajador que recibe el salario mínimo en Colombia, hay 11 que ganan menos",
-     "fuente": "Bloomberg Línea",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNkJDX2hvUmVYcW0zR2Zib0x6d2pmUmpteThtR1JIWUQtNVB1MXYxSEZKMXVkYVNBMHotS1VsbEt4eWJlaEJGcmFLRm9KNWlUaWRjeEUzYVBJMm5SY2xOSk44b3JoVVprd0VqclJOMHRQNU8wWC1zeHFtWFp1TmM0WU1kY2YyaWtKejJrTGkyV0poZlYtVWtVbFJCQ1hvd3IzZzlKY3gtTk5TWmx0ckk1cHVkOGs3R1g2dGVnZF81ZkZES1FaQWMwby1QRWJWTWhiQVYzbdIB6AFBVV95cUxQNERNc3JIUWlGc1ZzcEhvUzkxZ3dkU3FGbHJZMEc0anZWZUtaOEdYbmtZZDhXYkhBd3VlNHY2YmZJRUlfeDg3RGxEdERIaE1EWmI4aldvRHFoOWtPYkYwZDBWY0E4Y1R5OXJwMW9yc1dsTXp3ZTZCYUlBV0N4MVVWWC1RcVdydjJ3U2kyY19PeXNsbUwzVUQwT0pCUVRQWlVVaEZmdi1Fb2tXNGZVOXVxMVZGTkpGdW1CV1VfQ2RWMTAwZXZvVEdfUEo5YW5rSjVHTFV3TTZvNGpIRjBhOUs4WjZOVFo3b3do?oc=5",
-     "fecha": "27/11 14:44"
+     "titulo": "Arrancó la primera negociación del salario mínimo de Abelardo con la resaca del alza del 23% de Petro | El Colombiano",
+     "fuente": "El Colombiano",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYVgyS1NyZGlaSHBhdGlLeGtrbnd0b1BPdVR5SG1HZnRVNFJ3Q0xUajRDeU83VXd1Sk1WcndocThUTjBOWVFseU9qQ0lxTnkxa1hnRFpldllXcWpXN2JoVTVQX2dTTUlIS1RtTENaODBpVkFoSVd1NUtrRENqRlVhYi1paVV3Zy1GZ1NTME9UakZveVk4OThRMUYxdGM5MGg2OVVLZW1UR2hkRGtUNXfSAbMBQVVfeXFMT1k0XzFoNHROUEFraEw3MFRsSU9NMGk3YkNfTkcyQUYtdTcyaVVWMl8yUWxEWEszMkxMMmxOR3lmV2VMZENOZUpPeHdWNEk3MWcyamJRV1NMZDZXbkJXaDFTZ21lTExoQU1TUE5GeTdMUHFkaHhUc2NEYzRfWmxURExQLU81RDdEbzdxSzFjekhNRmhkanRkZ2NpeXVVWmdKWWl6MmthaEM1bjlaeHdpMTBhZ3c?oc=5",
+     "fecha": "28/11 18:33"
     },
     {
-     "titulo": "Arranca la discusión del salario para 2027 mientras suben a 12,68 millones los trabajadores que reciben menos de un mínimo",
-     "fuente": "El Expreso",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSXJFOEVtM3VsZVV0RGVVYTBkTjR0QUQ5RHdyMWdOakNURnFXcVlFYUxWVjZDa0F1dzEzcDJhbzRNQVp4ZElGQllWTDhNeDlmNHJUel9DQ2QwZ1Y4bVo0bHVIUTFJVWpxV1JoQ2RZV2FaYkswRFlmUzRUT1VqWXVmQURqUVJaQ05WUE1LbUdEeUE2SjFtODhObWxiNmw1SWM3eEh1U05BV3NFREsyT0k0R0lseVNrQWZKck44UUpvLWFubHlpQXg5NjdHV1dRYlk0V3VQN3FJX3pvUjJoWG5WWA?oc=5",
-     "fecha": "28/11 12:00"
-    },
-    {
-     "titulo": "¿Menos colombianos ganan un salario mínimo?",
-     "fuente": "Valora Analitik",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yZjRKcW96TXBRb0ltNWVhYm5icTdjU3kzeFozZEh0U2IyVVZQaVM5UmhHUUJlNXhsQkhpRTZybl9wN3h1NjIxN1hQeGVmU0Z6NkQxTFhIMFFkbjlOQTZPY3JDX1dUajFQRVVhQTI5UFN5dXVjeHBQenhKTlgwQdIBgwFBVV95cUxNVDZZc3JtUm9VTEZuY3g1bmdvUTVpa2RIMGU4WElzNW43ai1YMVVfM05qXy1oTWRwUjhnbUlURUhJZG1VY3RxOFViRWFxNjE0bng5UXJfWnpfektpQnN2a290N3R6N1lPVlRnRFNJaWd5MFhZRHk5Z1hDVUwwRFlPc1BlTQ?oc=5",
-     "fecha": "28/11 14:12"
+     "titulo": "Subida de 23% en salario mínimo tensa posiciones entre empresarios y trabajadores de cara a la negociación de 2027",
+     "fuente": "Portafolio.co",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR2l3T1ZYdFNHX2FrZm5IbUVxVGw0TUd4Ul9tYTlDeWxpa2ZodjRXQ3FSb0JLMkRkRnhma1RNVlU2OWFETXg1UmNweHZsOV9mbmlIczJuQU41NWRTMC02YlNoX0J3cWxUaXR3UFBtcXlYY3lhNlpueGEtaXdIVi1sQjh5bkhTbXVLbkNNT1dibDYwOFdsc0ZOODNmTE0yNVhoV0VDWUdOdW1qdDZ1ZUp5UTN3ME85czZ4aDc5N2xzdXRzbEoyLU5rT1RHT1NJeEQ0RGkwaVF4Y3ZITmYtNHcxSFhZaWHSAeoBQVVfeXFMTUlBWjVUY2dsMVdOaFZLNWpJa1VlV2ZVeHd1WnA4V0hQdDlaY1lFZDJ4YlM5Tld1eUVXWkc0VmpyeWdIRy1OanRFWmxpbkNrdWlEVzI1dnpVenJ5bWdCU21ZZnc0Qk1mWXB3b3IyZTR4VkxvdWVlcGtDN0VkWkNpTFl5UHhHOHFHQzNzMF9XeERoSGRfNHR5QmxfZWxUdVR5blNweE9ScENjZ0ZmMFh4cmZkbFhZRXd6d3ZyaVJOMlgtajhrNHFMTUhmRTVmVmxLMDYzcjhodVFfajA4WC03ZE1Td0hTclVLc3hR?oc=5",
+     "fecha": "29/11 14:08"
     }
    ]
   },
   {
-   "titulo": "El SAT te devuelve dinero por ahorrar; esta es la estrategia",
-   "tema": "proteccion",
-   "tema_nombre": "Tu dinero protegido",
-   "angulo": "¿Tu dinero está protegido y qué puedes revisar hoy?",
-   "puntos": 8.15,
+   "titulo": "Recortan 49% presupuesto para mochilas y útiles escolares; Lomelí advierte impacto a familias",
+   "tema": "finanzas_publicas",
+   "tema_nombre": "Gobierno, impuestos y deuda",
+   "angulo": "¿De dónde sale y a dónde va el dinero? Divídelo por persona.",
+   "puntos": 6.69,
    "oficial": false,
    "estado": "Nueva",
    "desde": null,
    "fuentes": [
-    "El Informador"
-   ],
-   "formatos": [
-    "TikTok"
-   ],
-   "notas": [
-    {
-     "titulo": "El SAT te devuelve dinero por ahorrar; esta es la estrategia",
-     "fuente": "El Informador",
-     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbEtwbDc3Y0J2a2s5Z1U1Zi1pdXRFa3hsMGg3TmJzMnpzTjRkOXJPV25pR00wZW44ai02TEVxQlRTYnBJVXNmRkZpdW4zZ1d5eHBrU2dRRUs0Nk1fc2hKb0dFSnFkNHAxVElYaFZjcDB1TWpkalRBUEpwZnBSSk1TaWxfUXFwQWJIdkltNkxNdklfdWdEZWNHOTlkTW83RHpqS1NlT2trRFBabk1MQkhUTDZKamNvTGNKWHd0NWNGZFRlSTVycm9JRTlEbEdoclViRmFVUjRjb1FCV0x3MjYw0gHkAUFVX3lxTE83NEl3eHZBcFVwWXVyVVlGeU1UcGhfdGZCaXVqVnp5bEZSZWRBdjUyQzh6d19oMjBGZ2p3RzNJRF8tTk5IbWtibUZMeXpvcmJscGZvNlNoUlpKZ01DT1lteUtQWW41b1c1VWYzcTh5QTlJTjVIaGRNd1BudGpITWlxRjRNOEhNdThWeVdpZElKSGJwb3hsYk5XMGlUY0dJWWYyVVhhYkw1ODJPZnlBeGNORE9mdHZFdDBOYjlRV24yZUYxcnlOQW9xclJ6SGExdEktMHNIOWo0TG5OaTVyNmVtT2ViSg?oc=5",
-     "fecha": "28/11 08:01"
-    }
-   ]
-  },
-  {
-   "titulo": "Reporte Trimestral de Inflación de Banxico reitera que considera no ajustar la tasa de interés objetivo por un “tiempo prolongado”",
-   "tema": "tasas",
-   "tema_nombre": "Tasas y Banxico",
-   "angulo": "¿Qué cambia para tus Cetes, tu tarjeta y tu crédito?",
-   "puntos": 6.24,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "Grupo en Concreto"
+    "El Sol de México"
    ],
    "formatos": [
     "Short"
    ],
    "notas": [
     {
-     "titulo": "Reporte Trimestral de Inflación de Banxico reitera que considera no ajustar la tasa de interés objetivo por un “tiempo prolongado”",
-     "fuente": "Grupo en Concreto",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOb05WN0R5WGJybjEzRlp5TU1fdVp0bURqM2NydEpJbTdMRzdKY1ppLV9JZHlKUDVEY05Pa0ZYTFZzQVkxN0RvMUtSdVdZbEtjczBxOFZPNl9QMlQzSG1PMzV0ekRNYXU3dWJpdng0anRyOVltUkJxbU96UFVnMHJhdUNVdlowNGdwU0FQVVlQQk1OWnBtdzl6VG9TV0t4UHpvQ2h1VHFUVElvRmVyM243SHlBOGtsSlpaQ3VXT2V6TU5wTGR5OWVwWmgyTXJaM2tGd3JiRmtobF9LMjNvUzU2QlMxeUFNTGtVckM2OU1hUHAzNVg0azlCQld3?oc=5",
-     "fecha": "27/11 16:43"
-    }
-   ]
-  },
-  {
-   "titulo": "Le arruinarán el fin de año al peso mexicano: experto anticipa que se deprecie todavía más este 2026",
-   "tema": "tasas",
-   "tema_nombre": "Tasas y Banxico",
-   "angulo": "¿Qué cambia para tus Cetes, tu tarjeta y tu crédito?",
-   "puntos": 6.17,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "Radio Fórmula"
-   ],
-   "formatos": [
-    "Short"
-   ],
-   "notas": [
-    {
-     "titulo": "Le arruinarán el fin de año al peso mexicano: experto anticipa que se deprecie todavía más este 2026",
-     "fuente": "Radio Fórmula",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQTEF6YTRBdnM4YzRsT1laQjR5ZUVpVVBHRVVZRlJBVGR1VTJUNWpnX2s5ZjJFZUtoMnZEaUVjTXR0SU1ySnAyeUFnRTZfYzRQdjh4cWg0Q3BxVzFYQ0FmeTNTSDRBbFpSOC1DbkxHeVktLXRhX0hTSHI4OVZZZGkxeXVFUm5mYVNpMGNKRDJBUW1wSkl3UmNNUDRTSDQ2cm8tdjdHRktGbVN4YkJaaXpXbFc0TEV4VVJvcE1FU1NGdTN0NFNHWHE1V2hVYzRlYjN6YkRFN2pGMG50a2FLMDR1R3lOTVQ2a1JDRnBWeGNieEYtWEllRHRBMW1ubVBGYXRy0gGGAkFVX3lxTFBMRFpxUVBGbGk0Y2xLZW5GeG51MlJvb1NZYW9wa1ZRVnJPT0dhZVJqdFpicG1QUjFmcFBjdnVKMXhJckJKc3B2Si1RRDFHenhyZnNoYmd0TS1uYVQ1enRmd2ZRX3hUeEc4Q1JOZ1RvZ2lRQzFMOGdnWkpaSVJKWjh0bjJNZHZ0ODFaMDc5cFQ4Vi1HWU0xZXcwLUgxcjRmR1M1QnVtQUtjbFFZMTcyYjR5cVZZS3BVYlRNNXBMN1RqbUVnaE5ZZzZLYlJLTE54OXZUTXEydkQwME9tTHNkWjl5b0hKVFlqSzVnRllaVFNjaHNvcWEyRWREVzAxa2piU29NM1B0M1E?oc=5",
-     "fecha": "27/11 16:08"
+     "titulo": "Recortan 49% presupuesto para mochilas y útiles escolares; Lomelí advierte impacto a familias",
+     "fuente": "El Sol de México",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVmVPZjg0c1phSnlpUTU0S1NSNENKVXRxeDdTTXViZ3J2T2hzelJmcjB5dHp2ZkJHU1I1eUVTZmo2QlhlZ3k2dm1sUFpmak90T0RLM05mRlRGQkhDV0xvaVZWRUdjVUw0T2pFd3VXeXVQSkIwVS01ckhiNDV2VzBFMHhKU2lxUTJyQXg2bHNoYXQxSEVUMWJtek1jYjJFNGR1dXViWW0tWUlvYUpPNEw0ajgzd0ZtUHNuWjJseExod0t0ZEdmU04tb2Vld0t0clJpOUNaZA?oc=5",
+     "fecha": "29/11 12:00"
     }
    ]
   }
