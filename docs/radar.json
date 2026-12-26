@@ -1,93 +1,44 @@
 {
- "generado": "2026-12-25 13:14",
+ "generado": "2026-12-26 11:58",
  "ventana_horas": 48,
- "notas_leidas": 2523,
+ "notas_leidas": 2489,
  "historias": [
   {
-   "titulo": "Salario mínimo 2027: sube a 1.286 euros y cambia tu nómina y tus cotizaciones",
+   "titulo": "En Yucatán, ni el aumento al salario mínimo en 2027 permite solventar la hipoteca de una casa de precio mediano",
    "tema": "crecimiento",
    "tema_nombre": "Economía y empleo",
    "angulo": "¿Qué significa para tu trabajo y tu sueldo?",
-   "puntos": 18.27,
+   "puntos": 15.54,
    "oficial": false,
    "estado": "Sigue",
    "desde": "2026-12-20",
    "fuentes": [
-    "ABC Economía",
-    "Agencia Guatemalteca de Noticias | AGN",
     "Ambito",
-    "Amexi",
-    "Bloomberg Línea",
-    "CW+",
     "Debate",
-    "El Cronista",
-    "El Espectador",
+    "Diario La Libertad",
+    "Ecos del Combeima",
+    "El Aragueño",
     "El Heraldo de México",
-    "El Imparcial de Oaxaca",
-    "El Sol de México",
-    "El Tiempo",
-    "El Universal Hidalgo",
     "Expansión",
-    "Fortuna y Poder",
-    "Gobierno de Guatemala",
-    "Hassan KOHEN",
-    "IFM Noticias",
+    "Gob MX",
     "Imagen Radio",
-    "Infobae",
-    "Kienyke",
-    "La Silla Vacía",
-    "Líder Empresarial",
-    "MILENIO",
+    "La Hora",
     "Maya Comunicación",
-    "Meganoticias.mx",
-    "N+",
-    "Noticieros Cadena RASA",
+    "Newsroom RCN Radio",
     "Pasquale Pillitteri",
-    "Plaza de Armas | Querétaro",
-    "Prensa Latina",
+    "Por Esto!",
     "Proclama del Pacífico",
     "Publimetro Colombia",
-    "Pulzo",
     "Qué.es",
+    "RED+ Noticias",
     "Radio Fórmula",
-    "Revista Semana",
-    "Récord",
     "Sociedad Noticias",
-    "Univision",
-    "Valora Analitik",
-    "cristalina cundinamarca",
-    "elsalvador.com",
-    "eltiempomx.com",
-    "https://www.elexpres.com/",
-    "infopoder",
-    "sdpnoticias",
-    "www.cartademexico.com",
-    "Ámbito Jurídico",
-    "新华网"
+    "www.cartademexico.com"
    ],
    "formatos": [
-    "Short",
-    "TikTok"
+    "Short"
    ],
    "notas": [
-    {
-     "titulo": "Aumento al salario mínimo de 2027 elevará apenas 0.52% los costos de las empresas: Conasami",
-     "fuente": "MILENIO",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWhYa2F6YTQ1eTl2XzI0OG5EUHV2MXZVRWxxd29xc1F5ZHhzaTBWUjRyRW1VWWdJVVFIMU83MEJWUlVpX0lTRFVwWVB6S2UtUnhXd01Dem9LRE4zV2I4Z19hOVpwMS12empXd2NXNHpmb3M0OU1TNUpPS012dWthYkhETTlFcWh6MWptMnRodW9CWEVWdUZz0gGXAUFVX3lxTE0wSTdEU0NlSFk2UUlnTDAzU2xSMXdzZ19fYTk1dlltaHEwcV9UUlNqMWFsZDY2M1hDbjNUNHJUWWwzZVhFdmJHSGRKUUIxRTlmVTFabGVCMVlmb1pDVW1DTnk3Z2UySnB6MVVUUTVNdHZtWGFPMHhPVGE5RGRuYTFUUDFmaXVwVXRiWE1tRS1VajE1ZjlRSzQ?oc=5",
-     "fecha": "23/12 13:34"
-    },
-    {
-     "titulo": "Pensión de enero de 2027 en Colombia: cuándo pagan la mesada con el aumento del salario mínimo y cuánto llega",
-     "fuente": "Bloomberg Línea",
-     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPS2hQVzhWNU5oaXV0RlZEWEZkRi1MdTRvQW9nTWRpNlotLTNZSW5fYWlsUUE4Y2c5ZVR1Z1NFQXY4U1ljSTQyMEJqQmI2MmdXWHRXMFRBaUVqQ0JCTVVrTmxGSmxpd2dOejkxMDc1c1N1NlBpVU1zS01yMzlaRE54blVJMmZ0aWUwYUR2clJVVU81dFJJN0JpYUlkTy04c1F1eE1mbU5tS2hCWFVvWkVncDA4bGtuNm1yV2dqWmNESHo2RDFEQU9ZSm5KYmtKZW1MM2dueTR3ZnhZM1E2UlJGMTZ5QW1VNzQxcVd6cXpidWgzS2hSZWfSAYoCQVVfeXFMTndha1F6aS15Y2poR3VYbnNDZFIyU3J1d3dqMG9Rc3RnY3pfNXAwUEJOXzJUX2hLelNQNTQtZ1VLd3J4OVJTTmtfZmtycy04Q1p0Nmk0RlhEZjlJenpCWi0tWTNXOHBjanh0OUVhcTFhMXNVYXFmZXQ5NUlIbWY4WUYwWGpoaHBGX081WUdyckVuQ3p6NWpOYVNOWmpTUHNGTVFWUTl0ZVBHalduYUFfa0ZGM3BwU0tUNmplcFRTbnpHTjRyVF9jYy1KRmJtTXo3WGlKd1VkVHZpLUpLRGtQYzFlMVpNVlJFODVCeTlmZnNHQVdpNjN1UHh6bGZyWWt6cm5LUV9hczhMUHc?oc=5",
-     "fecha": "23/12 14:25"
-    },
-    {
-     "titulo": "La inflación en México seguirá elevada en 2027: El Niño, salario mínimo y tipo de cambio presionarán los precios",
-     "fuente": "Expansión",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVG92VFVVeUF2amRZMXlsQWpBZkdLVW03bDRyX2JPQ2oyLV9RT2k1WDZQbHZJdjNuVmt2WTJDRnliLS10VGZWdEhxQ2MtM2J0NHJHdzVDbGd6cG9Ja1Jqc0VSeDdQbGRGMHlXM1ZlTldkbm5qVS1KY2RRWGlYOWtlczVhdGlvU1dyRWpWMHlDVFVQU1ZkMFVXV0p3VkFFVXJKS194QnhUaC1sSFJvaDRiRW5xZWw4eXIxNl9vaXhIQkhiYjJzdUkwU3IyZHFISF93bHfSAd8BQVVfeXFMTUQ4OXhGbnN3X0JXODI3dk4yQlNVUWVXenNoRXNQZXhsdURIYllpY1NaSW5RX1QwT0JRZEpuNVYxQ3R2U3EwZHlNR1NrcVJNNGhBV2VHYW02MnhraGZMZXFtblM1cURVRXRlTkhHZkxDbWZmcXRVWUJUVDVqZ2oyYTJUZjVScU8tb3l3eC00dE43bXVzOHhrb09aYTNJZVhUazRheDZOSkJQWlR1VXl6aXc2M0VYTnlGUUFRRlF2UzNpemJFdndDZTdYbXdxdDFYU0xmamQzSTAyYU1MMGswbw?oc=5",
-     "fecha": "23/12 15:01"
-    },
     {
      "titulo": "Informalidad laboral sube a 55.4% en noviembre, su nivel más alto desde 2021",
      "fuente": "Expansión",
@@ -95,72 +46,80 @@
      "fecha": "24/12 13:09"
     },
     {
-     "titulo": "¿Cuánto deberás ganar en 2027? Estos son los nuevos montos del salario mínimo en México",
-     "fuente": "Récord",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX2tRZkdFY0E3UEZNVmdTY0RkQnMtUkpLNVVWaTR4Y2xrY1JyV2xpcVlBZlNYalB3elZiaVF4LUwxU3BEbzV4VW0takstcE9kR2F4YjFoaWFoVEhYaUoyY194RGFsOG9sM3FjVEZCMnJoc04tVWh0Y1A5aWJvNkpRVldtSzVjZEtLUndyREJKTDFBNmw2QmY3eEFiYk1UTUxYY2RqcEtmcTZjYTlyLWRsZGUtLWJjQjBEdjVjWG1VRkctSkNyZTByRXFKVzBueXZrWW1MakNMcw?oc=5",
-     "fecha": "23/12 13:34"
+     "titulo": "Gobierno oficializa salario mínimo de $1.927.746 para 2027: con auxilio de transporte llegará a $2.222.000",
+     "fuente": "Diario La Libertad",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUEJDS2FuODhuOGhKdXJhdEpKa3l4ZWFiTTROaUpUWGpicElBUUZXNHVYV3A1Y1pRUUdnYXAzZHpUblVFSExxa0x4dEdtQUl3UE5XTk9GM1laUm1Lcm9nMTNjMFNITEFjd1l3eXZJWHRhdFltV3NmaFV1ZnI1czRmcVMxbkktOVJ6VWd1QUFuX3hzUGdHV0ZqMGhleDFXSE00UEt5X1BXVXRfdmxTNWtDaE5JOGRyN2RHM1pITjJ1cmRkWlE1VmdjcWtyX05BNlRCVXZTWTk5cmtNckM4?oc=5",
+     "fecha": "24/12 12:12"
     },
     {
-     "titulo": "Salario mínimo: aumento de 10.5% costará 0.52% a las empresas, según Conasami",
-     "fuente": "sdpnoticias",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1k3cUZuN1B4bGlTcmlBNzktYWwya2g1OTAyY01WeGJhSXpvUS1YalNWRUNmZWktekxNTUtyNlJHeldkcW91TTZuTGZWVHRwLVRYOGZqbHl0NDJUcGRCaDNyTlhoeUlocHRrTHdUZWNFaE5rTjBXTEJCS2cwNzFWMl9PaHZlYjdXdE1Hdkl3UHN0MENocjNxNzN0OE5aZUc3M1MxaHBLREFhNnc?oc=5",
-     "fecha": "23/12 13:57"
+     "titulo": "¿Cuándo se reflejará realmente el aumento del 10.5% al salario mínimo en 2027 en la nómina?",
+     "fuente": "Debate",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOYkxKUTdkUkh1ck5USThTR180UFd4T0xnek1hZy0xOE9WUUpBOGtyNWtUcFBZNnVxQlViRmJOODU1RUM3cHJyaUZpY08tcHoxR2VhSDBBemxDSzRGTGdlempiQVRGekd6dmpDcVF4TlQ3cGJqaXN6N1pwS0VhNUVaTmFEMWxwdjVhemR3dS1UM0FCRGFlSkdvd3RGTGlCS05xc0ZWZTV0eVQzT0Jnc1JMZTRFRmpfYmRpU0JyLS1CcTFSV0N6cUctUUUzZDY2LVRzTUlvdVUzRUdrZw?oc=5",
+     "fecha": "24/12 12:44"
     },
     {
-     "titulo": "¿Aumento al salario mínimo ocasionará cierre de empresas? Esto aclaran las autoridades",
-     "fuente": "Radio Fórmula",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQemJDRFNMSkZ2YjJZRXBHRzg3YzY5MHBlNUNpTWhMUEpuQmpoNXJHMm14blVtNGtydzB1eUhTd1ZJZi11OWdXXzFfOU9mbC1kRGhhSzNhNzhsSS1keC1nY0oyak92ZGNmSEtOZ1BHSE5kVkc2TFBzNWdoeVNVQlN4b1J0ak5sczNERjc4TS04SHQ2YlBJTHZNSWU5RVhXYmdyaElLRnZ0bTh3UkRSOVF2TUFUVnIybEVMRzNGN0VSZU1JZlgtQmFhTTJhc2tzNTNmUFJYbjRPd0J4MlQ10gHiAUFVX3lxTFA2WVMwYjU1MDNnQTBleVRkanZSS0tlbTVXMXJqeS1sMlVGaVFhelBRWDJyUERvX2Fwd18yWGFRN0VZeDRuR3N1SlMxYnZDVVVEN3QzTFJOYXJfQ2tub0d3TVFFV0ZQS1dmQmpHMkNjdTlJOWNzUlV3Ui1QNnUxcEpwbjU2ZVp1OGh5YVk1NHFoNlY2dlpFdURONkNhTDBCb0hsWU9GYWgzdXR5cXF4UUdwMHlLZGZBTUZkLWJkVzIzYkxZQW03UkRUZko5QTlyV3owRnNxTlZXZlR5amZNMWFMRkE?oc=5",
-     "fecha": "23/12 14:43"
+     "titulo": "En Contexto: Salario mínimo 2027 en Colombia, ¿qué hay detrás del aumento y cuánto le alcanzará?",
+     "fuente": "Publimetro Colombia",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbjlxaHNHd2xETVJCaTIzamk0Z3FVRS0zdlJ5OXluaGxHU0UyVnlFcTNRZVY4VzJlU1JpcGFjRWg4SjlRRmxYbjVFeW8takJKTDNRNGlvM19MQ0w3Z2hmWC1McnoyYU95aThkVUtxaXBOWk1ENFJYV3FUMHlLMHU3dGx0UFZsRjhrS1Q0YUJpYjY3MEJweUV2Q1pGbjI0NmR4emhPLTBHS1Y4YTM5NGF2UkJwWU5SVzN6bDNIZ3NqRE5sNUE0T0FxYlBWcjZ2WVNRMEV2cWxB?oc=5",
+     "fecha": "24/12 12:55"
     },
     {
-     "titulo": "Claves para comprender el aumento al salario mínimo de 2027 - AGN",
-     "fuente": "Agencia Guatemalteca de Noticias | AGN",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ValpkUjRpUkFJVlh2MFRfR3RoQWVfYTZzOHJCNHR3YnQ2MnJQdzdmN1p3c3RmOEcxSFFxcUlLeG52ZXVfNU4zSkxobHF6R1VJNlM4Yjk2alZ5QUhybHdwbnp5UWd3V25NLUFxaS1IVUVJRWNtMnBmQVB5M1BVVHM?oc=5",
-     "fecha": "23/12 14:53"
+     "titulo": "Gobierno De La Espriella expone realidad para trabajadores tras hacer oficial aumento del salario mínimo de 2027: 'Supera'",
+     "fuente": "RED+ Noticias",
+     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWXd1RVJHdnVLX2hSYlhoRmFQUFdET1JlcTQyNFl6Tl9lZ3ROb05kQUFiYjV1Rko5MkhjR2hZQ09RQi1QUmxRaTMtLWlLWnJNeXJOV3JoMmhxMkYxY0FOaW9fa3hEWTB3dEd5UzFLU2VHdzB1YzJfMW9IblQzQ2Q2eEZNV0pFVG44MTdYeXdJbjdxZ2VOUkpKYXhkbXpqcTFXMkI5TXNoSGlwbkNJUHcya20zaFdObEY0TnQ3ZDJqbTBZTmxKeUV2VTVxbUJJSl9lYl8tenAxNzJraUJEb0EtTjJ4ZUt0akRaNnM2LXNtb2VPX0RGMHJMNE5pSWtoZw?oc=5",
+     "fecha": "24/12 13:16"
+    },
+    {
+     "titulo": "Gobierno oficializa aumento del salario mínimo para 2027",
+     "fuente": "Proclama del Pacífico",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbV9POEJOWFU1M3M4MndZaTcyRjF5UnNCaEY0M193aTRPX2tzQmFKLWlQMWRhRkFhMEJud3JlWVlDV0lGTXNPVTVmbDZWdUU0LVc1cUhyME5Db2hkUloyNTVWeGFrRC0yTHY4eWRNY1FtaWZZZV9Vc3pTZTJ6THY2bW1XS01jRy1mdE5rYXpzLWhrd00?oc=5",
+     "fecha": "24/12 13:55"
+    },
+    {
+     "titulo": "Informalidad sube a 55.4% en México pese al avance del empleo en noviembre: Inegi",
+     "fuente": "Imagen Radio",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDBPVEdWTTRYd3E3eldXT09obWpHT09rVzl3VkFaRlJXRGJ3R3hONUV4R09NR1ZBc0syb2o2dnhidmJMU0xxZkhlSm1CMjRyUVZQWlVIYmJlTlFVLVRYdGZUeFNzMDFNVzVvUy1DSEUyOUs3bHZYSnNVNlVKYmg3TzNZQlpiMUtBZm5ORWhsZ0FrLW02OGhvU19YcUszWW40TVU4WlBiZw?oc=5",
+     "fecha": "24/12 13:59"
+    },
+    {
+     "titulo": "Choferes de Uber y DiDi necesitarán unos 240 viajes al mes en 2027 para alcanzar el salario mínimo y el seguro del IMSS: ¿cómo se calcula?",
+     "fuente": "El Heraldo de México",
+     "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNd2hwYnZxVlhQUE5SbmZCTUtYaVhFQkdJSE82RTFaZmVoZDQ2Q2piT2c2TXhXUkdrMFFwVE9acFV5SmQyNlc5WHVzcGxObFZPMS1vck5qUld4Q2dhc1M0WUllRVN6WnNaU05MV1Jhdl9FYnlsVU5kQzBkUmxpcGlLcTZLZW16M0Y2UWU1LWIxX3VsWHF5TUNjUkdrbTUwMlVsUUJTdlBoWlpHMjNSaUxKelBhYjkwS2JWZTFzZy1RbVFUdGlvSnhvbVBseHB0dzBldEZzMF9GQ0JxWkFsZFFYN1pmNVJXZFA0OTQyR2xCN2dSN3YycWFxS3BWM3dvUU1YQzR6QTE3MGtXc0ZhMzN1dzRMZHNreERhN3VvNml1bw?oc=5",
+     "fecha": "24/12 14:22"
     }
    ]
   },
   {
-   "titulo": "Wall Street cierra al alza en la víspera de Navidad",
+   "titulo": "BMV SUMA TRES JORNADAS AL ALZA Y SUPERA LOS 70 MIL 800 PUNTOS",
    "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · Nvidia",
+   "tema_nombre": "Bolsa y empresas",
    "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 15.49,
+   "puntos": 15.41,
    "oficial": false,
-   "estado": "Sigue",
-   "desde": "2026-12-24",
+   "estado": "Nueva",
+   "desde": null,
    "fuentes": [
-    "Ambito",
     "Atacama Noticias",
-    "Banca y Negocios",
-    "Bolsamania",
-    "CR Hoy",
     "Criptotendencias",
     "DW.com",
     "Diario Financiero",
     "EL CEO",
-    "El Economista",
+    "El Heraldo de San Luis Potosí.",
     "El Horizonte",
-    "El Informador",
     "El Nuevo Diario",
     "Forbes México",
+    "LatinUS",
     "MVS Noticias",
     "Palco Noticias",
     "Pulso Diario San Luis",
-    "Vietnam.vn",
     "Yahoo",
     "www.dukagjini.com"
    ],
    "formatos": [
-    "Largo"
+    "Largo",
+    "Short"
    ],
    "notas": [
-    {
-     "titulo": "Wall Street cierra en verde la jornada de Nochebuena por impulso de acciones de gran capitalización",
-     "fuente": "El Economista",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWnItRUdtZWIwTklHUkx2ZERzUlFkelBHTWl2TUpkMWtwUGFtb053aHpxVS13RWZvQjBtdkJTTlpLbWU2b0RhVWhkX1ZVZ2NfeG1ZSV9XVlRiY2JjT0FCc0RUaHhDOEFNNWV6UHl3UVd4eWZSR1pYZnpBTmQxRlN2MnVIdXNYeGlXQjE0dUhLYzljOXBnNkdPcTdxb2k1X1pMSEluVDYyN3ViNXBJMnM4b2JVRTY1dnI0SV9WY1I3a3BWY0tHR1FyVmlFLUJZbHJPMHZVOTNyT0VzUdIB3wFBVV95cUxQTHp6b0xCWVRMeUFnQmRYQ1JHczMxODdMcllGZHQ3MkoxQ0VPY0h3M2ZSTW5TUGtaN1I4YWJCeWJoOU5EVThxSlpaU1JBZzZQYkJ1ZkcxNGYzb2pRUjVDYTJ4Z0RSQ0xGcU5wX3A2b0pWa1dzMy1xWG1LdkJzYXZsckZ0VzVweFhjOFplY3hCOV9lZnFISVh6emRXMjQwWm16cVpwcUVua2dwNzUwcXkwYmxpY0R5SzFDcTdYb0daMFZTYW9mQW0zcTRVWkFZMk5YNzdmXzg2dEJ6T0JxTC1N?oc=5",
-     "fecha": "24/12 12:37"
-    },
     {
      "titulo": "Wall Street cierra en verde en una jornada reducida previa a Navidad • Mercados",
      "fuente": "Forbes México",
@@ -168,101 +127,170 @@
      "fecha": "24/12 14:14"
     },
     {
-     "titulo": "El dólar global se fortaleció tras los datos de inflación de EEUU y Wall Street rebota con Nvidia",
-     "fuente": "Ambito",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTGNwN1BvbW96NmdTTzNDZVRGbUd3Z3NQX2xCWTktdUk2Q0ZIc0UtNllKSlhhOXNjWTBrZlhEZ2lheTl1eVdfd25xLXZfYllRRWdKLTJZdk10eTFObFlnd29sVXFrMkM1NFZVTjRyZ0pGTzNnZENDMWoxdUhNZDhpTllmRWtJXzZka2lkMjdMWXVWdHgyVVZnVGFXX3gwN21JV3Z6dlh2bkZQelRxTGFZbkZwUzkwQzU4NTdtY0xGVDdpd9IB0AFBVV95cUxNbnhJNUd4UnJRNzBmc0pFVl92R25kdXJSVGJOX01ELTI3U3Zzd29RNWxlY00weExrQ0NLMnh2TXJJMUEtbWpjOXlmdGRPOVlBX05jTFJSN1FZYUJDc0hyeXN6Vm44aVBqYVJuSTY0QUNWTVAzcElxZi1oU0E1eVRGcEhoUl8yanEyeGw5N0xqSnhPQkdCRFVnbGo2bHAyR2lxZ0RnY2Zod0x1VWdYR2dQbFhWZk5yRmJUeXJsWThlVUVoZWgzZVlmclJLZEJGS2ZQ?oc=5",
-     "fecha": "23/12 15:00"
+     "titulo": "Wall Street abre en verde y se suma al rally navideño de fin de año",
+     "fuente": "Criptotendencias",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNLVRRS1ZUNTh0emVvWkprYlRVZ25NQjJQcC04elgwdHdoZHNuZVdTQXQtRXF5UmtLUG9GNkExRkw3MmdTa0w5aDhtS1kwSTNob3RIVFgtRlFmVHJ2Nlc5dXdjcEVJVlA2cUxxWWtEdXpRRXNGOHdHd09xekpaYjdHVDhYYw?oc=5",
+     "fecha": "24/12 12:01"
     },
     {
-     "titulo": "Wall Street cierra en alza tras datos de inflación de EE.UU.",
-     "fuente": "Banca y Negocios",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaS1UbG16Vm1TQXlGTFc3dGVPZU9FYlIzQUFDZVZKY2tjSklOWXo0NURvbFZ3NjVaNkhuMnNRVjR6LVhMdVd3eUViSHRGQ1pSb29sNmV2eXJZSHF6R2xXa1ZSbFJxWjE5UHRyMXhMYkFldDY5Q3Uyd1hhU3EtNUQ4T1JzNFdaRS1DVkVkUGh4aldTeThuSXc?oc=5",
-     "fecha": "23/12 15:31"
+     "titulo": "Bolsa de Santiago cierra con leve alza gracias a Latam en una jornada corta por la víspera de Navidad",
+     "fuente": "Diario Financiero",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fTlMzQjhwTUlKcGlqUkNodE1tZzZnWV9temd2MndUTDVNSWFFY3NTYzdPQVFHSDRLd2UwOE1Pb2Q1aDZGVkdJTnRFa252VXhMbUhFY0phVlY5dm9rcUpoUURhU1BqTWF6?oc=5",
+     "fecha": "24/12 12:35"
     },
     {
-     "titulo": "Wall Street cierra en alza neta tras datos de inflación de EE. UU.",
-     "fuente": "CR Hoy",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSmllVktGcW5pMHMxLUdhR29sbHpxNWdWOWRpZmlucmY4VkdRdGJ0cmluSTQ0cTZuZVVTRlJIQ1lmQWU5dzlwa2FEZDJtYUNHbmZMeFJEMlpScFlGUVdQYkx2ajNObmtJSkJKS2wzQ3ZVakg1X2o4NDNCc0IySDNoM2djaXk5NHBvUkhacThPUWFZSmM?oc=5",
-     "fecha": "23/12 16:22"
+     "titulo": "Wall Street cierra en verde la jornada de Nochebuena por impulso de acciones de gran capitalización",
+     "fuente": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONlBwa1F0OGNYeVRuRFJhV09ZY3NzQXZuZTdRUUdpZnZNMWJxZmdHdS0wZWgyS01zYmV2TzdGODZiRmMtcGExWG5EWFhsb3R6Ump1WjhlZEN3bTBHTVdZTkhKUGFZSnp6bUJncTRGbTlZX0kzNWFTN0I0Z01Yd2cwTjZXS1k0SWM?oc=5",
+     "fecha": "24/12 12:37"
     },
     {
-     "titulo": "BMV y Wall Street hoy: así cierran las bolsas este 23 de diciembre de 2026",
+     "titulo": "BMV cierra con marginal avance en jornada navideña reducida; en la semana ganó más de 1%",
+     "fuente": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObnZ2dkYxU1pxOGI4cHdUR0R5ZF9rM1lxcUNmSDVyZlZoVU1NMkpnSHJHdTRLallhdUJmTEpMYXdBRS1HSFdtdTNERlZIbzg2SjRUWVJ4ckV1dnp3Yk5XLVRIUnJrS1JWcUk1MnZJMl94M2pPV21Ebzl0UTNGeTRtVnk1WkVWc2ZZR2c?oc=5",
+     "fecha": "24/12 13:48"
+    },
+    {
+     "titulo": "Wall Street cierra en verde la breve jornada de negociaciones de este jueves por las fiestas navideñas",
+     "fuente": "LatinUS",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSWQyazhnb3BfbkkxYnV0UnZ4akhSeEp1MGdUcF9Mc3JzT3k0aWMxVHNwdzMtNDgtYklGQkJucEtQamZVYWRJa2tCaElRTHhqTGpKZk5weDV3bHhYandVMW5aRnk5MkNycEYtb1lFdGlhQU42ZEdqak9CWlpFanFoamp5VFZNdm85ZXhEQ0pHMWxhQVRBY1JodDk0cnBHV2Q0LXlSclNobFZhNzM2SkdBNThjejNOUUJVQ3c0aDBDLS1kazM0NV9RWHhkSEhHQlFmeEFsS3Yta2tNSlhMbXhuN3o4YzdwU0lS?oc=5",
+     "fecha": "24/12 13:51"
+    },
+    {
+     "titulo": "Wall Street cierra en verde en una jornada reducida marcada por la llegada de la Navidad",
+     "fuente": "El Nuevo Diario",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQksteU9XNmJrX0RYRWo4RVIxbThJblEwRHpwSm5ycmhhREhnRFNGc285cXBzVGNRdGprZEM4ckNqc1BBR3lrbFZfa2ViRjdTRHdScE5wcnkzNzJJUGdhNzVvZUdDeVRkc3F6enppWU1ValpzSlZzNWUxUE5DdEZxUTlvaE1uY2JRYnQ5YmxWR1VCTW1FNlpNbDQ3SVN1QjR4SEEzUUh0WERwdUN1ZVl2TkNQTzl0d2ZPMFE?oc=5",
+     "fecha": "24/12 13:56"
+    },
+    {
+     "titulo": "BMV y Wall Street hoy: así cierran las bolsas este 24 de diciembre de 2026",
      "fuente": "EL CEO",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZnVWcWZWdmYxcmtzUnZkTmZVS0Y3eUVOY3dqYUhGME5PTzgyYXZ4enhnWDNsLVR3ckZTd1M1UFJfQ1lNMTBRV2lVZEVGUFJ5clNOdG8tTGRlSG5xcnpUMzBGX2drWk1WUXFMZ0JHWllUdElVVVZDR1RLZEhTcFozbi1rYnNQQjBiT3c?oc=5",
-     "fecha": "23/12 16:32"
-    },
-    {
-     "titulo": "Wall Street experimentó subidas generalizadas, anticipando un repunte navideño.",
-     "fuente": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVHZTa0lrcTB4U1JETEZoMV9vcmNRM2dZaDZELWlkRzNGX1JHYlJRc1l2Z0hGRVJPNnBELWRLbHFiM0M1M29LYjk0WUZ1Tzh6QjVRUXNxcWh2MGJWOXozZjVndXhSM1VhR3dSR09zNFd5ZzdxRkxFMkZXUWVQZVNiRzhtNDcwbFBEV3AyT3ptdDN1NWhZd1E?oc=5",
-     "fecha": "23/12 20:36"
-    },
-    {
-     "titulo": "Wall Street quiere prolongar su rally navideño, pero enero será la verdadera prueba",
-     "fuente": "Bolsamania",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUlJwZTNUakhKSGpZMjZCbjdTcEdRVUE3a3A5czhzYV9WLVp1bk9aRkhXVlhGQ3h5aFQwckw4WFAzcDRQcWJWTTk2R1lhUGxsa2h6eTZLUG05VjYwODBEcXFBSlprdzdaN1FYZ3MtQW5kZ2s5VWlLQzRJcE9GQXJMLXh6UlhNZGNkbmlxSEp6MDRhdXoySnFVZmpCRWY1cGlkQWdFTVd0UUM4N3g5QXdZN1EyTWNTWHVxZEdkWVNlekNDcFBuSi1IcXZNYk9jcmxFalM1dThsRWJkSjhCelhDRUZGbU51bUXSAewBQVVfeXFMT2x1cy13emJreV9PNzRZODBMeTZ3bUFFYVdxalpqWS1ZNFI0c3BOZnRRS2dYYmtIZ05kdTFET0VtbEZhdGJqZEQzUHdGc0thVWQ1RzVMUnhFTUN6bmkzS3d4MEJMdDdldjRncjFfOTltMnpIdWhLc1pJTHBUR0R2d2tiOHFfczV0TDV0azZ4S3lJSzY1SVdoREVIaW1MNEItb3hKUi1hNUFYdDg1czJ1d0laRE9hYVhVUTRzcTJNeDFZMU9ndlBmbk1nT0dSaXp3M2NlcDJ4azJ6WHliUE1YYjBacktjQXJzSllVeU0?oc=5",
-     "fecha": "24/12 03:49"
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWGNPV2N5YXM2alBMMlNYSkdFS0lyZjhTenFqTGd3ZHRxR0w3dmo3QVM5MFVsRWRrUEZHaEZ5X3lIUElBUFQ0dzdfTHBldlVJdFExZy1tRlFGc241VFZaZHdGNGNVdks2TjAwRUt2SnNuYUpGTEJtMWk3aEdnUW1ZOFlUY1ZjR1ZmUkE?oc=5",
+     "fecha": "24/12 14:47"
     }
    ]
   },
   {
-   "titulo": "Peso mexicano recibe como regalo de Navidad una recuperación frente al dólar; así cotiza",
+   "titulo": "Where Will Pfizer Stock Be in 12 Months?",
+   "tema": "bolsa",
+   "tema_nombre": "Bolsa y empresas · Nvidia, Anthropic, Apple, Amazon, Meta",
+   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
+   "puntos": 14.71,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "24/7 Wall St.",
+    "El Español",
+    "Oninvest",
+    "The Globe and Mail",
+    "The Motley Fool",
+    "WSJ",
+    "Yahoo Finance"
+   ],
+   "formatos": [
+    "Largo",
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "‘No Model on Our Benchmark Has Been This Accurate,’ Says DualEntry Co-Founder Benedict Dohmen of Anthropic’s Claude. ANT Just Gained 80% in a Month and Hit a Record High",
+     "fuente": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQLU45NllyR09wLTFrUjJNMGM4UWI3cGdlemVBWk9FQkxoeUNXcU45M1RLY0o2M09KeUNMTTBOajI5RERDTEQzVFdjRC1mNjBzMVFPWENPcjhPelQ3ZTd5NlVYWXNSUTdEbUZmcGRRUzh0YXAtNVV4TzB3ckRUNzNzZm9ZZVpMX0NEZFpZOHZEa3JIMjVpQktaaGZGY3lLRks0S3hYSWtIVERjNXowbWs5OXdKZk40a2QycU51N3Vsa2RtVk85RGEtd2hERHpkQmVJSGxLdm5UZHBLVjVFbGg3T21iZmFwenYxbEVvX3FmblFMcWVuVWJpeDlRQjRPT1NYQnI2aXJqTlp0UzFiWmpBUkxpY0dmenpCV3VnQlNseEI4Y05SazhubWgzTmJlelNOb1hQSUVKRDcyd0ZBWExZSnd2RmpycllaUnBQTjNGZ25DQTQ3aFUzNDZGZzVnY01kekZxbWZCX3E?oc=5",
+     "fecha": "24/12 12:26"
+    },
+    {
+     "titulo": "Las Siete Magníficas ya no son rentables en bolsa: sólo Apple, Amazon y Meta cerrarán 2026 en verde y Nvidia se deja un 27%",
+     "fuente": "El Español",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNlFYdV9GbUZXVlU4T0FLSmE2MDIzcVRvWmwtRTMzU21hRE1GdDFXOTVuNlJMTFBydGMyQ1hRVVg1dmxfSVFybHJFUHQ1SUFmMkh0NXB6WFQ3eUZWYXpFTU1WSkpQSFR3RllsczM4VkJhTk1yZGRySTRBcUd4NDktMkdvQ3JKMGxnUmlwcE84emh5UHdHblE0bW00ZkZMem1RUzNQZ19qWlRHUDQ0anZhWlBiZkFoWXVNdHhhU3BOeXlaMTM1alhNcjE1TGxyRFRHRzhvMTJIekRkNTZQejFZZ0V0U0FQb2xI0gHuAUFVX3lxTE9CX2FkYlUwYUk0NkNYcHJINTZ3LWExMjA5bTVuV0NTTlY5X1MtbDNNV18yVVhucE5CckYwUVFYcFgwYlJOTkY2b1lqNTQwaTFPcDFuenFqQUdNUXR2NnBqZlJPWUlTVHRrNldEWXZHTDk2QWhzUk11Sm9aZWRjNFVrRE1pUlQ4RUJ1anN5b25aZmgzNlRKV2JwT3dZYnFYMWxkd1BfSF93QkVKMlVPek5uN3pwMDBnNFhQRElDVVZ2OXA5TlpuZTJnTFZXRTVGNGxuMW91ZDJzUVJESll4c2JoTDV3LW92V3VNYWswQUE?oc=5",
+     "fecha": "24/12 13:53"
+    },
+    {
+     "titulo": "How Apple Beat Its Rivals During a Turbulent Year in Tech",
+     "fuente": "WSJ",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQmN2TWl1NU9IVElVS2xKMGJMMFg4R0ZRUnl3SjZBNGpFRFh0MHFsNHg4X1NxM1hsWTFrQjNiR182cmc2TFdQQTBkR0pzdXBMYUs0WDEwdzU0aWxqTVU0NXVsU25jRFBGR1RyMldBcU9lSEVPT0pSZ0tsMlpDUUxEWTVqN0NVNkxmN3UxeVB2c3dPTGw0YkE?oc=5",
+     "fecha": "24/12 20:00"
+    },
+    {
+     "titulo": "Jensen Huang Just Said Nvidia's Chip Rental Plan Will \"Turn Out Fantastic\" for Shareholders. Here's Where I Stand on the Stock.",
+     "fuente": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZG9Db2o0R29LaHFyMDd1N0NFSmMwazBIaHg1SC00UzVyX3FoeldiVGN6WHZUUDFUUkloVGl1T3ZEbUFnY0hobElDT1ZNbUlTYXZPbnl3QkdtWnBqd0ZNd0UxdHZEc1BCM3puNFBROWpadUxtb3F0VVJIb2labkwyamFyYXNNeVZQRzM0dl9PcjBLc0FOSWRGNm5NZw?oc=5",
+     "fecha": "24/12 20:37"
+    },
+    {
+     "titulo": "NIKE's Epic 47% 2026 Downturn Continues: This Respected Wall Street Desk Predicts 80% Gains From Here",
+     "fuente": "24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPT21MWUF2WWNiSHlLWnhNM0g0RlYzUkRGQ2Q3cFhDbTVzRDIxYll4QW1oQnFqVXlFSXBydUlIb1ZJSGtGNndCYkFUYi04ajdjWEhXNTUzMkFDNC1IVkw0WUtaalhiVUxLd1Z3TUtRZnQ2NVQxX1JubGpWSUIwblY4ZzNfblFOd25MalNzblNFdWdzV3Uwdm9xM1ZBeC1jV3pIRzkxbVlLX1E4QmdxaU9aMFFjbWpudlpVZ29jdmRzY0RybTY4blhZVlBsM1JxQVNiUDdtNnVoa1k?oc=5",
+     "fecha": "25/12 06:05"
+    },
+    {
+     "titulo": "Apple stock is up 27% in 2026, beating its Big Tech rivals. How did it do it?",
+     "fuente": "Oninvest",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSnJYT2k5bUxhVjlsdjhnQlJEcDZNWFFuVFhCa1VzQk9NQTN6U3FUT2kxUnhxdDFWRUVUQ1B6Tkp5RzhBbFFUZFAwTmRVc0tzX0pTNDN4SzI1aWM1T1pOejlWMzJEeEZxMEU2TWZwS1ZmLXJOTmgtcDZmVUFfTEVfWjJYZ1Z5VTBTUmk4NHktdXlMeEVwUDlad2dIZG03eEcwVVIxeER6TFk?oc=5",
+     "fecha": "25/12 07:23"
+    },
+    {
+     "titulo": "Prediction: This Stock Could Double by the End of 2027",
+     "fuente": "24/7 Wall St.",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORlNvRFJabEs1ZEVIOEJnR2VvUlhDWDhWMG94Zk9aU1pUVWNTQ0M5ZGFBYllodWw3dU91UnhERkRycjlzWUlaUnhfN2VJN3U0MXhHMXlTSnJ3YXVSTzRvLWdQTWFYWEFLQU9UQzdBQ2ZYd3l2eDF3ZDJ4eG01OEJUYzBPQnVnd29jUlRzZGh4b29uZktxMjJMUl9WVC1uZw?oc=5",
+     "fecha": "25/12 11:04"
+    },
+    {
+     "titulo": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+     "fuente": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVFaUUJ0UlBBc0pPUnV0bS1FMGRZdnkxcWtMOXlvOUk3NkxURXFja1FQXzVGbWVlZnhVNGk3T05rTUVBcUZEQUZwNlRSQ3lkck53eG1tci1CMDBacEg4MGs4Y3pJZGpPNmpTY2gxQ1ZsOEVGZHAxQ2c1U3hEcVB0TEw0M29QXzM4ZllkYnhtU0o5cW9xVFBOQ3Y5aE9OMTFQVUUtZVhCZTBCWmh0aGlTc1NNelAxZDBrUVN3ZFY1dHZyYU5IeFJxekQ0OE52UQ?oc=5",
+     "fecha": "25/12 23:24"
+    }
+   ]
+  },
+  {
+   "titulo": "Precio del dólar hoy 26 de diciembre en México: tipo de cambio",
    "tema": "peso",
    "tema_nombre": "Peso y dólar",
    "angulo": "¿Qué significa para quien gana, gasta o recibe en dólares?",
-   "puntos": 14.99,
+   "puntos": 14.7,
    "oficial": false,
    "estado": "Sigue",
-   "desde": "2026-12-19",
+   "desde": "2026-12-25",
    "fuentes": [
+    "ABC Noticias",
+    "Acento 21",
     "Ahora Tabasco Noticias",
-    "Columna Digital",
+    "Azteca Puebla",
+    "Azteca Quintana Roo",
+    "Debate",
     "Diario de Yucatán",
     "Diario del Yaqui",
     "EL CEO",
-    "El Economista",
+    "El Comercio Perú",
     "El Financiero",
+    "El Heraldo de México",
     "El Informador",
     "El Mañana de Nuevo Laredo",
     "El Sol de México",
-    "Expreso",
-    "FXStreet",
     "Facebook",
-    "Fortuna y Poder",
     "Infobae",
-    "LM Noticias",
-    "La Opción de Chihuahua",
+    "La Jornada San Luis",
+    "La Opinión",
     "La Razón de México",
-    "Libre en el Sur",
-    "Mi Punto de Vista",
+    "La Tribuna (México)",
+    "Línea Directa Portal",
+    "MILENIO",
     "Milenio",
     "N+",
-    "PLAYERS of Life",
-    "Palco Noticias",
-    "Periódico Correo",
-    "Real Estate Market & Lifestyle",
+    "Periódico Enfoque",
     "TV Azteca",
     "TV Azteca Chiapas",
+    "Telediario",
+    "Uruguay Al Día",
+    "Vietnam.vn",
     "Yahoo",
-    "eltiempomx.com",
-    "tribuna.com.mx"
+    "eltiempomx.com"
    ],
    "formatos": [
     "Short"
    ],
    "notas": [
-    {
-     "titulo": "Peso mexicano se aprecia, tras publicación de datos nacionales de inflación: ¿Cómo cerró la cotización HOY 23",
-     "fuente": "Milenio",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS094LVE4c0JaME91dlpPV3VGY213N3dpM3gzVnhVbHd3bHFodVducF9kaUlCSE1sVGxncm5kXzhlSnVjRG1iVWRGVkVFSHZuNUJvV05QcjR0MkRVRXhEc3JWdndFR0dnR1psTDExTVBxczlreDhHREFfMm9Eb1B5UWxfTmJPWXN2dGRPSVVYbTVGcWV0aTB1UzZOaUTSAZwBQVVfeXFMTUtPeC1ROHNCWjBPdXZaT1d1RmNtdzd3aTN4M1Z4VWx3d2xxaHVXbnBfZGlJQkhNbFRsZ3JuZF84ZUp1Y0RtYlVkRlZFRUh2bjVCb1dOUHI0dDJEVUV4RHNyVnZ3RUdHZ0dabEwxMU1QcXM5a3g4R0RBXzJvRG9QeVFsX05iT1lzdnRkT0lVWG01RnFldGkwdVM2TmlE?oc=5",
-     "fecha": "23/12 16:01"
-    },
-    {
-     "titulo": "Peso mexicano se repliega ante el dólar en sesión de baja liquidez en víspera de Navidad",
-     "fuente": "El Economista",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY2tfVWtpbEczZzhlNHpjUFFBWFJiZ0g5a1ZSUTJONUVJREtCcFhRM0VsN2ZHTWYtTXNZN2VxX3FpdVdsUF82eUdGMWdyTlRMY3lMTDUyMU05X20xUVRJN25jazkzUkdlTlB4U2xLUVFwQzdkTUt3QXZCNURianBSSWt4anlWYjFDMVNkTkk5SGh3TlVuMlZWRVdDTEk2QXZENTN0eE9sVW5oSVdTcmhMZkY5Z3Rkc2hHazh4X0l0T25LY1AyYXfSAcsBQVVfeXFMTUZQMGJ2bVV3M1lJM293YmZkQl80azNEY3RNcVBOdEtJQ2FnYmRNVFNGRERSdmhfQnB0YW1yUV9TUmlmTE1QTF81dFR4VTNQc1dEcXBTeW1UazNEdEFRZXczR0xyUk9XcmpFbVdfSTNlVUVsOG5razE4VWpIYVV2STBobU1mR050VC1yd25NVklFSFU1VnpFUUpZUXRGS3RzUGFFSVZMUGRuQXhhMjc5Z3oxdjh5S0ZoLXY1M292aUJvWnlidzJ5bWpiMVU?oc=5",
-     "fecha": "24/12 08:06"
-    },
     {
      "titulo": "Santa, tráele algo bonito al peso: Así cerró el tipo de cambio HOY 24 de diciembre",
      "fuente": "El Financiero",
@@ -270,749 +298,67 @@
      "fecha": "24/12 14:42"
     },
     {
+     "titulo": "El peso cierra la semana con ganancias, cotiza en 19.84 unidades por dólar",
+     "fuente": "La Jornada San Luis",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVkzczl2c1J6T2VQSUZNYmNGMU9YZW5zSk1Ta1VmSmNIQXgzeHU0QXpFLVQ4YTlRRlpmRnlkbl9YS0ZfdkJaOEg5TzBESUdsdUNiZzlob21sdG1pdEQyQ0tpUFM0bXc3THFXV3BVN0NGMGQ0YUVLT2dReHBvbm5aZEpILWI0R1VGbkNHT2VjSEZMVmE5dDFHLVI5ai1IenpmMXd1SHg1MXBQUQ?oc=5",
+     "fecha": "24/12 15:47"
+    },
+    {
      "titulo": "Peso mexicano se aprecia en víspera de Navidad tras revertir pérdidas: así cerró la cotización HOY 24 de dicie",
-     "fuente": "Milenio",
+     "fuente": "MILENIO",
      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN29vc2s1UXdaWmJMNzVrUWZkWWtrRlJ6ZDZGSWpFdlhfTmZxWlhPREt5VTdKNmEydnN5aFJBWDNtVUVGUG5MbEZ6bFFZcTZiNkZiLVk5Wk1OTnptMG5ETWMzV3UtOFBfTnUxZXdUR0MzV2tJaDBmOS1YbjlWdDFkektYbFRDU0M1QmVoVlVCU29LVmZVZ2c5VTB5NkbSAZwBQVVfeXFMUDAzRDMwQ1lhZkZJc0UwbGJPR0M3S3Rjc2hiSGVscXBuQjRISkZsNnNoNlZHdXdMN0lqS3B2b04xTF9jb1dHOVl3Q3lsZUlTT0dxOFlHejJ5dHE3TjFTNjNfNGhtTTVBYjNUYXpaaG5HbTIybFVYTVNFd1hZc0R0TUU1WHljUWNhUGktNDFNZWkxT2tCS1NmdGNGcDBM?oc=5",
      "fecha": "24/12 17:11"
     },
     {
-     "titulo": "Inflación en México se dispara a 4.7% en diciembre: jitomate, papa y tomate verde encabezan las alzas",
-     "fuente": "Periódico Correo",
-     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQUZicUF1S2lndElMQmd6WnhlbF9PaW9STnVERGZ3cmpMZlV6aTNQT0xuYWRCbTl0ZkNtaVpqV2ZIWGpuem92MktKczVQM3RXTGY5NklrWWM5UlEzRnRIMWRicHc3VUllQ09TbVJrQzgybHV0eGd2LXZFMXpqSXpCZloxazlvMVBsWk1mRDhLWTBkVVdZUzFNSWxYSzhudGpyYngwbkhlR3JlZE5ncG85NUpkTWRiQnVLdTlvbXhYMlJJYWttMnctY3FrNGRwU1JOZkd1Yy12S0d5YnEtVTNhNXhZVFg2Q2xzZnM5QVpTYl9hUXfSAfgBQVVfeXFMTUJCQTNVLUJsdk5jQ3JuVERwY3NsaHVjTjlBYUlYcWZBdmcwejdZU3dXUDY1MEtaQV8zOU5meGVsM045ME1VM0tFY0RUVDNkUWE4WEpCbFVKM1FJZHBHd1pSWnlVUDJhS19ETGlyWkNURnd5OGJ6cnlqSm1IQ1BGWG5yY3lVako3dWRuZzdNUENiRmJXdF9FUnhxbXp5blB4RFh4Zk9yM2xkN2FGUlNqRS04a2lpMFJybXhlY0FRZ09pUkl3WVozUmNtb3pJeTFkUXdac0o4c1Z0Z1N4bVdkVUpkVVpzVnRhWmV2WFVHWlctTVVkMS0wNUE?oc=5",
-     "fecha": "23/12 13:20"
+     "titulo": "Precio del dólar HOY sábado 25 de dicembre de 2026 en México: ¿Cómo está el peso mexicano en el tipo de cambio",
+     "fuente": "Milenio",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT3p5eTJMR1hyZTVZM3ltclZPNVJlYVR6Wng5bGU0OTdET1BYR0hjSE03bk55b1czM1p2NmN2UzE4a3BOTTB1M0JJUnc5RVNjWEZnNDhvV3RFUEU3eWhGVXBuMk1oVC1jbWQwbThDNmJaNFM3aHJ2dWVZak5mS1lrLXZzbmZRU3RxOHlsYXpoWnVvSklpLTA2SjdWcHFCcW9x0gGgAUFVX3lxTE9Penl5MkxHWHJlNVkzeW1yVk81UmVhVHpaeDlsZTQ5N0RPUFhHSGNITTduTnlvVzMzWnY2Y3ZTMThrcE5NMHUzQklSdzlFU2NYRmc0OG9XdEVQRTd5aEZVcG4yTWhULWNtZDBtOEM2Ylo0UzdocnZ1ZVlqTmZLWWstdnNuZlFTdHE4eWxhemhadW9KSWktMDZKN1ZwcUJxb3E?oc=5",
+     "fecha": "25/12 10:41"
     },
     {
-     "titulo": "Se dispara inflación",
-     "fuente": "Libre en el Sur",
-     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WZm5XVFBjNVZfekNTRVg4M2JpekdFUmJsY1d5bTcyWGZ4MzhQNUI1Y0xrdVMxcTJaeWR5ZmZhQ1FRSS03QmM0Q0FjTEVGdXhXTzFLQVJXTkI?oc=5",
-     "fecha": "23/12 14:18"
+     "titulo": "Precio del dólar HOY sábado 26 de diciembre de 2026 en México: ¿Cómo está el peso mexicano en el tipo de cambi",
+     "fuente": "Milenio",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTmpJQV9nMHN4bFhqOVdXNmlKRUpqRkhqTUZyLUlicEJnV2xsVWdfU0htNXdrNHlNRVdCUDZzQU1kNFpEb01DSkR0dURUV3NhYUg0a19TWEoyNFdDYnpTRjVpVnRuQk5UVVBDak9uUHd5aGtHb0tDX3dfNWd0QkdlUlpPN0psSjFZMEExUTdlN01xQjVPZjRJSFBvMElTR3l60gGgAUFVX3lxTFBOaklBX2cwc3hsWGo5V1c2aUpFSmpGSGpNRnItSWJwQmdXbGxVZ19TSG01d2s0eU1FV0JQNnNBTWQ0WkRvTUNKRHR1RFRXc2FhSDRrX1NYSjI0V0NielNGNWlWdG5CTlRVUENqT25Qd3loa0dvS0Nfd181Z3RCR2VSWk83SmxKMVkwQTFRN2U3TXFCNU9mNElIUG8wSVNHeXo?oc=5",
+     "fecha": "26/12 08:04"
     },
     {
-     "titulo": "Peso mexicano revierte su caída: tipo de cambio se mantiene por debajo de las 20 unidades por dólar",
-     "fuente": "EL CEO",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSVFvclYzSGhZY2ZLT1hYb1dxb2xSRkxPaUdFNjVnUF8wNlRXamVKNk5aUXdsUkY2UWZnZlg0ajNlWUdTVy1TNWZFMU5Zbkc3YjVGZDd0RkhFNjMxeHhtY0p6LXZ3bzdUeERURUJxcllVSEQ3V0JwYmVaTUk4dHlmbHA5T2sxd3Zj?oc=5",
-     "fecha": "23/12 15:07"
+     "titulo": "Precio del dólar hoy en Brasil: cotización de cierre del 24 de diciembre",
+     "fuente": "Infobae",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTmxNTVhvaUd3Z1J2b2xqN0xMUUhMNkpmYXZ1T3BMcDlBckU2MnVIY3hjbU5wQXRvYU5mSGJ1YU1JS3hmZGtBdnZoVlB3dnFqajZXeEVpbzBjWlBkQnpUVkhWWWhyaGN0MWxJakNLdnpmN2cwejR0SHBhakZsODBkTHJIRk14MG5QMEo0dlVBeEJlVWNaQ0VPUG5CTHcyY0c2VFBVSG9rVXZzWTFyZUF1bUVrNEZJblHSAdIBQVVfeXFMTXc5VEEyR3lfTllvRlM1UjY0akJYakNBeG1QVVB2UUxYWWtscDhjakxiVWNkU1RLWUpWSlJqdlZobDc2OWgtSlVUUk5HaDkxNENTM3R3S1QxWnNfLWhXY3E0SEptdk9EX3FfMmdfSC1zQUtGUGZKOGZoTGQ5NGstOEswbVliRGhzRjF5YnJseDQyQUdYTjZjUXVYT01obFczbHNzaUZyQmQzVHJPYTJuTGlwV2VOQmVvT2J1WER3YUFJd2lPV3B2M1VJZkg0c2tBbE93?oc=5",
+     "fecha": "24/12 12:01"
     },
     {
-     "titulo": "Tipo de cambio peso dólar: se aprecia pese a la inflación",
-     "fuente": "Palco Noticias",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLXkyZjN3dGtqdmtpemR3QzZ3VmtqMXhqWmpjOFlwTEFDbWlRVnFRejRHVC1GWkRzeVVjdDlRUW5icVNpNVN4Ry1LX2tjeXhxWjRGVWI2UDZDMEEzVjZQUm93ZjBWMlVHTWFOQUZlQTVHU2toZjl5WWJ1Ym95czdtQmEzZ0JyTnZRSE1xZ0hLM3BGQWpHWlBoYWVaMA?oc=5",
-     "fecha": "23/12 16:42"
+     "titulo": "Precio del dólar en México hoy, jueves 24 de diciembre de 2026: tipo de cambio USD a MXN, cuánto vale y cotización de Banxico",
+     "fuente": "El Comercio Perú",
+     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQUmduWnB1ZWdfQVBlMnlZcWl5TnJoVXlaVm4wVXFFbzlmYlBRMkNZNmd4WVpibnhBdHdUbnA4OEQyZUNwU2pRcmhPLVl4bF92WGYyRzc1VmhGdWtHMUlhN0lwdlc2RFdHQ3BCU0ZPdGl4ejRkQzlYMmRsdV93TjRJSUl1X2ozRFB1OUpLUzhMampwY2UycDA3cWRCUWVxUi1YUDh6OVotREZoaG81R3NXd3B6UmE1cWk2YkFzY0YxZFg4d0o0ektvcndiUGY3QXV2S3BJbmo2Y3hwVHZ2WnNORWJDQjFCWmNvZ2sycDRwQWRVQ19hX2dkN2tQaWVwcXBsZXFYN1NqcnN3RnB1RzcxakV0cw?oc=5",
+     "fecha": "24/12 12:36"
+    },
+    {
+     "titulo": "Peso mexicano tropieza en Nochebuena, pero apunta a romper su mala racha: el precio del dólar hoy jueves 24 de diciembre en México",
+     "fuente": "Infobae",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMkNUSUR4WEFVYUtzTHdXbUVDb00zc2c3RW05ZERCSTFuU2JEQXZKdFhvb3FzMFk1U09DNFg0NDRpbnBSZHZzMVVJTFZkQ1QxOVEtV0NKaE9tRjRVS2JSLVpLWnZsd18xdDNGT2pUMjM5MnEtVWl5MmtIbkt1Y2pObmdPdTBSbC1Db0dtOGx1U0M3dDdFWkY1UVBCRDNTOXJBNTBwa1oxUnFGVGF6Q0tSSG4wbWlJSkHSAdIBQVVfeXFMUGo4bHV3b1RPV1lhQmcwaU1IWkp0RmdQTVRqcGNobW5Bdkd4eldad1hzWmR0Q3UtdEJPUHh2d3o4U3VmVGxPNHVES2JCRGdBTC1zOHRTQnlIa0ljZmh0cEFvYzlDRk5zMWF6YUI0emFDSnVxMFNQWmJkVjE5Q1hlbkFQSnByZlVuZFpDVmlJS0h4THZMY0ZFLW9HU29GckFCRklDTXE3bFg3SDFGa09sR3RWYmM4SG5XbFU0eHdMNXVDZ3lMRHM3YnVSZF9kSDNSRVNR?oc=5",
+     "fecha": "24/12 12:40"
     }
    ]
   },
   {
-   "titulo": "¿Cuánto subirán de precio los refrescos en México durante 2027?",
-   "tema": "inflacion",
-   "tema_nombre": "Inflación y precios",
-   "angulo": "¿Cuánto vale menos tu quincena? Cuéntalo con un producto concreto.",
-   "puntos": 13.99,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "Cosas México",
-    "El Sol de México",
-    "Heraldo Binario",
-    "MILENIO",
-    "Reporte Indigo",
-    "Saga Noticias",
-    "Sopitas.com",
-    "eltiempomx.com"
-   ],
-   "formatos": [
-    "Largo",
-    "Short"
-   ],
-   "notas": [
-    {
-     "titulo": "¿Cuánto subirán de precio los refrescos en México durante 2027?",
-     "fuente": "MILENIO",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb1VKSWtTWDduaVRXN0ctUURvei1mZzZlSW55QW5WRzQ4anpkOS0yX2pqMENqNVUzdEtTTDgwaTU0Mk95OUk0Umlrd0hLYmRldjJCaks0MkdmSnpJRmc4am01bnRId1RvNVpCMG5LbFdYN1lURjk4cS16Q2Z0TWdkeVBoSkFoSW5FUFE1Z0EyVdIBjwFBVV95cUxOeU1sUGFabGZKLXA3QTIybUtVUkNBekgwcUFhVkVpVTVPR2NtN3djVnB4b1JrbDRYS1VJbTFIa0p5QTJ0ZkhkRG5kTzhOaWxDTmJjd3F5ekRkclZFUVRmTElJaXlWZXc0X2g3M2V4SkR6em9YMEo3bUFVbm80bWZUQk5tb1pkbmVSZ3llbE1mMA?oc=5",
-     "fecha": "25/12 11:31"
-    },
-    {
-     "titulo": "Canasta básica: estos productos aumentaron de precio en diciembre de 2026",
-     "fuente": "Heraldo Binario",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOWx1SzBNVG5OMVI2WGE3M19BR2Z4QTg3dTdjY0UxQzkyY29tQnpMdFVYelhtWXdFM252dUh2LWJsZ2FaaEI2dGNyUS1HQWV4czRKWE5JVzBZZXdTaDVUYzQxMmQ5U1NoTnJKd0RESXNJSU1tWWxFSUd3QWdFRFVrM0ptRzJIMjNySk84aVNEaFNnYVBEMlVRb3RLa0tUX19zbVBWRXlWOEh1ZmkxdlpnZ1JqN2ZtTUkwNVdkS21ibTlEM1ljRmJHRXFyR1VXTUlhcE9nSFZB?oc=5",
-     "fecha": "23/12 13:58"
-    },
-    {
-     "titulo": "Cuesta de enero 2027 será más dura de lo previsto: analistas advierten una ola de incrementos para los hogares",
-     "fuente": "Reporte Indigo",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZVlqUHE4RTZVbWxLWURiNkNNMVZtb1UtZEdVQlRZd2JOWWNjNDdVaWt0WVN5S20weWxOMng3Z0RMSmR0TUZRcnJlM1lKUzFFN1N5bW9ybVFxRngtelRpckVCX0x6RGxvQVRUWm9VV1Bvdk5zV01nNWxGUHVfTWtqMzFEY2JjSVhFWTdNY2JEaXpZWE0yTmZoeTFjMUxud1NfRFl0M3NIc2MxTkNtblZmazNqc21UVGs?oc=5",
-     "fecha": "23/12 16:36"
-    },
-    {
-     "titulo": "Cuesta de enero 2027: qué es, cuánto dura y qué sube",
-     "fuente": "Cosas México",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkpseFlQbzZ5SU1JMTY5NTZUZ21XZ0N6UHFENVJBSUVKb09HcDhQMWRvQ29ZU3pWNHZ6dEhWcXgweXpYRHJZMFZoLWdiLVVhUWpPOE54cTQ2OFJyT3oxYTIxRFBvOFRkam44bnB5aUJ0MTYwTTlBSjhja09HSTA2aTB6cw?oc=5",
-     "fecha": "23/12 18:34"
-    },
-    {
-     "titulo": "Los productos y servicios que más aumentaron de precio en 2026",
-     "fuente": "Reporte Indigo",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUW1uaHdydVJUTU9rUjJyMnRjemp3ZHF4UU9rQmhxZkc4N01UR08yYUdtWi13VHJjUnYtbWl5Y2lDSkdweHBBOV9Mc0JRXzNtckJaNWQ4TXRGNk5fVUNodzdGVDQzdzdmTHpSVTFVb1FvN0NXQVJTYUJzN2FkQVVqcTBrM1lCZ3VPd0dheGlmdGNfQXo0bjVQNTVGYk5UVTBKOWVmWXh0T1dvOXZLWExMaGxzVFR3LWQtVXc?oc=5",
-     "fecha": "23/12 19:35"
-    },
-    {
-     "titulo": "Gasolina sube por impuesto: 26 centavos más por litro",
-     "fuente": "eltiempomx.com",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc2RPSENzYUE2MW9tdHJGWVRJOWdJWnFOS1A5RkI4c0JSU0hqanFEd09CYVYweUV4Ml9JOGs2V1FSTTMwRmdKeF91Z1VKLV9ET3NDQjBaMzJOMHpGTFllOC1KbGhSNG9pbXR3OGlxU19EaVFuYnRzbWt4aW91Mjh6VjVRVFRka01ObDB4REhWUFU3eHpqd2w0ctIBjAFBVV95cUxPRjBWd3VQSU5JNzJpODhvTG5MWVpralU4cEdqQUp2ODF4NzNqaW92S2hPMmJiT0Nya2w4RGlxRi00MG03cGlOYmNTUjRLUzYxM1k3TnhUSVRnZEdJOFVyZWVGWG9aYkRtZC1oNEZLZFVrYjNkbFRlcDFJMDNXZmpra245YVkzMGkyYWpNag?oc=5",
-     "fecha": "24/12 13:25"
-    },
-    {
-     "titulo": "Aumenta el IEPS a la gasolina en México en 2027: qué es el impuesto, cuánto sube por litro y qué pasará con el precio",
-     "fuente": "Saga Noticias",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcXBJUkRBd1dHVWlYSFhKZkdzajdnamNVS2pZeGpCTDBFU0NMT1RlS3FacmQyZWZiSFotTnhrS0xMbFFSS1JMQ2pTdjlxN2NaYVVKM3c1eDBDQmpnaUt0d0dpanZORGV6eWQzWE4wTWVzVlBaRURWTTZrUWctQlFQV1drUFlhLTNtMWtrcElTeDNmcHZMcm1R?oc=5",
-     "fecha": "24/12 15:07"
-    },
-    {
-     "titulo": "Cuesta de enero 2027 en México: ¿Qué sube de precio y cómo afectará a tu bolsillo?",
-     "fuente": "El Sol de México",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcl9mYWFxWUcycFYtY0pIcWdET0RUSHZkeTl6dEFGMmFuZnZDdi1DS01sMXVuSVgzT0IxRDhMWDhqQ3BXckhqZTBzQlJfUk9RRXMzVk1WZ3JRcm1aNE50SllDOEdPOUxkOXBGWkFlWFV6UmhmcTlEVVdBNzZTS1M5VjhDY3lpbk0yQjRacDN1eWlmQ1lvbk1vdlJMNl9qOXFsVGhaNVJBMFhQUXRHRURNRjVRUEFlVDlaZU9nZzc4NndjWVdVUlFWcnZiX3pPSy1tdEE?oc=5",
-     "fecha": "25/12 06:19"
-    }
-   ]
-  },
-  {
-   "titulo": "Anthropic Just Gained 92% in a Month. Aschenbrenner’s Fund Sees Run-Rate Revenue “Plausibly Approaching $1T.” Take Profits, or Buy More?",
+   "titulo": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now",
    "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · Nvidia, Anthropic, OpenAI, Google",
+   "tema_nombre": "Bolsa y empresas · Nvidia, Anthropic, OpenAI, Apple, Microsoft, Tesla, Amazon",
    "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 13.73,
+   "puntos": 14.51,
    "oficial": false,
    "estado": "Sigue",
    "desde": "2026-12-20",
    "fuentes": [
-    "24/7 Wall St.",
-    "Around Prague",
-    "Barron's",
+    "36Kr",
+    "AOL.co.uk",
     "Benzinga",
-    "GuruFocus",
-    "Investing.com",
-    "KuCoin",
-    "Livemint",
-    "StreetInsider",
-    "TIKR.com",
-    "The Globe and Mail",
-    "TradingView",
-    "Yahoo Finance"
-   ],
-   "formatos": [
-    "Largo",
-    "Short"
-   ],
-   "notas": [
-    {
-     "titulo": "What OpenAI’s New Cry for Help Means for Anthropic Stock",
-     "fuente": "Barron's",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTTndTMVdIRFMzWE83T0IySmFVMXhfRzhEdFhqWGxReEVkZTIwa2hDbkRpZlpqbHJXM3JqVl9uT3RRZkdyRF9veUtKRVJuNi1PSXNVSUl1OWZpMGtBUF80Mmt1aGhieWUxR1l6dFFvZkFpSWEwMHItX2dR?oc=5",
-     "fecha": "24/12 09:29"
-    },
-    {
-     "titulo": "Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?",
-     "fuente": "24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONWJicVVJTlhORjBNdmx2X1huOXNwemV3bk12YVVCQWh5ckxQdTZvYWkxUWpZcmRQU0JlTmY2emU2Xy03SmljZFRLQlZLbDZjb1lyc2NTcHpYY19VeXBKQ01QT2pvRFppVW1kQWdrV2Q3VEJrbGluQU1Bb3MwQmN1NTFfMmR4TzJsY2RyNktQY3VfeGRXNU5yZFdnZkUtR1d3dmU0eUxkdncyc0x0UEg5WXl4MHBJdThtdVJlUnR0UXVlMTRITVdoWkFGemhoMmRGNExEVjkwREtfU2M5cmNmRlh2eVZBMVUx?oc=5",
-     "fecha": "23/12 13:57"
-    },
-    {
-     "titulo": "Dan Ives Sees 45% Upside for Anthropic Stock in Bull Case",
-     "fuente": "GuruFocus",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPck5tX0J2VEVWWXZYdXVuVjZHMGdXUmZuOGVlOW9MVXRieHl1cmxXNDBfdW1UWllpTE9uZE02UGVrWjVuUmxIdTRkNnJHVWRub3pOUVhNTUZ0ZXZNS2hWSFBEbHNDWkVmd0RxTnU5OEtxX2huSTJUcjVQbVZsUnh6MV9LY2NNM2JrckthZm00MlRIdkljN0JNd3Bscw?oc=5",
-     "fecha": "23/12 15:08"
-    },
-    {
-     "titulo": "Why Is Anthropic Stock Up Today? Shares Rebound to $149.71 After Two-Day Slide as Ives Sets $200 Bull Case",
-     "fuente": "Around Prague",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR0NhaUNYQ0YwcldJbDVieURzeU1uUWhYaC1aSk9QZ1NmcVJkTno4TWNEZWp6ZWp2ZjhZc3JZWlRkalFueFNibkVzdDhwYlRMOXlIclJXNjJvMXRVdS1QX1ppdTNLbk1xQjB4Q0QxRFZTbS1YNWNiamhqZ2FVTkYwLTE1VXZvUnJnTXA4bGZqM2YzSUJfWW4tZFZRR0E0MC1qUTdJUjB0bFBlZ1Y3VEVYSC02Ulc?oc=5",
-     "fecha": "23/12 15:30"
-    },
-    {
-     "titulo": "Why Anthropic Stock Surged Today",
-     "fuente": "The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQckdSTl9ScFJMT3pKaDBGWm9pc1hHbGtPUURial9PMTRkcjhQMHFtdjQ4U2FGM2xaSF9RRkNDcXl5X2swdUxTRV9aWUd1YzVkWGhuOWJBbkdoZmFvSG5wa1hRU1JqbHRSd25od0dtSEVvQzZDeDVmNHZpSUhXd1BBMUlKb2V3anhhRUhUWUxiNTlRSGZzTlB2SkRUQnpSRGxCRlJqMkxQbk9ZZkxDWVQzRTJxSWdDak50a0hR?oc=5",
-     "fecha": "23/12 16:37"
-    },
-    {
-     "titulo": "Arista Networks Soars 19% in a Week on Jabil’s AI Outlook and Nvidia’s Rebound. Take Profits, or Buy More?",
-     "fuente": "TIKR.com",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYUtUc1Z4UzYycXB6YXc1YU5zem9HYkl2bUROenFRbXZRZTd3dmFqN3haeEo1TnhpNE9jS1lCQVFqV1RlZHFFWEpHOXk1WUhYZk82YWhOaWdoNjhSdV9LTEJoVVVaMHNWSEdnb1BoNUYydl9kTHB5LTFobFpCMFdPWmVhN2ZVOEZmOWIySTBON0dIOVJSSVViaUZ4aE45VFN1UmQ3ZVc5N0RPcnZSbjh1NUVLTUNZcVo3bklvdEpybVF4akpXMFZrSA?oc=5",
-     "fecha": "23/12 19:29"
-    },
-    {
-     "titulo": "Jefferies Reiterates Anthropic as Top Pick as Claude Opus 5.6 Task Costs Fall 88%",
-     "fuente": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSE5pbWdTQ2Vjb2Rub2d6MlhudFlDZVB2MVNPOEdCUjhoTjJMclhlSEtPVXNOTExlazJVNDJZRDhrYmNwR2toY0tsejhKemRyUzJfY0Zja1VMRWQ4eDk5VWd5M3JTYXRGQXZ0TDlmOTgyTXE3OVpjYm9pX0R4UE9BeWNBQm1nc0k5TTJJM2U4dkx2a1UxY0pPN2lteXBfT2s2WnBkRWt0cVdnRzhETG5pd2VMckVGWUpmT2wtQkF3T0hXRXJNS3dxVlJZSW5JWUxJc09GbjZWSmVfZw?oc=5",
-     "fecha": "24/12 07:20"
-    },
-    {
-     "titulo": "Claude Opus 5.6 de Anthropic reduce el costo por tarea única en un 88% y alcanza 65 en el índice de inteligencia AA",
-     "fuente": "KuCoin",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTTh2cFgxeEdQOUVSMVJuSVUzVlNxVkxJWEVvS3pRTFlkdksxV2J3MGNrRzBrMHlEeG80cmhyLUxfWlVnRUNvbDFucFduNnprWlVhZWJFaDZDTjNseXVKZ3gtQUZGOGFrTU5reG5NRFNvZW4zQ0MxNWVISDVYa3U4ZEJjX2U0NkZaYkNIQ2w5R0ZqS0RiM09TUXNMR1luMXFybkt4bUxYdnRoVkZZWHlMak1EbmJ0eFVLQ2xTWGpPTXRaRDlKTWp6Rg?oc=5",
-     "fecha": "24/12 07:24"
-    }
-   ]
-  },
-  {
-   "titulo": "Gráficos, datos y noticias de S&P 500 (^GSPC)",
-   "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · Nvidia, Anthropic, OpenAI, Amazon",
-   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 13.38,
-   "oficial": false,
-   "estado": "Sigue",
-   "desde": "2026-12-19",
-   "fuentes": [
-    "BeritaJejaring.co.id",
-    "BigGo Finance",
-    "CoinCodex",
-    "Comercio TV",
-    "Forbes México",
-    "Forex.com",
-    "GuruFocus",
-    "MarketWatch",
-    "Moomoo",
-    "Serving Those Who Serve",
-    "Siete24",
-    "TradingView",
-    "Yahoo",
-    "Yahoo Finance"
-   ],
-   "formatos": [
-    "Largo",
-    "Short"
-   ],
-   "notas": [
-    {
-     "titulo": "Wall Street sube impulsado por Nvidia • Mercados",
-     "fuente": "Forbes México",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aeGwzVzUxaWdfci1JVTVLOVdscXF6ejFaUWxTazFkSU9hUTJONllna2VselBTRy1pdkFLRlpuUEtwdDlKTzMzWlRfUXA4OFIxdzJGdlBWTEJVUERPME85MWFybFo3OU1rM3dBTg?oc=5",
-     "fecha": "23/12 15:10"
-    },
-    {
-     "titulo": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-     "fuente": "MarketWatch",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1hRNzR3SUxfeUhuZ3JfcF9DS1llcUQ5R3gtYVVWOS0yLUJDZmVxTktEdE1QLWRPVElGd1ByU0ZSUHFrbkFfOEtlS2lyTXFTN2FzSkZXekQwTTZMQVl6eVBkdkVaYTdkSGhsMmY1ZDhYZ3hnN0E3ay1uSk5EUl8tYTVmTWFlUU9nMG1SVTE1ZUdQOFFiUG9Hd0FHU0lvbXphRXoyX2gtM0R3dG8zd1MyNjZ5c1RPQQ?oc=5",
-     "fecha": "23/12 15:44"
-    },
-    {
-     "titulo": "Nasdaq 100 Forecast: NDX rebounds ahead of FOMC rate decision tomorrow",
-     "fuente": "Forex.com",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcDFvVGRkcUZPbjdrVEUzMFp4UzVhQXNYUEstQWstWS1WWlVtczVWeUNvM2N3TXJHZktpR01uRGo2TzZkaXdpTUsweFE3TXVBVXhyX1NBdnpJc3Vzai1KU1Nvc1hzX2xuMDhrb3lUdENmREtRYThCT016d2tzMjZBbC1vYzlnYWFabWszczZJdU1hYlV3elU4Y1hMTjdmVFVleWRRYXZKZnhaajFETnoxT0VLbw?oc=5",
-     "fecha": "23/12 14:38"
-    },
-    {
-     "titulo": "El Nasdaq sube un 1.1% mientras Nvidia lidera el rebote de Wall Street",
-     "fuente": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94UW5CRzUxQzlqMWVaR2thZjEtZ3A4TFFBWHQyTGNpQjh0ZlAwWkVpVWU4bUlzaFdablZZbGFVUTRjbG5JeUpLUnFJT1NWMGNDSEdGc3JrcVRxMUdyQTFqbXlWb2VWZw?oc=5",
-     "fecha": "23/12 15:22"
-    },
-    {
-     "titulo": "Wall Street rebota tras la inflación PCE: el Nasdaq-100 sube 1.22% con Nvidia y Anthropic",
-     "fuente": "Comercio TV",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUNGZQWUtrQW1mdm5CY05WZ29IWkhkeXlNN0tyWmxGTWZjNjZPOXFGYk1GMF8yckZkbVQzRDlhdUt0VWxrY1J2WnNiQmtzbUI4al9QQkR2RVBfbmlWZlpKNFV1b3VVa1o4MU8ydF9TcmV1aklFQjVlV1Z4Qmp3dDg?oc=5",
-     "fecha": "23/12 15:30"
-    },
-    {
-     "titulo": "Anthropic's Stock Jumps 10% as Analysts Chart a Path to More Gains in 2027",
-     "fuente": "Moomoo",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQVZuR0RRU29XcUZsZ1pWWWx4RWFlQTlTazdnclJOU1dBSm1jcGtUeTYtMURndUtfbWdheVc3WndLSW1LSGRicEhFUlFjSzR0NURJSTd6cG8yVGlmZTF0UEVzUDZMOFlSXy12NzRwWnBTRzE2UkFRN1ZIQllZdHZaSml5Qi1jeXotd1NvOTlsV1dMZzRPbEtKX2pMYw?oc=5",
-     "fecha": "23/12 16:02"
-    },
-    {
-     "titulo": "Anthropic pierde un 11 por ciento tras entrar en el Nasdaq 100",
-     "fuente": "BeritaJejaring.co.id",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PVm94WHBETDY2c2NERVZ6amYwa0lqYlpKeU9UQm1YSFk2SWQ2MU9jSVcxR2o0NjI5VjRmNTFkdjJFYXZhWUVwRF9fYXF6ZUVCQmV0N1QxQmF4N1pZRTc3NDBfalhWbEl4eG9YY0lB?oc=5",
-     "fecha": "23/12 18:27"
-    },
-    {
-     "titulo": "Datos clave: El acuerdo de Vistra con Amazon tiene una duración de 20 años; estudia 12 reactores Xe-100 y consigue contratos por 12.5 GW al precio máximo de PJM",
-     "fuente": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nVVFpMjg5Vi1pQkhiWkN4RGpUUWZaY2l1WGRfQ3N0TV8tXzVCVmk0M0ZPV1RoaURFbVdYMldWNjVBTDBYSjczUlcwc2lzdGRYenBuaXF2TzN3VUF5ZEtwU0JsYjVVTE1pbHRoLQ?oc=5",
-     "fecha": "24/12 02:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Estados Unidos y China extienden la tregua comercial: ¿Reducción de tensiones o táctica dilatoria?",
-   "tema": "mundo",
-   "tema_nombre": "Economía mundial · Nvidia",
-   "angulo": "¿Por dónde llega esto a México y a tu bolsillo?",
-   "puntos": 13.15,
-   "oficial": false,
-   "estado": "Sigue",
-   "desde": "2026-12-24",
-   "fuentes": [
-    "24-horas",
-    "Aristegui Noticias",
-    "Banca y Negocios",
-    "Bolsamania",
-    "Columna Digital",
-    "Conexión 7400",
-    "Diario Las Américas",
-    "Dolarhoy.com",
-    "El Economista",
-    "El Litoral",
-    "El Periodista",
-    "El Sol de México",
-    "El Tiempo",
-    "El Universal",
-    "Emisora Costa del Sol 93.1 FM",
-    "Enfoque Digital TV",
-    "Excélsior",
-    "Expansión",
-    "Infobae",
-    "Jujuy Al Momento",
-    "La Jornada",
-    "La Nación Costa Rica",
-    "LaSexta",
-    "Los Angeles Times",
-    "MVS Noticias",
-    "N+",
-    "NTN24",
-    "Negocios.com",
-    "Peninsular Digital",
-    "Perfil",
-    "Primicias",
-    "Proceso Digital",
-    "RFI",
-    "Radio Mitre",
-    "Tenemos Noticias",
-    "Vietnam.vn",
-    "eltiempomx.com"
-   ],
-   "formatos": [
-    "Largo"
-   ],
-   "notas": [
-    {
-     "titulo": "EEUU y China acuerdan extender la tregua comercial seis meses más, hasta julio",
-     "fuente": "El Economista",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaXlsOHZVVkQ2SVRqdGI0OVZjMzA4ZHhFUm12dnJPTXdVV0lLV1NadVZud2FmbWhYVmg4dXF3bjhOU2VTenVsRVRSOUw4ckRDNkRLVEVGRjN2ZjZJYmRZa19BbG5XVFpWMkpvaTlWOUhtMUpfWlY5aGxkNWVkNzlXZzBUOXN0VXhXUzJrMHN4NnVvT0JYM0ZWMUJPdlY4V1F2LWhiZFYwY2t6WmxxLUMzb1ViazdLYS1fVk9ES1NEWk83X3ZFbk5saVlYYXhiTjdSU1F3OXpQS2ZXZ2c?oc=5",
-     "fecha": "23/12 15:22"
-    },
-    {
-     "titulo": "EEUU y China acuerdan extender seis meses la tregua comercial",
-     "fuente": "Expansión",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNamstLWlldTU5cWhENzNEb0JMUG50NVVVZ3RaRlY0c3hJakh0VkZfYm84cjZEYTBZcmhpY1RiV0psS05WLS05RkhjMzA1YzNoa2lVeldGcWRwdmZURkJTcjBhcmdUWUQ4RktZcXhZNG0yNkJZRWpRYVNYRlRJbEJEbkYwcDI5c01HcU9qa1BVLXNlelZwV2d0enF1RWFvVGRSUjAwbDQ4bXdFTG5LNWJVaWhVd0FsMkw4QzFKM3lvb2LSAcABQVVfeXFMUHJQWWhWTGFtYWYxZGpzMzBCR0JqU3lKb1FhVjlaTG05ZzVLNFp6aWMyWFZZRnkwS05xTGV2NDRKNU5fbzVqNTYxSHFWYzZxWXpVY1dvT05WZDRUSjgzTGcxTE5LV0F1UXVUU3RHcWpaczdORUhESkF2SHJpQ3UxOWNtT3lsU0ZtNndIRllqZGp1Q1ctUTRHZ2dTdmJnU2o0eklsRW1fQ2lDSGJSZUYwOWVzTWhJaDJXTG9aX3Z0b0Fl?oc=5",
-     "fecha": "23/12 15:26"
-    },
-    {
-     "titulo": "Estados Unidos y China prorrogan seis meses el acuerdo comercial de Busan hasta julio de 2027",
-     "fuente": "El Economista",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUVdVU3lHdHNBLWJUQ05WUTN5eHU0UWE4LWQ2UURTOVRmenVUaUM4S20zeHhOTVVENkhBckpVd0gwRDQ0Ty01WmVhTk52cTNZUWM4d253ZWkyN2ptajF2WUNzTExETEFrRVVIcFVCc1Z1OTRXVUhUd2pLRmFncGp0TzRHbmItbnpQbmd6NmhxaGV2WDVDTHprNUtTVHM5WGJQeUF4VGRWcVlxSGdyTzRBc3FuTEpnMGljU0wtZ1ZKQW03UFg5QThuQ2k0Um5vUdIB0wFBVV95cUxQeFJ5SFpicGxqU19jS1pTUzRNSFFIQnhEdW4zWmRWUFgzcEIzR2dURTNhODhXWHEtd01sU1JFdGVySHNJVFJFazdrMmNMYkd1Vlg3MFlJeXFTSm5ubVZNTmtadmZRbnlSOVRIbFpTZ1BjOWlPb213aTByTUtGeXBnbmxYUzlqQ05QOU9Sa0JKdFA5dEJtOHlqc3dNT0VHQzNKa1NZQTZxRld2QU1yU3dPc0J6YndnNWJwRmtqVnJtMDFBcVlXRVllcTlHM3FNRHhCank4?oc=5",
-     "fecha": "23/12 15:39"
-    },
-    {
-     "titulo": "EU y China acuerdan prorrogar Acuerdo de Busan hasta el 10 de julio de 2027 para evitar turbulencias en mercados",
-     "fuente": "La Jornada",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbThrLU5SdzV6YVlXMzNoa0xpbHZBN193c1FxQXZ2b1lmWm9pZ1FOWkNrN21CMlNTUzMxQkNjSU1Gc1BWeXhhVk1MaDh2Yk1pRjhtOW5MMVRLN2ducnRUVGlIWnI2RHB2a2JlV2d6RmdOSEtwelZhclZuSE9rdHI4NFVuLWpPWFM1OUxyd01sUi1lM0FGcUZmN3dlVDdfa3h0c0NOaGk4MjRUTVY3RVZxalhzRjdRMkU0NDlKXzNFeWdsSVBYLU5kX0tNR2FOUQ?oc=5",
-     "fecha": "23/12 16:10"
-    },
-    {
-     "titulo": "China y Estados Unidos prolongan otros seis meses la tregua arancelaria",
-     "fuente": "Expansión",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcFY3M25ISWNFQTluUDBOcEkxeUxTMS1PUVVSZ0tyTmNmcjZUSHFCZks2YlFUTG02bXllTzdwdmdPUl9DOUFZUjBtU2dUcnhZMU1IZ3NrT0kxNktyaHEyMDQ1YUt3RmtBOXFGWjBnUTVXak44VDNaTHBNT0VkRl9TMVRZUE5wS2kwTGNiUHRndlhfZC1EU1FZdEE2VWkzTzNMWUc4UFhQYzbSAbYBQVVfeXFMT3NxLXFQMUZ4QUtycjJtTXhvMFFRcEtUa1R6T1Q3eWt6OGlHd1UyUkZRcFFwYU9MaW82Smt5WVQ4SFdOUzZ1VXR1NjcyTmFMbWhtbVJFckdoRFJVQ2RfSjJjeTJrT244b056MlMzaGtKUjduMXNCVE1aMjZpdVZpZm5LWW15WVNjSk8xR0xfLWtORk9iendhWXdyY3g0bDFsQUl0Sm5PUUFWVms0SThhbktZNHhRdEE?oc=5",
-     "fecha": "23/12 16:51"
-    },
-    {
-     "titulo": "China amenaza con represalias por la ley de chips pese a prorrogar la tregua con EEUU",
-     "fuente": "El Economista",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNjJ6TzdBYTVsOE9jM0d0X0dpWUVmb2Izc3pKRWNmX3lnaFp5YVhaZzBVNTFJb0pJQi1kZ0dlRWdrcUFCYVMtSEZ1dldTalh1MHd2TmpXQ2xuRVptTHpwdi1jZGkxWjhZSU5ybW8taUhfaFNXN1puNTUzQ2VfelZfbEtCQXMyX3daNldQc2dhS1pmTVhhZjN6bm1ITzZTMzZwYU51bjN2dDE5NVNETmgwN3hPcmo2VHRQSDNUcFNaYlZkdVRGbGNLUGxPWGZKakpuM2MtR0xSMzdPZmREcHQ2Um9xQWtKUQ?oc=5",
-     "fecha": "24/12 03:53"
-    },
-    {
-     "titulo": "Dow Jones recupera los 50.000 puntos mientras Trump agita Nvidia",
-     "fuente": "Negocios.com",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa1N4cThBbk5qVWU3eDlyOFRPUC1xZWdVNjBncnRFeTdDckswdk1UZkpKcDl1al9mdlVmV0FqNFoycmVrNFFSbkU2VU5uVUxsVEdvU3dxaERfRnBKR1VoR1hwUTBmMlBEYXB4LXhkakRsdTlRdTdhM3ZOakJKRzlxdFVDZkFuNElGNlplb1JmV1JEbDB1dmIyd2lKZkNKYW5Ub3RiV3lLNFU1bFFfSlY4dGg3UGxNV2FxTTFn0gHAAUFVX3lxTE9GNGZaZERkb0FLN3lZd2gyTnM5MjlXQURCMlA4OGJCTnNCOXlOVE9zUVdQQ0NyODlXMWJsekx3VHIzemJveWNRako5X0xvbmdwaGt0R1JBdnRBQ3MzRnk3YWJFZEpwMTItVUNlVGRUNk5nc0Q1LXo0eG1pT3ZLUVBrZEZxYzZWWXNIVG9Wb3ZSbE9jZGlScjJrelMtR3VxRy05NHk4bkU1N09oTnhzcGN2RllNUXkxa1ZraTI3UHlsZw?oc=5",
-     "fecha": "23/12 13:48"
-    },
-    {
-     "titulo": "Estados Unidos y China extienden tregua comercial y evitan nuevos aranceles hasta julio de 2027",
-     "fuente": "Columna Digital",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNEk0NkI3RV9JVzgxLW1CYjdKb3hrSS1PRTF1bHdlNjhucU13cTEwQTd5UHF5SWFXcXNQSEp4ZVBJTFJSYXFKTnVWT3gycmd0a2lDUDZoOGpJQ3ZKQmhhYnVUUVhZX2ZpYmRJNmt6WERqNXFnZ1lyNVlMU2ZFNTNZS2xYNE1FUEpxNGg5MVdpVV9yNG8?oc=5",
-     "fecha": "23/12 15:27"
-    }
-   ]
-  },
-  {
-   "titulo": "¿Cuánto cuesta la GASOLINA en Navidad? Conoce su precio hoy 25 de diciembre",
-   "tema": "inflacion",
-   "tema_nombre": "Inflación y precios",
-   "angulo": "¿Cuánto vale menos tu quincena? Cuéntalo con un producto concreto.",
-   "puntos": 12.92,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "Azteca Chihuahua",
-    "Azteca Puebla",
-    "Azteca Quintana Roo",
-    "Azteca Sinaloa",
-    "Azteca Veracruz",
-    "Infobae",
-    "Línea Directa Portal",
-    "TV Azteca Chiapas",
-    "Uruguay Al Día"
-   ],
-   "formatos": [
-    "Largo",
-    "Short"
-   ],
-   "notas": [
-    {
-     "titulo": "¿Cuál es el precio de la gasolina en Puebla para hoy, 24 de diciembre de 2026?",
-     "fuente": "Azteca Puebla",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeGZ1cDhBc25EVDk4Wnc0eEtVWVFFVTBiTDI5UGRXT0xEWk1mSklTaGlXQ25LdUVKaUVzT2Q2Z3VfUnNiZmI2NFQ3UWhJS1pmNTlmTnluTnpIOHJaODR2a2d0aVhzR0dhSG1GNE1HZjE1dTUyM2FHZFM2VVdHRWdQbXJqR1hKbjhWLTNnQ2xDQnQ4M0h0VnVjOEJDX1d1RG92UEsyMlVSRFB5WEpuREVvemt1Smc?oc=5",
-     "fecha": "24/12 00:01"
-    },
-    {
-     "titulo": "Precio de la gasolina en Ciudad de México este 23 de diciembre",
-     "fuente": "Infobae",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWluclJkSjN4VDJBeU5pXzY5UHU1bzVjSW5nZTdlU0xPblpKUlBYbEJkdE9iRG1ST0cxeGpBbjFzeXpOSWNTeE5GUU1iX29qaGZNa2FnQ2JuQlFNVk5IUGgwaC1DbTN2emZtZjI2WElwX1d3dnVBbHdHWU81eVlDdzhlTnBjdEQzSDJIN1lfZ3VIYmxWZ3kwR28zMzdvTV9JeVFJVjJaaEfSAcMBQVVfeXFMUGVEbXluQkxxVG8tV2JfLVhpdzJZUGNsZDBDVU9MSGNWX0J6bmhLaVczanFIc2YxZmZaUUw3aEtoaWFrSG1HTVlqblNtZzA4eFVjcVA0YWV2akpENTVnR0VEcEVFS0twZ1JZU05KQVpNLVYxYXRFb05Gb2s2QUw4dDl0M3VZaU96Z3I5UE16WnNVY2haU01QclR5eU1jM0NYNXYxR01keDROS2dFR2p6VHI3dEVJbU9ZS3JPYXh6TWkzTTM0?oc=5",
-     "fecha": "24/12 04:16"
-    },
-    {
-     "titulo": "¿Cuál es el precio de la gasolina hoy miércoles 23 de diciembre en Jalisco?",
-     "fuente": "Infobae",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaUVsQU1nbWhxSWtDS3RUc1lhNTdiVzczYzF6STRTUWNfUnRSc1VYMndBNF90RXBYaTREa0RHX1Rmc21uai1Fek9vUnV2NWdrNm5MZGtEdmJXNlVSLUhsWG1aS1lEb2NTYnkyWGE3dGFYTEotdnJkY3Q0d0VFRHA1bGhwTHQ3YUpSa1NPUDlyU1ZuSUdsTXhpWXVOQ3ZRcTlJMEhKdTg3SmExMzN0QTZFdTA2b1VOTTTSAdIBQVVfeXFMTXJFY2p6Sk5SMUZCS2ZvYnRPY1NpYWlqWXFJNGpVYjRuOWlOSE5mTFZ3YndaWmMzXzNXTHozQjQyZ0NNVjd0VXNJR050S19fbndLZmJjMHNvRjV6Z19zQllmQXNUVFI0ckl3WE1YMmhxcEU2ZTFPN2FpQVJjWTl4YVRaM3cxdDBqd1lreDFKcWZ3aTgtTVkzcnNxdk9SdDZ2N2VmUWpDRGRyWHB5UW1jYnlxYVZxcDk2NFpISDlnWTJ3aW1oV1ZlV0hoM09mMWJFMjVn?oc=5",
-     "fecha": "24/12 04:16"
-    },
-    {
-     "titulo": "Precio de la gasolina en Jalisco este miércoles 23 de diciembre",
-     "fuente": "Uruguay Al Día",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWTF3d2U2LUZLakN4dThFdTVSWmtMaUM1MUNlSk1ZcGlEYW9fZG1FWDZjWmE3bmFXY0MwcHNZcXJidFlKTTZySDNTY3A2V2ZUdWlWVTlFdkx4aGx6QWhzRHZ2TUpIQkpOMDVYWmYyNk9oRFBlRW0tblV0YU1TRHlqVUxLVUNRQkFOT1NDZmhEY0ZUTjU4d1Rz?oc=5",
-     "fecha": "24/12 04:29"
-    },
-    {
-     "titulo": "¿Cuál es el precio de la gasolina hoy jueves 24 de diciembre en Puebla?",
-     "fuente": "Infobae",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSXFWd05NUUtTQmo4SXJJT2hCWDFybGFQalJ3S2hIaXFBNndmblF4R2QxZDdwWVdIQWdkSElKd0s0Yk5xOVByUzlNWnRIN2FMbnFaSWYtalNDSy1MblVGVmM1WFhDbVlHTmNhRzZZR29ndWV2eWx5OFRrY1g4SDFoQlkxV1ZxYlAwLWFzVjAzZDdkYklNZThVb3ZXWHJrZkRXLXlKRVVFWVE2R2pJQmpydkN30gHMAUFVX3lxTFB2OV95WTdmWDB1SENiek0tWm9UVEFEb1Y3S2gtOEY2Sld1Nkw5T0hKRXl3OFNvMFJVRUlOTjhOZlNWNjFzNk8wMXBBVUFkNFcyQkxfTUZvWF9SVnBnZFUtYXduR2NTYVdGeWduUEsxeEdHMlBlU09jXzRHcTdnTy14c2dfWktRMXFRMnZ4eF80XzBYcTlhbURLZDZxcUJMVl82T1F6cDc4UDVtWDhZbzJCdS1iazZFbkNuQUk3SEZza2VGSmJETy11ZkZrXw?oc=5",
-     "fecha": "24/12 05:17"
-    },
-    {
-     "titulo": "¡GOLPE a la CARTERA! Este es el precio de la gasolina en Veracruz hoy 24 de diciembre de 2026",
-     "fuente": "Azteca Veracruz",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcWZSdmlzVmNCdnktSUg0Ykxac0pKSTRfYjlCQTZLSnc2dlhDVFRib2ZkcmxUdDdVRC1WVDU4TEJndWV3cFhXdXA0ZFI3ZDJrWGxJUGRyc1RMSHRZclVJbjQ5ZnMtZDdiSW9VQjVUOERIaHBTZVA1TjFPU1hrUG16eUlIR0N4eGozbnZPSXItS1F2MFRpQ0tMQ2xPc2gwUVN6d0w5cg?oc=5",
-     "fecha": "24/12 07:43"
-    },
-    {
-     "titulo": "Precio de la gasolina en Chihuahua hoy jueves 24 de diciembre: ¿Cuánto cuesta llenar el tanque?",
-     "fuente": "Azteca Chihuahua",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQmhwYTZLMXNDb1EtMmRSajBGeElVclptQzdKZERrbHJJc002eFg1MHl4Z2NJXzRXbkI3NzRDd0kzUTFmc3pndDZQcWpYZXhvaGRULWV6UERJVF9sRFo2Z2E2Y01KWkpwRnk3cmNJX3RqNkNoMDgxWHppMmRhUmtpRzY3YjZjMWJITW52QTlaZFI1Y1BPdFVHSG8zOUl0T2xvN2MwUm5EQ3N3cVd0V1FDYmpRbnNsWTdjS290TmRLR21SSmotUHBuVm5zUHZNOGM?oc=5",
-     "fecha": "24/12 08:21"
-    },
-    {
-     "titulo": "Gasolina en Tabasco: Precio por municipio hoy 24 de diciembre de 2026",
-     "fuente": "TV Azteca Chiapas",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNa0pHeFZocEx2ZWxXQ1ZjMFFGYTdJRDhOcUlMQjJ3Mm5iS3VsMWJLOEdmUHpZWFJjOTk1T3pwM3JGQWltTllweXVNWGp1LVhZZUlHSTBUSl80X1FtUGhnYXZmRjZfMGZfRDdaYnBCY2JMQzhXc0REYmZFVUMtbkpYRnlUU1pkcC1RalpZODFtZkNDZjZXVHhIQ1ZXUzdJMlhrT0JKbmRhLU5NRG1PRTdaaV9XaWlzYjVpYlUzeXo1cUI3ODZ5VFA4UnpyMVlrYzQxWG9GMmtrUE5PeWViN2RjMnd0RWZvUEJISTAtbW1TNjA5NVZmOE9oSmtJOA?oc=5",
-     "fecha": "24/12 09:10"
-    }
-   ]
-  },
-  {
-   "titulo": "Carlyle-Backed Quest Global Files Draft Papers With SEBI for Up to $1.16 Billion India IPO:",
-   "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas",
-   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 12.28,
-   "oficial": false,
-   "estado": "Sigue",
-   "desde": "2026-12-24",
-   "fuentes": [
-    "BusinessLine",
-    "Finimize",
-    "HedgeCo.Net",
-    "Kotak Neo",
-    "Livemint",
-    "NDTV Profit",
-    "Rediff.com",
-    "Reuters",
-    "The Economic Times",
-    "TradingView"
-   ],
-   "formatos": [
-    "Largo",
-    "Short"
-   ],
-   "notas": [
-    {
-     "titulo": "Quest Global files for up to $1.2 billion India IPO",
-     "fuente": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcU9vZUhQcE1OTHhpZ0xWZVZHX21lUHp5aGU0X3lSbmNMWS1nNzhOcE04Uk40X1o0Vmw4UGRLLXlYeEtBRmJOM2p5ZDlWMEYtTzg5ZEdrd0oyaEw5YnpZOEE2NHpqTWN6dUhVRmYtQWY0ZkhhVlVpeUxPWU9oZU00SE51TjNmekRiellPYWMxMVFFcGF5?oc=5",
-     "fecha": "24/12 10:21"
-    },
-    {
-     "titulo": "Quest Global Files For $1.16 Billion India IPO",
-     "fuente": "Finimize",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mLUZ6YTJCd0lfb1VaNjlxVXVia1VIbllfNXh4SGJrd1IxQ3VrNU90eUZsdFEtS2hEc1Bvd3A2d0VMTlEyMExBTW15Z1MwUy1GUnpnMDhGNU54cUE3dHBDQ2J5aEdiRWY5c0dqZzJHMDNINjJOQjFsdEZRU2Rwdw?oc=5",
-     "fecha": "24/12 09:03"
-    },
-    {
-     "titulo": "Quest Global IPO Seeks Up to ₹10,766 Crore as Carlyle Backed Engineering Firm Files Draft Papers With SEBI",
-     "fuente": "Kotak Neo",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ2lfdGl2RXpELVA4SUg2TzI5bkZVZkt2U3dIMm1EcGl1cDA2VUduU2FwSE1maXZ6WDdfRG16SlVOZ2NCa29CNHJUYXdIU3lwN25PMEFUR0Y1UV9TV2VxcGo4aXJ2cUpsNVNCVkF4SHlDQktMckpHREFOUlVMSlVaQ1A4Y3lYQVhaTzhTZC1jODg1WFRPT1lzYjJUemtUeUl6TERYTURlZnZUbVFzYl9HNjUwblpPT0QzTURWMEtza1RSU1k3TEphWkN5bTVlUFEtTWVsN2Rubw?oc=5",
-     "fecha": "25/12 00:25"
-    },
-    {
-     "titulo": "EQT-Backed Straive Files DRHP For Rs 3,000 Crore IPO, Existing Investors To Sell Shares",
-     "fuente": "NDTV Profit",
-     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOEVVMFlpbWE5ZWtreFprLWF1czFUaVhMSjdZTUlxM2hpU0RYaURZb3dGRDU1UXp3NXVBV2JpNUJlMl8xdVp3Yy1ZZHhtVjVGR09qcXpXWTFYaVFOZHZoUlpNZHVDR3FJWVBfaXdHUC13cVNvSFhOY3ZmRGdCVkFPMFRzMjNzbklCVzZ3YkdsdXB5RlZFT1NwcDlWZ3lPcGFGay1VcFRSVGk2Q0Z5dUNrUTB6V0MtZzFnQ3pLUW9adGtPR3BxZ1pUT2JtNkdPdHh6QkZTNUZtT0U5LWJyMkRaRWN30gHqAUFVX3lxTFBjRWM4WWN4RVg1NUFtWjdVY2d2dkhyUEVDdUZSRkJVb1dESl9DaDlpd28wekoxVHpaLUVMUnF4WFR2WWI1S1RZQ29SSEN2MjJhRWQ5eTFBbGRWMGpuQ0trTGs1SWlFWmJRR3V0TWJlMnlJMjRCajVjeXNSX29JenAxNjl2d2F5ZHRZRnAxVWt6RWtTZE45d0prVkJNR2JNRDJtLVBVa21nR29wWTZGbGZ4NnRoS3BwSW5iRkZzelM0dEZNTGtjMUZxVW10VmtoQkxvU3BUMExUaU9iSjZuZW40bjlJUEJ1bWxvQQ?oc=5",
-     "fecha": "25/12 00:45"
-    },
-    {
-     "titulo": "EQT-Backed Straive Seeks Rs 3,000 Crore Via IPO",
-     "fuente": "Rediff.com",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUmVSRHE0Zl9HUi04QnVkTFRJNlhnMkhVa2dzeWs2ZnQzRUEyVHg2S0ZXZmRBQy0yYmhDVm1sQU5nYUI5SXhTN1lhVjdPV1VhMzFZMlVPR0dNQks0a01lWEg3N2QxckpzekJxVEJpVE9EV242Szg1MmdnaGNpNUdGUFJjekJCX29YYWdMY3l1RnFqS0JhWmM0dkJZazBtMmE2T3fSAaQBQVVfeXFMTjBfUHJVS2lCa19MQTlmNXhGTl9WMVktMlIyX1IzWEFOeU1MQzBPNWVjOHQ2V01tb1dTbjBaYW9OZVhkOS1PNTBYRFBxWWxhb2FSRDNGVlpfblR0c01mZG9BcDEwS1QxOUdaMnkyOTNuQ0pLQzB0WWx5ZkczWWRrWklJS1Y2eG1zMjZGOWtwTlQzbTZfMWVUdGw5c2dzekRMT2pXdEM?oc=5",
-     "fecha": "25/12 01:44"
-    },
-    {
-     "titulo": "The year companies kept Rs 97,000 crore: How India Inc's IPO fresh issues matched OFS after a decade",
-     "fuente": "The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcW0tR3h3VXliSjNZWFV4TU1KUWMzR19qODJRX3RHR2JTQWlhal85Z2VhdHZyQ0dVMlRuMVBlMzg1MlhnZVA5UTlYeDZfZjVFVS0zUXJ0dU1UZHpFLW5OT21tZXpsNU1qcXRhbnh3VmRlc3RQQlFRQXNiNlkyLUc4MEsxZGtvNUpvWG1fQkk2ZmREOS1BbnU5X2lfX2hIN3loR1FScHR0MDNjU3RjaER3bXMybFlVTHVya3gxLVpCVi1SZUdyeGpnWjluX2tjaDVfd3NNbUx6Nk9oME5zU3FTLTQ1ZG94QVh1MXZvcmxCR1JHNGE2UFZnZ2FXMkk4Z9IBgwJBVV95cUxPbGQ0UVJnTDVIOW5YMS10S0NNUnhUb0JNQjNWMnZDcXNmQXhVSUJjYXZkcWdCanBLMVU4b3NGQW1nSVFpazFBeHo4Nng2M1RyTTVMdHdKYk5ObUVSMk42TzJodTQyT3JGZzhJa05mR3BSbUJHM3FjS2NCMHBpMnluQ3F4U3NObWFINHVES1VCdVRUdjh1VS0xcHlzYVV4ejBnZkprcnhBQnVabGpFZ3htNFc2aWdvOGkzdTF6U08tUUltOGR3SEIzaTBaUzdNdDNZXzZXMkVLMFZJaDFQcmZYQVJuN3pmWko1azBHelVXWXJkOElLaDJQRDdHT1k2NkQwVUpj?oc=5",
-     "fecha": "25/12 03:12"
-    },
-    {
-     "titulo": "EQT-backed Straive files DRHP with Sebi for Rs 3,000 crore IPO; issue to be entirely OFS",
-     "fuente": "The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQT3B3WWwyNjk5RkdnaXdXOVpJRkJXSWZEajQ4TjNjMXVDTzcxVWo5MzB5ODBBVmlrUlg2TUo1ZDI1RUw3QW8xY0hCSzN3TXkzS0luY2FmOTNDNlVqSm1jUWx5VWJDTkZnQkNsMWV3cFhCMGF3TkFkRHQzS29MWjMtR0VWN01MdXIyRUgyQ3R3YjlkRFMtbDQ2WWlqaXhQZ0U1NTB1cm1ENjVNa0UtRjBoaGFxLVF1OU41eGUzTHQtTzFVV2NxTEJkdW5ITkEtZHVscE9pbHV4VUYtd2xuWEUyMjJRUVoyV0xXQjdVZVZwQdIB9AFBVV95cUxPR3pSVVBXcjVZQzBtTVpWa21iNTNmV0g0NTE2T21RZ2xXbHZDaVNKMk4zcE5RT04xQ0VIZmxTVlNrbEhBa2N2aEZwY1VXMk5MbVNDUHZ4RVd5U1NWZWZIODVxSTdoSjJkOTVUWWFKU2FiS0otQ1dsV0ppTWJYY2NiNHlSZGdRQ1I3TWJER3QxazNEMXZpNU9HRDl1Y1dXMnJkNG5EUVZLcXkwUnBYSW1qaWxqdkZBajFNQmhPbDVZLUJBUGpKYWFmUnI0cHFQM3BvRk5iRjBUUVVSb3hlSGdZV2Vrc0RoTGk1TEhWWVU1MDBMQ25u?oc=5",
-     "fecha": "25/12 04:38"
-    },
-    {
-     "titulo": "EQT-backed Straive files DRHP for Rs 3,000 crore IPO",
-     "fuente": "The Economic Times",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeGFWWXZfSkpfbVBIRzhJc1pXTEZ2UjB4MDIzMnhlaVdSWHZCSHFhM0otTkpSdTVmQmtDOHczbl8xLVROamozbW0zMGlyb3RpekFjWDZFbVprcXVwMl9iLXdtLXdNMU9aX05Eb2oxdVB1cm5BR2ZBazN4Um9TalZVWm84VnB5ZTI0eFMtQ2xIU1A1S04ySUFtYnkyZFdNUUNLSHJkNlNDN05VdUNkemZ2UEYwa2t4VUs0VHQ0d1NhN1HSAcYBQVVfeXFMUGo5cDZWNTNfT2dab3h5bHFlWTY1aW9od2NGRUpxcV9CakZza2JEcy1VVzZfZVpsWURFcDRUTzQ0cWU5Y0Y3ci1Nd2lfQklnMThwVVRzQUVVTElCZmRCT2JVSFZVU1dvanJFYmpGMzh3M3JEUW8zdUxhX3FvRE9KOEI0aDgzeHA3U203NWxoNFBMU0x1S0trUlFaWG9KNmFpdU1oRTQxbzR0Zk5kWEVRWEJnNkJ2d3lLcTlrdjBwVThGSlRxcWJR?oc=5",
-     "fecha": "25/12 04:53"
-    }
-   ]
-  },
-  {
-   "titulo": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
-   "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · Nvidia, Apple",
-   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 12.16,
-   "oficial": false,
-   "estado": "Sigue",
-   "desde": "2026-12-20",
-   "fuentes": [
-    "24/7 Wall St.",
     "Celebrity Net Worth",
     "Finbold",
     "TIKR.com",
     "The Globe and Mail",
-    "Yahoo Finance"
-   ],
-   "formatos": [
-    "Largo",
-    "Short"
-   ],
-   "notas": [
-    {
-     "titulo": "'Obsolete in 15 Minutes,' Says Donald Trump of NVIDIA's Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip Export Bill",
-     "fuente": "24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNS0dmZXRRNjRTeUdnLVkzVjJ4akdGRXlycWNoZ3dLQmtvT3lRTjNVUWtOeUpGU2pIZW1iZkZaS2tFMFVSV3BIdUthSWJaNjVHcWxaeWdlRm12SnJ2MURQY2lvNEdTX1Job2ExUVRVSmNoVEhRZGd5UkMtZjJWMDNfcFhTV1V6MEZqTjJWcXVxRnVHc25ad2dFX2ppWFBmMVZHNVNHSXdDQWdhamZLTHlJTlF0SC04RUJfekNqUjl0TG5OMFh6Qk9JQ2llRFkwemNvM3ZXV3hfSXFrRzJmNTJEbjZzUzJqSEZOcWYxbi1rR1NhLVVYeEFOU2JGWE5NZjRtQzlrQTFiSnFvTTFreV9vZzBJOA?oc=5",
-     "fecha": "24/12 08:53"
-    },
-    {
-     "titulo": "‘Obsolete in 15 Minutes,’ Says Donald Trump of NVIDIA’s Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip Export Bill",
-     "fuente": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQks3bXJHeVNsdkkyS3ZzaXpVaThDejd2V0lTT2tTY3lCeVhMM3p1MjRsSXI2WGFNTXBRTEgtSm8xTTBrSkU4aHR6WmdaQ0RWd2tBSWFCdWZMSWNXSGc2XzdYVkU1ZldramtuMi1zM3ZKSkNCRzJSQkNlWFZyYzNxaTRhMXI4Tm1pX1Y0YTl5b2dITjFFdlJhMVZHU3Y?oc=5",
-     "fecha": "24/12 08:53"
-    },
-    {
-     "titulo": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
-     "fuente": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV3EwSFdUNFJLb1kzODJNVElzNll2SjdPUVZ6SElaVmFZRktFajRHUGNWRHdNZFJmSHNSYjZnZDNBOXRTZGpHb0hJOUltLVAxbk81XzE0c2wweWlmVUtzTGtGVGh5MlF0T3JMeUlGaWxUM2s3RVFnSzBqZzEzZjRYT0Vzc3BNODY1THlmRjZYLXI0RG1EMElZc0NVOUZ3OGJT?oc=5",
-     "fecha": "24/12 15:57"
-    },
-    {
-     "titulo": "James Woods Bought 13,000 Shares Of Apple In 1985. Here's How That Investment Could Have Turned Out...",
-     "fuente": "Celebrity Net Worth",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHdnWXcxak5CcUp0LWgzTVNJUG9BT0tvd1RlVVl5RmtzemE0bnpiVlFuRzBRR1hBVFRINHRjb2VtQmxXWTlmcHNxeVI2R1dzR3BMZ1JYbDk5bUpkYkQ2R3dyQWJORFZwQS1yeEZhWEgwdXRValNOdWw3VUFzOElyWU84Q1Rab1Fkd0NmUGVWYm5ycDFGWFE?oc=5",
-     "fecha": "24/12 17:11"
-    },
-    {
-     "titulo": "A $600,000 Portfolio in Regions Financial, Portland General Electric and Atlantic Union Bankshares Pays $29,301 a Year in Dividends. Here’s What Happens if One Cuts",
-     "fuente": "TIKR.com",
-     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOR3RhdHZETVBDbmk0LWpqUTQzSFJRSzdFclQzbjU2NUFNZThwWXpfS1V2TS1mSFo4cmdYQkloRWxjSUU3MXNWX19pUk9PQUdqLWY2M2kxMU45Q29LTl9ldGF0bE5YQWgyT01fOERHc0FvZTNvbTcxU0ZwNkR3M0NhcGt6c202NTBfazZnUG10ZDh3bEtMMXhJbTJvWGc3cjhRTFFqbVJvSy12b1hQd05ZeDR6X2N5SHFqZDNJNnR2Y2hETDlSNmNsc2l6NU5kNFk5UnZod1RJYW8zVVZFX09Nc2dvelpPZ2RsY2ZNVmdDRnJ1SlEwRmFMY0pOOWs2d1BVNFJrN0pUQUJadE0zbUlwajNpRWw?oc=5",
-     "fecha": "25/12 06:49"
-    },
-    {
-     "titulo": "If you put $1,000 in a Warren Buffett portfolio at the start of 2026, here’s your return now",
-     "fuente": "Finbold",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQTB1M0pxZjlHYTBYVmpTSzl1UEVBYUZ0dFk5ZTMwczBWS2QwRVVBcldKdUthTnVxYllSb3lqXzJWWXdWZ2R2dmZzd2lxYUVXbk9vdnZtcjFnNE9qM1hVd0taRFVzLVVFaHJxSmpic012Q2oyVjFjOWRzZXVsajFXWVloY2dtZWZDVDRCS0VqeXhGLW5TOUJ2RWhYOG1OQlVTX2Z3WjdNZHEzNm9uUnc?oc=5",
-     "fecha": "25/12 07:00"
-    },
-    {
-     "titulo": "SpaceX Has Been Public for 6 Months. Here's What a $1,000 IPO Investment Is Worth Now -- and What Comes Next.",
-     "fuente": "The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQN09jR2FXNlJ3Y1Uybmc4WFFUM0xlSzB4NmgwZkpITTdGOFBNLVFIbmxBOUpYcmNzZlhjSE1zQkhNX0RuQnhEVkl1V0tiVTE1YjJBalFIanQzZWRBY2lPa0xja1d4dVpHQ0trX25xNkFhZHltc2R3UTVlNWxYRnFOX0tObm9ydFIwMEdBM2lmM0FPeDRxR09qUC1xUnBaSkNZLXljMWRrZ2hnSnhfSVpubVlXLXN2V3dSN2NURHZual9oVzgya2pHUzh4TVRLaFphMVY3SE5mZnRveGdGNUU0MllVWk9ma2g2Uzk2UkZ3bkRpRHB2U04tM1U2WC1aVlc2SktjU2ZKbDhKd3BCLVA5RmYxcFBnaXJNRkE?oc=5",
-     "fecha": "25/12 08:30"
-    },
-    {
-     "titulo": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
-     "fuente": "The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNaUNULTBndUQzeDVncjRkelllaXFIYXV5R2diR3c1QlotVU1xejhOVVFHREV0b2FqSVVGSTZpNzNhU0lkdHd4NHB1TFpmNk9YeW5VeTMyMEVCa3NDWFdsaXMxQV9UdUVsNVp1NDFHLXMtU1lfSm1jZjdfWFpZN3hpblYwNkdaQWxnSmp6aFAtaHY3SE83S0cwTFpkdlhuUU1fTVZtejRGQzN5Qi05MjR2RTZlWkJncUV6RURjbzg2SHp2aWR4VXFnWi1JajRYeS1RVGxnbW1TcE5PNjJJaklYWE1Nd1FPaGk5MHBzZV9sSm80dHpJSVYxRGE4WmVNSFAtRVJWbFhCMHhubGtaS0lCR3gxdEFGekdQd3YzTjZ1X0FEeTg5dzlyLThhV29ZTEhiWjBUX2l4ekUyOUxnekNaelpxVFVKRmZRUnJJWGs0Vk5zRXMy?oc=5",
-     "fecha": "25/12 10:52"
-    }
-   ]
-  },
-  {
-   "titulo": "EQT-backed AI services firm Straive files for IPO in India",
-   "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas",
-   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 12.14,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "BigGo Finance",
-    "Business Standard",
-    "Reuters",
-    "Tekedia",
-    "TradingView",
-    "marketscreener.com",
-    "www.marketscreener.com"
-   ],
-   "formatos": [
-    "Largo"
-   ],
-   "notas": [
-    {
-     "titulo": "EQT-backed AI services firm Straive files for IPO in India",
-     "fuente": "Reuters",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN2VDUjMzRWo0VEdvRWRaUlJITnA3OGlGVG1yM0lCQm9ibThtR3B5a0kwdHlrNlJlZ2dKVXJnZnN5YUJqOEp4RkdqdUNWM1RNV3JOaEE3cmNsd25qVlhQRk1uY3JTd3AwaGVndXRmNDFleEZ6TExNYlZsWVVHOTBsTnczWWlrNzdLQnJxbEM2aDE?oc=5",
-     "fecha": "25/12 08:29"
-    },
-    {
-     "titulo": "Singapore-based Straive files for IPO in India",
-     "fuente": "www.marketscreener.com",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRFpacTIxd3ZNblNLR0xQS3l6ZzI4VEppdkRRWXZCa2FMdkliYkJNWkpqTVZSSUxvUkV4cVZIUURiQWpKOGlmaFVQTjAtdmpzQTFLNk9ZdXNDdjRmUC04OXc0V3lyaE5tQUphaGJvUDBWdjAtZ3hHRURkeF9wWW1IcmNtUlY1QzBoWmp5aWlYbjNuX0JzR2t5RXQ2NjROTTdB?oc=5",
-     "fecha": "24/12 23:05"
-    },
-    {
-     "titulo": "Singapore-Based Straive Files for India IPO Seeking Up to 30 Billion Rupees",
-     "fuente": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZUw3N1pGdmx3VmtrcmpSbTZCWkJTRXNhdWhLcHhVY0RwcjE4TmtOc1RaMVFsM0hCSGJjSEpMdWhydDEwbFU1SFgtZFh4a2FzVjlNaUtnUWpCTklkbUJmMmpfSVpkN3hzWXRxVTA3YWMtWGFVam1BUi1HZjEwMmZfdDF2WHF0YXdxeVg3ekNseWl2bUNRb2dMdDF4WVpwUjAxeEpKMlpMLTFVT2FqLVdLeWNXNXRrNnRXVFFWNXc1ZWFpTDBkS1NJUXFnQUVSWVJRVklzRQ?oc=5",
-     "fecha": "25/12 00:19"
-    },
-    {
-     "titulo": "EQT-backed AI services firm Straive files for ₹3,000 crore IPO in India",
-     "fuente": "Business Standard",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOHRrdkxsXzhVUUtVWGpQS1l6YWJMckpSUThnZ09vVVAtQjBBbktyNEhmczBzU0RMcnRjSUM0ZHh2c29WWk5zUG5ZLV92NjlFREotUUM0NFMydlVYa2lKd2JROVVZNV83dHJQdF9fRDAzT3lJdFItUHFHbXVNUlV5RHo5c2h0cFlaazNja0lWUnRRbDVlclQ4VlpxenBTbGc3a1NvT1FCVGZqZE40U095Wk54REk0STFfeWZNRklSNi1PX05oeGhab0pSRzVuWmlaTEJZVGxn0gHbAUFVX3lxTFBUdlFwbEFMWWtseFVDdVlLaENxQ1UzblhwdjRybmpKbFUtblZ2Y3IxNmhoSUVqVGEyQmFHQTRQX0ZFQjVZSTdFaWZkU1dtSnpuMFhJU0VkUWtwUk11NlNoZFhmaVc0dHBlWkJnUkZ0RzZuY2pLT0diVE9CZU9vLWpfaWMxYU9oUHl4LUdkSy11aGZ4SVppYXdQWWFSX2Nma05TTlVNSVp4ejVyeWhTTHVTbXFmQ3FkaFhrWmxPSWp6ODlkbVBpR2ZCUmczaHl6Rmk3OWxEZ2NwdlNOaw?oc=5",
-     "fecha": "25/12 01:09"
-    },
-    {
-     "titulo": "EQT's Straive Files for Up to INR30 Billion Indian IPO",
-     "fuente": "marketscreener.com",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNXlsSTIzNUVVRHJlLXg4eElUT2kyTTI2TnJCTTN0ejRpVG44b0hIbU1uSHZLeUZ3ZGl6eDFzSG5hY3ZCcmt2LTNGaUM0UEJha0RFQkZJN3F1NFpOelRHUlVETHQwOTN3QUpCRzlYdnlTaFpMQks5R1U3bTdkTDExUUlQOTY3WWc5SzRKalFidFJONGNPdVVQVFc5bV94WGNpMGZWRkt1WFAwNGM?oc=5",
-     "fecha": "25/12 03:29"
-    },
-    {
-     "titulo": "EQT-Backed Straive Files for 30 Billion Rupee India IPO, All Proceeds to Go to Sellers",
-     "fuente": "BigGo Finance",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qTE1TaGtvRk9SazBSQ0ZSN0NLZDBaSTZCMXlyWjZTUElkU2g3YzRUYXV0NFYtUW5POXNhUmhhbjNJSGJLTFRxVEZpR2NPOUlRaU1pcDQ4ODkxMmh1Qm5xRnZmbXk3YVdwS0lBVlZyZ0hTQ2kwakE?oc=5",
-     "fecha": "25/12 07:55"
-    },
-    {
-     "titulo": "EQT-backed Straive files for $323m India IPO as AI services revenue grows, but profit declines",
-     "fuente": "Tekedia",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNVJFa04zWXVyOEJFZkpaR2tSMVduSm1STmR4aFRZZFVfaHdTNUlrcmROMkJkUFRYblRqRnVacldrQl9UZE56Y2Fjek1lWWYteHpEX0FVaV9XQlkzLVN6UW9zcDJobDZZX3JPbW42ZkpwY05ZWDRiRThqY1dQQVRPMFZNNHZSeHhDWE5pSmlTeUhESEw2TDJXZzdTM3ZMOHVrQ0l5X1ZvZjFfUG1kdTJuTUJYZGNEMUl5?oc=5",
-     "fecha": "25/12 08:09"
-    }
-   ]
-  },
-  {
-   "titulo": "Stock Market Today: Russell 2000 Outperforms the S&P 500 and Nasdaq in 2026",
-   "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · Nvidia, Anthropic, Microsoft",
-   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 11.95,
-   "oficial": false,
-   "estado": "Sigue",
-   "desde": "2026-12-19",
-   "fuentes": [
-    "Alto Nivel",
-    "CryptoRank",
-    "El Tiempo Latino",
-    "Kalkine Media",
-    "The Globe and Mail",
-    "The Motley Fool",
-    "Traders Union",
-    "TradingView",
-    "Yahoo Finance"
-   ],
-   "formatos": [
-    "Largo",
-    "Short"
-   ],
-   "notas": [
-    {
-     "titulo": "Dow Jones recupera las 50,000 puntos y el Nasdaq sube 1.1%, pese a datos de inflación",
-     "fuente": "Alto Nivel",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc3RCSnBwQThnZE9HSGZuM3B1Q2k1ZHdPOW5GbUthVEgzY3JJOVhIb1hiUUFpRFZPOUw3R1BySTYzTUIwUGtkbUFoYjg5XzlrVi1Nem1Hek1hSWo5M0JtdmM3U1J5bVQ2R2ZRbUdBeE16dTZleGxITnRZRlREUHE2Tk1ndnVnMlFtdzV4YjFLZDU?oc=5",
-     "fecha": "23/12 15:14"
-    },
-    {
-     "titulo": "S&P 500 gana 0.8% y Dow Jones supera los 50,000 puntos (+325) mientras Nasdaq repunta 1.1% con el rebote de los chips",
-     "fuente": "El Tiempo Latino",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYVE0OVBfVmliUjZYbjF3dy00anZoYXRxcVNtZnhkR3lMRkVTOVdEaGRMc0toZmdfVTAyc2hqd3JkUGdGN3ZuOVVOSnNpV2lUc2VtR2EzZFREc3hQLUdjWlA1WjRQQmpzbkF0VW01blJHbGppYVFJYUFJWHYyaU1nelBZZGVVdk4wUWJhdnVkZi1sRFlTYzhFU1JNV18yaENCVDNXbmE3V0tlX1dUZU82YXJyakQzQ0Utbk5VY2IzUlZTbDJ1OEFwdXVwY3liaVhwdGkxeV84aVZiS3NsR2pMU1JnV3VDQm5jSnJ0M3M4aXhmQQ?oc=5",
-     "fecha": "23/12 15:59"
-    },
-    {
-     "titulo": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
-     "fuente": "The Motley Fool",
-     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPa1luaGM2RXRZaHptS1pPbmluTVlRb2xBd2JRNVBtSElPR3Nia29Jc1JSNEZsQURyN3NKeEdsMXBDWk1uZEs2RDNDTFJHMlVqWWJtQWRnY2lyM0E3OFlhX2hjVWE5djZyUkRWdE1qOUdXdERPejBtb0Nlb0c2Q2t0RHVWNUhZQ0tNd3hzXzcyM3hBUlBrUjhCTVFLM0trLWZIWWprVWV4cXhUTVdpLUMtVGlQVlZrU243b3I1OFB1MGV5b1dxSzJkUGNYTE5JQ2xOcGl5SU9PVzRxLTA1a3JKSFNZVzA0MzlTbTFheDJyVQ?oc=5",
-     "fecha": "23/12 16:09"
-    },
-    {
-     "titulo": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
-     "fuente": "The Globe and Mail",
-     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUXVZLXIybjNiRVJRZlJWbTdOMjM1QzJGOUdpVkhJMmtiQWRTYndyNzFCRjJCLUxVUHZXZncxS0dScDRVNWZ4YkoyRUlxeWNkcGRYX0NEbzAxcXdvRVVOR1ViODdRREk5Z05yZFNEVFdPbUJvNlpEdmlJM19OSVU1UWRCQ3hOZmVpTXAtQW1Rc2QxdThCM3lPTjBhVkhaTlh5MTVQX1Fqbm9pYUc4RGVZOFVwMVNwcVRYYkVKV001dTBORnRucEl2cElxLUp3QTZwOWdmc1NkUVZadmpTOC1QVVcyNUhOanB2TC1sNXBDLTF6SDJXNW55aVZyV2hOM1plVWc?oc=5",
-     "fecha": "23/12 16:49"
-    },
-    {
-     "titulo": "Albert Albareda destaca las subidas del S&P 500 y Nasdaq y la caída de Bitcoin en 2026",
-     "fuente": "Traders Union",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcHAyenpWVnFMNjVCVzh3RF9HSlgtdGMzeE1PY2M2MS1Cc1hBaHM1VzkxR3Fsamwyd2NXWHY5VzJuS2YzZW1PTEFMLTlwOHNYckZNUGpxd3hWRlhfUVNDUjV0MlRBZVFGV28wN0haV1RXRTV6MEZ2c2p2WGlwY0kyeHBrMTBpbmox?oc=5",
-     "fecha": "23/12 17:36"
-    },
-    {
-     "titulo": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend — USAR, MP, DIS, NUAI In Focus",
-     "fuente": "TradingView",
-     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPTl9uZ04tSEFsRUR5a0dGbFBfWUsyUVZOdWVTc0pKYzNJVUIyc2xrZ0NaNC1vRGEwN1Bjb3A4Z3pSS0lOUll6emlMdzAtUDZaSTFtOGNaby1FVDREcWhpVXY2VEJJa2FQNVJJWXN3cjRheW4xTjlWMUpPMHZsLWxSb3hHWHB6Q3RHV2ZhZmtBTXY3dzhkRnFPMlhnR3owMHJxMmNUODA5aEViN1FmMzZ1RS1ocW04THA0Rjdhc0swdmkzWHotZUtjNjhLWjVUWlhxZ3dHWHhua0ZfZDFXSHVaZ1F1RFZfdlVRcGVVeW8xZUlTX0lWRGV5QXZ5dzQxN25tNlpsUnRjZjhrNkdnRG9nSXhDYWFoSUZBOWVVWQ?oc=5",
-     "fecha": "23/12 21:01"
-    },
-    {
-     "titulo": "S&P 500 Stock in Focus: Microsoft (NASDAQ:MSFT) Moves Into the Conversation",
-     "fuente": "Kalkine Media",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZXdrRS1TUjdHNElfTGhqX1k4a0cxb2g3U1BDT00zR3d1anBNZUxhdkxNX1dWbUdRdjRTZDBZbW5SbnJwdzR4cnZzTnROZGM3M1RJUkhZVjFxVUlaZTdBMnk3UHQxWVpja0xOeVN0dzZwZGJCRGZsWkNlbDFySXQ4bTMxb3p3b2E4bmJFY0hRQS1zcFJVQWZiVzlwWXk4TnJveGF1UndCanMyOWpYTFhRSTEtTjNVeDQ?oc=5",
-     "fecha": "24/12 00:10"
-    },
-    {
-     "titulo": "Stock Market News for Dec 24, 2026",
-     "fuente": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUDBSLTYzSjFxVVlhZmFCSWdrVmx4cjBYemk4VFBjQUlFbzdlSDRVOVdoMFRqSDJ4UG1LRzlNLWxnV1FPNVhaaFRYMEVmY3J1bmlZSDhpZzMzdHFiTnNEY1lmaDJpQUc4bXhReHhSLXlTSUZVMHE1ckhfdnB6MW05NkM3Z3p2bkxqNWF3dUphdDZad2M?oc=5",
-     "fecha": "24/12 02:34"
-    }
-   ]
-  },
-  {
-   "titulo": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
-   "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · Anthropic, OpenAI",
-   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 11.94,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "24/7 Wall St.",
-    "36Kr",
-    "WSJ",
+    "Yahoo Finance",
     "www.theconnectmoney.com"
    ],
    "formatos": [
@@ -1021,10 +367,28 @@
    ],
    "notas": [
     {
-     "titulo": "Want $2,600 In Passive Income? Invest $50,000 In Each of These 2 Wall Street Dividend Stocks",
-     "fuente": "24/7 Wall St.",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbXk4dGdYUWxrMVZKaHdya2Z5bnh3WE5uU3lCbTNPUjZKVzJmNmxfWVdHNmlUWU5VUHY0dlBHY2JPQ0RqcFRzX2d2NVgwZDFwOW85T3hoYTdvOV9mbC1iUDV2TWtPTlBzVGhtLUk2ZDNLM2pvQmVaUTd5NXAtN3o0MWdMQU9tYmJIZnlsQmM0M2NJMHNVWDdDbV9Tem9JeEVXR1JoT0JFWnVLUTVtcW9wSVhuOG9nSGpYaFI0U2c3UEIzbVdBbkxDb1RYQQ?oc=5",
-     "fecha": "24/12 08:17"
+     "titulo": "If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036.",
+     "fuente": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVVdNRWRSR2RST2lDaFktWmZqQUJ0ZGNkclNCMVZjQXlKYkxERktpR25MclNXU0hzT1VjXy00X3c3ZFB6M1JGZVl5T2hFNEFobUppbDVZaTNxc21nMDMyT1JhUDBzemVsbnd2clh0RVRXb1hsWUpqc0VKaEJpVjJ4akM1M09ZRkg1SFpmMTZ1OElIVllwcnRyZjZxMUM0NkRGMVBkZlRNTlV1NjA1TVFOSkJsQjQ2UG92d3NxbmNnTHk3ZktVQVVsNUM1Qm90RkZ1NExTTE0xMTJmWHlNQ25kME44SE4yUGZoV3FhcjJ5NmFWcG1ZaFhDbGg1WGFuNjQ?oc=5",
+     "fecha": "24/12 12:45"
+    },
+    {
+     "titulo": "Prediction: A $12,000 Investment in Apple Now Will Be Worth This Much by the End of 2027",
+     "fuente": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV3EwSFdUNFJLb1kzODJNVElzNll2SjdPUVZ6SElaVmFZRktFajRHUGNWRHdNZFJmSHNSYjZnZDNBOXRTZGpHb0hJOUltLVAxbk81XzE0c2wweWlmVUtzTGtGVGh5MlF0T3JMeUlGaWxUM2s3RVFnSzBqZzEzZjRYT0Vzc3BNODY1THlmRjZYLXI0RG1EMElZc0NVOUZ3OGJT?oc=5",
+     "fecha": "24/12 15:57"
+    },
+    {
+     "titulo": "Musk Thinks Cybercab Could Hit “200 Miles per Gallon Equivalent.” That Widens Tesla’s Robotaxi Cost Edge",
+     "fuente": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc0VlM1Z3NzBYRzI0SS1ubHdYRDQzb05mYVNxSFZmclVzSThhUks4eEpOVzVYdzFKVjF0LVY4aUE4MzhSdDRtdFFzeHdac0JLN1U5UFRBY2xpZ1VXeElNOWd4V0gxTy1DNHN4ZDJrZmwwb1g2MmFqZnNINGhOWWVlN1A4Y0MzRnQ0S2I5d2I1TlRnb1dhR0VLcjhNeVgya0F0QS03eU9CTXN1cy16dmN3dXhUTUtrRlZMMDk0Zm9QZEJ4cGVl?oc=5",
+     "fecha": "24/12 16:51"
+    },
+    {
+     "titulo": "James Woods Bought 13,000 Shares Of Apple In 1985. Here's How That Investment Could Have Turned Out...",
+     "fuente": "Celebrity Net Worth",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHdnWXcxak5CcUp0LWgzTVNJUG9BT0tvd1RlVVl5RmtzemE0bnpiVlFuRzBRR1hBVFRINHRjb2VtQmxXWTlmcHNxeVI2R1dzR3BMZ1JYbDk5bUpkYkQ2R3dyQWJORFZwQS1yeEZhWEgwdXRValNOdWw3VUFzOElyWU84Q1Rab1Fkd0NmUGVWYm5ycDFGWFE?oc=5",
+     "fecha": "24/12 17:11"
     },
     {
      "titulo": "[2026 Stock Market Year in Review] September: South Korea | OpenAI Tailwinds Push Stocks Toward 7,000, Then Rate Shock Hits After Chuseok",
@@ -1045,29 +409,31 @@
      "fecha": "24/12 22:03"
     },
     {
-     "titulo": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade",
-     "fuente": "WSJ",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxON2NkNDFmVDB3c0Jxa2pQWW0yVWhSYkZhQ1BKUGsxOTJIRG8xanpWOERxSXpocGxlOHpZQTJJOUI0NzhWVmp6d2E5NnJVTHBQMEhfNWoyaF9EZGtyMzh6ZExKMEpiR0owLWhfQ3N2aHF6ODNHMDh3RklnZ2RzRmNna1h3ZVRmZGc1S05ualZ0c05SNU1acFF1WW5wV2x0V3NESldwX3lzWkFtZjhiRUMtS3JZNGdub0tMRnhaSg?oc=5",
-     "fecha": "25/12 12:01"
+     "titulo": "3 Ways a 78-Year-Old Can Cut the Risk in $800,000 of Microsoft Bought in 1996 Without Selling It and Handing the Kids a Tax Bill the Step-Up Would Have Erased",
+     "fuente": "AOL.co.uk",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3MEgtNGlMWlRYOHNFZy1tVTItYUhKd0VnQUd3NUlyQnU1RTdYZTZoYTZXeE9vei1DTVlqZFBDeFF4RDFGLWtXYlk0OE1sa2dvOEZiU3ZsdnNYTUczUlhRV2NnTFFyVjQxLVhRenlsTVE?oc=5",
+     "fecha": "25/12 03:12"
     }
    ]
   },
   {
-   "titulo": "OpenAI's $90B compute bill in 2027 ramps up IPO pressure",
+   "titulo": "Nvidia Could Generate $250 Billion From SpaceX Alone in 2027",
    "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · OpenAI",
+   "tema_nombre": "Bolsa y empresas · Nvidia, Tesla",
    "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 11.94,
+   "puntos": 13.08,
    "oficial": false,
-   "estado": "Sigue",
-   "desde": "2026-12-23",
+   "estado": "Nueva",
+   "desde": null,
    "fuentes": [
-    "AI Weekly",
-    "Arageek",
-    "Dealroom",
-    "FourWeekMBA",
-    "digitimes",
-    "shattered.io"
+    "Coinpaper",
+    "FinanceFeeds",
+    "Nasdaq",
+    "PrimeXBT",
+    "TIKR.com",
+    "The Globe and Mail",
+    "TradingView",
+    "Yahoo Finance"
    ],
    "formatos": [
     "Largo",
@@ -1075,29 +441,370 @@
    ],
    "notas": [
     {
-     "titulo": "OpenAI IPO: Reported $90B Bill Is $257 per $100 of Sales",
-     "fuente": "FourWeekMBA",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSnhobjhMV2c5QlZGcllDWUgyZkRxSkJ1THhvRk5sR21RQVc1cmlCU1I2b251Z1owbTJwQy1KOFRlaG16ZTFVVnhLZTZRWXd2a3RHVWJWQzZIemdwV1dyZEtYWkF6WmtlVTFDMXR6ai1BOV9uNGN3U0hnVTNqVERfRndEck1GMlls?oc=5",
-     "fecha": "23/12 15:48"
+     "titulo": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+     "fuente": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORzhmRVdJbExiVVFkUGRxWGhoRDBvaFBKR2FucThVclBNTVl1b1pTTjZSTXRBX09Wczh0VWE0OFhBVHJQcmNIcFpHTTVGTFdYSUtmVUd3LVZzVWFCb0ZxWWxfT094SFhHYU5zX0JoWXIzUVh1ZExQYkpZVF9CWjV4YmhUSTJtbUJpcHROQzdUSUhIbEkyRTR4aHNfcFNKdzBqMnNRMUZSb01pRmlTT0w2bGdXQzhRTFkyYVdrekZB?oc=5",
+     "fecha": "24/12 16:24"
     },
     {
-     "titulo": "OpenAI Faces $90B 2027 Compute Bill, Pressuring IPO Push",
-     "fuente": "AI Weekly",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSE9qX2FSOWY2QTh3cmVCeTJHeXV2bDhQUk1IWXAzMTl6dk5TWWxiamUzbF90QXRrZTdwZk9hRXkwOGdoYzNsSDJvMUh6LXJobDlqZ0pDMUJSTVRjejRfVXZjaUZwdFk1eVU2ZzZWSHpYcXhUVkFrc0EtREg0WlVsZ1pvZlRMdzVk?oc=5",
-     "fecha": "23/12 16:59"
+     "titulo": "Why Nvidia Stock Rose: The $250 Billion SpaceX Chip Report",
+     "fuente": "FinanceFeeds",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qdG8xU2lDVkhtNy1ZVmVxeW9lWjdOWElIYzZGTkF3bVoxUlhiYXBkcGFQTE10RTU1SXc2c2tpVHlkcEVwd0hPRldSVzZHdFk0a2hnd3pLSlBtcTdCZUVmWVZFaFdxUnJWMUVtYTBhS0JQRDA?oc=5",
+     "fecha": "24/12 19:25"
     },
     {
-     "titulo": "OpenAI's 2027 compute bill could reach US$90 billion, adding pressure to IPO",
-     "fuente": "digitimes",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaVljMi1WdkZ0UzZBN00tSzhLT3Voc3hJbDc1MnVoR21WWm9NVW45b3lfazlHMnBqRmJfMEItbkhpZXZ3MlNIc3lERnM0aDdqUkEyWXI0alRocWVHaENmRjRSWll5czZUaE54WFZiM0dWMkFuQm0xRlo5RllFS1BWSURtN3g3SXJtSXc4?oc=5",
-     "fecha": "24/12 00:19"
+     "titulo": "Forget Nvidia: Super Micro Has More Riding on SpaceX’s $250 Billion Chip Plan",
+     "fuente": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUThaNnU4MmZPQ3dWVU9hX0xsSDh3SWFrb2RtVDFjLUNaT000dTE5VUpaMnk0OW0zMTJqLVZxaE1BYnNXTEZRRW1HT1BsYXpCOGZ4OVFxU0ZuZnZVdzQtek5mc3I0aUVNM1pxbktnMWVtRkdUMldTTGRSd3FrTXZUclY2TU1rZmVBendWTzZkTmFISGQ0OWNBMkZSaE5YWGxWWjhTZkRR?oc=5",
+     "fecha": "24/12 19:43"
     },
     {
-     "titulo": "OpenAI’s Compute Bill Could Hit $90bn in 2027, Adding Pressure for an IPO",
-     "fuente": "Arageek",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNUZIbE1yR0t4OExrcWdLOEJ1T1R3cXJBaVRoYlh0dEZyRG94d2hubWI5bTBHSDRpdEc3QW90clQ3aElERmRJMTBWMFVxQTk4eE9TNGNNc0VqVk5Yek5uV21mNTVRMzFlVW05MmNpLTlhVEQ3RFhwQmR6d0ZGamVpb0dkcnBiSzVrZ2hfNno2aWdjQW9fdmJORUw1dlJkSG15?oc=5",
-     "fecha": "24/12 09:25"
+     "titulo": "SpaceX Will Raise Tesla’s Lifetime Capital “Every Three Months,” per Jim Chanos. Its Reported $250 Billion Nvidia Bill Is Why",
+     "fuente": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPT1FCWHNjU3ZyNHRpTGQ2Y3FnUHRXbzRvb2VfajRSRDNlODBGaTRrZmVKOW5UQ0NFaGt1Yks2Q2llMktKWGRBUEp2WjNYazU4MG93TXpremx5OFNQcW8tUV9jNnQ3TTFTcFVJRFQ3RW93RUV5SDhfdjc5UU5hcGdkOHFvQ1ZGa1dGdzhpTUU2YUxGWkM2YnB2N01aQUpqYU1wMzNINHJsMEtvSXBLOURRNHg1dllGTVpIMzRyRlIxV3BqZDU3S2J3TGkzNzBFT2Uyd2RWMU1OT2FpVDg4ZEpveUtn?oc=5",
+     "fecha": "24/12 19:43"
     },
+    {
+     "titulo": "CoreWeave Has a SpaceX Problem: Same 1.7 GW Today, $250 Billion of Nvidia Chips Reportedly Coming",
+     "fuente": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdXd2YmMxNkhleDBqNnYtUHhNaFBTelpjTl85V1dEZ2pZR3VmNHJUSllmWlE0dVR6Mkt6VVUwWWdVcnBBZkNSSDE3NGVON05pTnZCaExyUEszbkJ2MDJ2T0o1UXlkX3Z0d3d3SGhEOWtjSWpYcEVhbjBZc28wbl94QnpLM1hYcjRfMnRHNjBVam54aVU2dllaeFBzcVRXXy1UQzh2SkdUcEdBd1NkcGRLaTNxNUtRaDF4NTNiX2NxSWM1dw?oc=5",
+     "fecha": "24/12 19:45"
+    },
+    {
+     "titulo": "Datos clave: Rebajan la calificación de NVIDIA; el acuerdo con Hugging Face sigue en marcha; SpaceX prevé, según informes, gastar $250 mil millones en chips",
+     "fuente": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTWnlJZ0V4TXhQRFhsS2RvaGo3cmVLTGdRUmJRdmFmLTNKWDlUZER5QUtQejdCTXZTVGVRd2lTSlAwVm9NTGlXWmk2dTdybmpTWTdfcERibWllNXBLU0Q5TkpmRmQ4aGdkaFFGNW93?oc=5",
+     "fecha": "25/12 02:00"
+    },
+    {
+     "titulo": "Datos clave: SpaceX informa sus ingresos, planea una compra de chips por unos $250 mil millones según informes y enfrenta una demanda de una madre",
+     "fuente": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DcTdUVzJrdVUyREYya2tOR0FTMzlUUmlyc2VpTmNIdVVIWmZxcWtWdWozNjU3YS01ODVRQ1IyemtTaFU1a3RRNjlzYlh3a3diRmRwWDhTNkZSYVFxcU9sdXEzcnd4SkxZbnpkdA?oc=5",
+     "fecha": "25/12 02:00"
+    },
+    {
+     "titulo": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report",
+     "fuente": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJIdXNUSW03a1N3cURQLXQxZTVPc2VldXdkVW96TjRqc0llVjQzUTRoUkJtWEsxek96Q2RFQTFCRVJTU21fNlJtSTZXMHloc1VRWGxVcjE4bUhrNDBzNjRWd004YlJFWFRGVC1uTTlCWldIZTMwR0ZOYkI2anJwUjBHSkR0N3UxUTdoblhEdw?oc=5",
+     "fecha": "25/12 14:09"
+    }
+   ]
+  },
+  {
+   "titulo": "Nvidia and Micron Could Determine the S&P 500's Performance in 2027",
+   "tema": "bolsa",
+   "tema_nombre": "Bolsa y empresas · Nvidia",
+   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
+   "puntos": 12.94,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "Coinpaper",
+    "MarketWatch",
+    "The Motley Fool",
+    "Yahoo Finance",
+    "Yahoo Finance UK"
+   ],
+   "formatos": [
+    "Largo",
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+     "fuente": "MarketWatch",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ2l3ZU0xOVhBWHcyRlFzSDhlbndENVl6TnkyRnBZUl9fa2dfaDhhTzRiTTA0Tkw2cGtOWG11SGRGcGZ0cE9za3l2REtULXRraW15VEMwTlJ0aC1vZmNrRVJrN0tmUEVRNnFBYklhdDhYb0RFM0pXZl82N1EzSkVSZ0VMU1RyRmpCNTV4MWtncTZZWUExNTlma1FVOTBCSjlSZW5RakdBZnFlNmVrOG84?oc=5",
+     "fecha": "26/12 07:01"
+    },
+    {
+     "titulo": "Forget NVIDIA? 3 Reasons Marvell Stock Could Soar in 2027",
+     "fuente": "Yahoo Finance",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdlh1eUw5bHlhVktONnNHUHdMUTNTT21FS1JHbnlldEtsUWlrMGpad0RzTXhTRjVoX0pyR0lsQk93cmRuUzQ3bTdtWmdWTzJIV0gwNmxUdGNfMW9nS2dxcDY5V1R4NXVxU2UxZm1WSDdTb2dHdm9Bbi1HOWRTZzJnQV84R21Ybi16OEc4eVJrdnliVTNnQmVRMGEyOVo?oc=5",
+     "fecha": "24/12 13:00"
+    },
+    {
+     "titulo": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027.",
+     "fuente": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYVBFYlhUenhQeDRSQ0ViWUZpM204QWVmZFNhbUFFWFBXSW13bXFkOGZDSEp2ZXRIR3BrSTNaQXV5dUhyUjR6cFVCZGJNMVdVeVN4YXdFQ0ptbV9JQjhsdTVLSzk5SkJyVEt2bFpBU2JEVExaNkVmazNhWU1pd0JtUFdtenVCODZ1cU0wOEotMGdrQ3pBa2lVc3NQQWV6ZHJ1UURLTXFsZm9fVDVzQUVJb0NPWjlYYmpVRGtPb3RCRlN3aU1Mc2FnaTIzMkNHbnhqVklvWDBQekZRTy0tdmc?oc=5",
+     "fecha": "25/12 04:09"
+    },
+    {
+     "titulo": "3 reasons why Nvidia stock could rise 63.7% and beat the S&P 500 in 2027",
+     "fuente": "Yahoo Finance UK",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZzNVNlV1TUc0Sm5mSWRUbnVpQnpObnpZWnBWeTczVnhENldCZXZlM1I4Y250b2gxajFNVldYZUhCU2xITDB4VEhmV0ROUkZxWDRqaFV3VHdhclloWTBhMVdiMzZjdTBXVm9rR0FyQjFFTUNReFdJaHgxdExqMy1ZQw?oc=5",
+     "fecha": "26/12 03:45"
+    },
+    {
+     "titulo": "Nvidia and Micron Could Determine the S&P 500's Performance in 2027",
+     "fuente": "Coinpaper",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU0c1ZGk5cGNmLWx2RUhoUGFMSGd0eU9WVmJHMnpTNUUxRVRfc3p6NTk4Y2J1NVpkN0NRbmZ3NGNVWUFqcHFJWlByUEFoWEo0dVpYeFhXaGZneW1SdDBLLVBxUEg2UEFpWlFjNVdLTHU4RGxoVmhLV2RSYWxabUc5OHU4NXlBV00xUlpVZjVwQTNhay0xOVhJZ0lsWmtKUUVB?oc=5",
+     "fecha": "26/12 10:44"
+    }
+   ]
+  },
+  {
+   "titulo": "Así será la economía mundial en 2027, el año de la verdad para la inteligencia artificial",
+   "tema": "mundo",
+   "tema_nombre": "Economía mundial",
+   "angulo": "¿Por dónde llega esto a México y a tu bolsillo?",
+   "puntos": 12.76,
+   "oficial": false,
+   "estado": "Sigue",
+   "desde": "2026-12-22",
+   "fuentes": [
+    "DIARIO DE CUBA",
+    "EL PAÍS",
+    "El Correo",
+    "El Imparcial",
+    "Forbes México",
+    "Investing.com México - Finanzas, Bolsa y Forex",
+    "Invezz",
+    "LaRepublica.co",
+    "MAGMA Noticias",
+    "MarketScreener España",
+    "Maya Comunicación",
+    "Open4business.com.ua.",
+    "Rebelión",
+    "Valora Analitik",
+    "Vietnam.vn"
+   ],
+   "formatos": [
+    "Largo",
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "Estiman más aumentos en inflación de servicios en 2027 por costos laborales • Economía",
+     "fuente": "Forbes México",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3phb0pIRXl2ak84Q0FLQWtlOWdpZFVCQk80R3FxaUpiNF80Q1BreWdxYW16dUZHeVBnaWREcnI4Rzg5bTRVMU5wM3VXa2ZxbVVaMW1Nb2lDZjV2TjVpZ2Rtdk1GeXBJUnNkOHhnX0oxR0l0cHY1RGpOTUFBaV9DRUltYkZ1c19fbmtOeVBKX01aSUI4eHJNcmFzU1VFbDA?oc=5",
+     "fecha": "25/12 11:00"
+    },
+    {
+     "titulo": "La Habana rechaza cualquier tutela de EEUU, pero ya Washington controla su economía",
+     "fuente": "DIARIO DE CUBA",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGWmg2N0Rkd0tFVmJ5d1hnTFlrUFZnTi1xTjBNS0Zmb053SWxsSjN5a0dGNW5hTHh4MGpaeHdkcEtUX0RrRkZZTDNvOXRnTHZvYjhwSmpVdWhNSWxhbVh6X0pGSWVtQQ?oc=5",
+     "fecha": "24/12 12:23"
+    },
+    {
+     "titulo": "El rescate bancario de los años noventa que los mexicanos siguen pagando, el gasto de varios sexenios, el golpe económico de la pandemia y el encarecimiento de los créditos en dólares se juntaron para llevar la deuda del país a 53.9% de su economía, s",
+     "fuente": "El Imparcial",
+     "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPTlphODdEeTAxSjVmNE9KbDdkeHIzM2cxQUhoQjNodzJWYU1fWm1QTnF0U3B0STFEeFdZQkFYZDYzbUluUDkwSy03dkU1SGpPOVlEYWRqdkxLaWRtaDg5TGFnc2s2R2dnNE1yanRFaF9PcHZaTlJiWkR6Qm5BTVdlWEhEek96bWZKSF9PUnJySWZSNmMyQU5yQWhvdVRtbmx2bDhycmtNM3dmX1JXRUQ5R3Y4SzRrVVNBS3BQdV9PYWlvUGxTNEZqNk9ITmVOWFdSWlBxVFF3ZlZtSWl4NGZtSG9nVXNPV0lvU3M4OG9pS1lNSnR6ZmNZU1VkTUkyaEhRV183YU53N292Ti1rLW1YZVJMVGJWRFpWZjVaY3ZkcFAyc29zOVRfV0tteDBJWGF6QWtIaEQ2UWwtdEJXZnhScFI1VndDR05BamU1NWtMdlZVcFlJeGpXZi1iNUdxcWZ2NGVHUVlVMFhwOEFUTkM0ZHRaWmtrY3NISUxkaVBob1dWMDVneTBNZHdSbUNyR2JlN1RZNjhNVGdoRlFCOXlGaFlRMllzU0hfS3BRUDRRVHVYNngxTWNKQ09iSlBHNHJlN3I5ZnFDQdIB4gNBVV95cUxQbUI0aUhoVFo5YUdzS2dITHgtM2VNMmN1RV9NeTBOcTF6WXhtMU8zWjczSEhlSlQ5Qk5yY3FHTnZJZUg3Zy13RVBGam5zbUdiblV3VzE1YktkaG1TeXZLRTFNRDdhWXFCdDNzYXVzUm9qN0J3TDE0R2RrVHBUMWFSQlV2bUtHclR0elVYcXhNa2pUMDd4RUxKU3Q3UC1ScVRQQ1haLUZPVm82a3lsRGFLUUFkamRYTWVDb0FGVmtmbS1xZDVGTmNmRVYzRXVJSm42ZHZJUjRJNlZwa0t3TmZHeWo3SlJkU1MybXczVjgzQTdyN2FfOXd5X3dCM1p0Z0J2VlBJRkRzbUIyTU9fMnRCRC02UDhqd0tpaXlEeW1xRnFMNWdWb2R5TV93WnVYQTJCanJrUXY4aWprOHVacDFXT3BCMGNRMmJqQWZTU2RpOFhQMnZzS0JUckRQRnpfWmNZQmpudVJid29QeWwzNzdrNjZ6UFZJLVRMWDVfZDdUT0hKb1JHelVxV0xqOVF1c3Y3bkllZ0lzSFhKLUxJbWRGUnBKNWRHM1NFVVVDaWhaMlFIdTczRldRdHhQMjZtd2VGb1E4d2VWb2JMN1Rib05XQVQ4VFdUTDZNRHlINDY4WE5fZw?oc=5",
+     "fecha": "24/12 14:25"
+    },
+    {
+     "titulo": "Economía mexicana crece 2.1% de enero a octubre de 2026; construcción repunta 11.2% en octubre",
+     "fuente": "MAGMA Noticias",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUG1mNjh6cmJ3V21XaVNkeDl6SktJWkJUU1NDdXc4SzBDVnlSR2IwV2lDNktRYi0yZHBOOVdHd0g4eW1kTkhzUXVuSFQ5R0RVRzZNRFF0S1hvSVNGTkw4QUlSdUhRSDEtRldHcEVLWEZrb0lEbnR5cmRtdDI1bDVoZWtFQ29RRlpmTG5MSDBzWExXeURiRVoyOHM2TQ?oc=5",
+     "fecha": "24/12 19:33"
+    },
+    {
+     "titulo": "Economía global 2026: Superando los obstáculos y dando forma a un nuevo orden.",
+     "fuente": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnlqRUhkWDBoU293QUZYOEQxaEVxOVNxYkJYTV9TSUpqellQTE42YW9GLWkxUDVPRlN6eVVLbGxtU0lhT0NLOEtOV0RpUnZMZ2hmUzgwdWlNS3NUTkVSemxqM2tjV0s2UC0yc2xuMDg2bFRMMWUtZGowMzZpRDNZUjkwSkhxLXlQRGVJWQ?oc=5",
+     "fecha": "24/12 21:00"
+    },
+    {
+     "titulo": "Según informa un periódico tailandés: Vietnam ha superado a Tailandia y se ha convertido en la segunda economía más grande de la ASEAN.",
+     "fuente": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbnpOVVZMMGpPLWkxREJteFQyaE1UX2ZleFBkNDgwQTREM1R6QWRnbjJuMmpob2hVNVJxWE5Qc3Z5dnpVSTlXMzFUN2JITnNJQlhqSThaSTB2YlppN0dGckc3ME5zM2ZPTng2RWt5UkV6VF9DV0VrbWlKY0phUEpzRTdRbnU5b3V4ZFk2d3gzNHl2M29ZdXIwekln?oc=5",
+     "fecha": "24/12 21:40"
+    },
+    {
+     "titulo": "China prevé aumentar el gasto el próximo año para apuntalar la economía",
+     "fuente": "MarketScreener España",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkJhUDNkN0N2LVRaeFNyVnU1TWFYNkRVc1hfM0dmc1UzTGhNeUphc213WTdVb0E2ZHIxODNsYzZWc195MUFVTTB0QXpPN0VqNk5DNFlrV2IyWTNqb2p4Tm1MZ2prU3czTGVpT3ZFZGNDSlVHZXNtS0RodEF4SzNmTFpwYUJBc0lyczR5OGNOOGR1bjRqMjY5UDhKME9OUWhfWEZyMEVuRDkxN3BqUThWbzJKX2g3LWx5VXl0N0ozckxxTWpUeXc?oc=5",
+     "fecha": "24/12 22:30"
+    },
+    {
+     "titulo": "La economía socialista de mercado",
+     "fuente": "Rebelión",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YYXhncThYa2FMVzNFWG9KSnZWQ2FlRjVGQ1l2dXV6U1hybGdYelc5MTN4UHBobmhweWtKcXlNZ2RZWmlEeUdoZGZlZmF0WXNySndDODhuMlNvMlA0aWdzQ25oUlF2dw?oc=5",
+     "fecha": "24/12 23:34"
+    }
+   ]
+  },
+  {
+   "titulo": "Anthropic Enters Nasdaq 100 as CoreWeave Loses Index Spot",
+   "tema": "bolsa",
+   "tema_nombre": "Bolsa y empresas · Anthropic",
+   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
+   "puntos": 12.71,
+   "oficial": false,
+   "estado": "Sigue",
+   "desde": "2026-12-20",
+   "fuentes": [
+    "Alto Nivel",
+    "BigGo Finance",
+    "Columna Digital",
+    "El Tiempo Latino",
+    "FXEmpire",
+    "IDNFinancials",
+    "MarketScreener España",
+    "Peradaban.id",
+    "Siete24",
+    "The Motley Fool",
+    "TradingView",
+    "Yahoo",
+    "cwibc.co.id",
+    "immigration-analytics.com"
+   ],
+   "formatos": [
+    "Largo",
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "Gráficos, datos y noticias de NYSE Composite Index (^NYA)",
+     "fuente": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEcFVYSkpFZUZyV0Ftd0xzdnB4MTYxSTh3dEQwUjllcG5iVGQ1LWtwN2VEV2JjQjZUT0RpQXlMbUktcXh5QlQxbi1Yc2JsRDFLVmtSeQ?oc=5",
+     "fecha": "24/12 12:20"
+    },
+    {
+     "titulo": "Gráficos, datos y noticias de S&P 500 (^GSPC)",
+     "fuente": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81dWpfRmFwU1NBWUdSbzBwQzF6Q0dUeEVla3RxYlZKSS1vbkJIaWt5dzhYaWx4a29pQWlTbjZUcENtdGZOTWgxeFJ0c3R6RmJQTHFZR3ZR?oc=5",
+     "fecha": "24/12 12:41"
+    },
+    {
+     "titulo": "Noticias S&P 500",
+     "fuente": "MarketScreener España",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fVjc4b2xLMF9xbjY2VDgwU2o2LWZpWkxRZ3Z6X1FzWW5mdzFqbW5EVHBOUTZHajRIY25hMkJOb3MtNXhsUGdRM19PUlFuMWxieWVWWFRBODRkWTJHRmc5c0lzcjRndHQyUjU4a0ZvbnA4Y25WOVVqdA?oc=5",
+     "fecha": "24/12 12:41"
+    },
+    {
+     "titulo": "Gráficos, datos y noticias de S&P 500 (TR) (^SP500TR)",
+     "fuente": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Qc2Z1bERMNHhGbG5HMldQUzhTSTQwMGhrZUVPcVU3WFlYdTZlbmZEd0ZaOHRxc0VHd1BmM0t1NHdDa19EbUdheHQ4LXkwUlpyRnRTRWhLbVItUQ?oc=5",
+     "fecha": "24/12 12:41"
+    },
+    {
+     "titulo": "Rally de Santa Claus impulsa a Wall Street: Dow Jones gana 432 puntos y sube 3.2% en la semana",
+     "fuente": "Alto Nivel",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKcXlSdjdlaGNQUXVVOEQxOG1VQ2lycDd6MzNZMF85UHlmY1d5UUcwWTdHVXNDaV85SW9tamozUlVjM3hMbUxSdF95aTVLaHMtdlFKbHBiYVI5M2U1V2dBODVTcl8xaXFTRlhyTUdUX0NhQ0ZGWEYw?oc=5",
+     "fecha": "24/12 13:07"
+    },
+    {
+     "titulo": "Gráficos, datos y noticias de NASDAQ-100 Total Return (^XNDX)",
+     "fuente": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95Y1plMVdaQ1FNRjJTY29TQzRaS2tZTzBkQzBTb2M1T2NTMnNSYWFQN1pEaTdBYVdQNmFsRWpUQjNtalotQ09tcHRMSWhNVjQ3b2F4YnNB?oc=5",
+     "fecha": "24/12 13:15"
+    },
+    {
+     "titulo": "Gráficos, datos y noticias de NASDAQ Composite (^IXIC)",
+     "fuente": "Yahoo",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SSTUwLTdtVTNaN04zVzdFWW5SRjR6aUd6QUozUjhkUnBvckVLWDRXS3A3ZXd0dF9wZGxPNDZ1NWVyTmJtRnRHRFhnNk96TDF3QThzYnhB?oc=5",
+     "fecha": "24/12 13:15"
+    },
+    {
+     "titulo": "Remesas cerrarán 2026 en 64 mil 100 millones de dólares: el regalo que llega de lejos",
+     "fuente": "Siete24",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUhkdjdwLUIzZ1hoeGI1MnltXzRaTFdYQVhmbEI2QmQ3WjQ2NHRBQmJZOWt2N1BKdHd3T1luclJfbHNsV0NCU2NSelFkQndacm8zVlMwWElaTWNzZmM4VkZaSW9qSjhqMjBaOHY4OUFUc1dFd3QyWkxWNUFRaGZhTHdFTGJJdzJ4WVFqSTdUcV9MaThtUnhBVUNaWDY4eEJKWUtJd0VhSmhjZGN2MHFwMGI1TQ?oc=5",
+     "fecha": "24/12 14:17"
+    }
+   ]
+  },
+  {
+   "titulo": "Anthropic Insider Gains 89 Percent as Valuation Surpasses Meta",
+   "tema": "bolsa",
+   "tema_nombre": "Bolsa y empresas · Anthropic, Meta",
+   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
+   "puntos": 12.62,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "GuruFocus",
+    "Peradaban.id",
+    "cwibc.co.id"
+   ],
+   "formatos": [
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "Jefferies Doubles Down on Anthropic Stock After Breakthrough",
+     "fuente": "GuruFocus",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnM2aXNJbnVvOFpPZHEtUU9jNGlIZURFcS0zYlR3cjZ5cjczdy1XWkE0bzhsU3dLWkIyWXBDM2Z0ZkxONXNabzc3MGNKa2Qwck1hR0tZLThMYWNGei16aExoaVVvbW5oTkp0WjE5ZHFWZnFmX1Rnc2RtaFlzR0Z2VHV6X1ZkX0Y2bUFxLVNpRFFJN2hFZzgzNUtWYnMweVJz?oc=5",
+     "fecha": "24/12 12:05"
+    },
+    {
+     "titulo": "Anthropic Stock Doubles After IPO as Insider Gains 89 Percent",
+     "fuente": "cwibc.co.id",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uLTc4M29vV3FTNTZxc1dpYmx6ZTlzb0hnZ0dvSmJjUV9aTExjR004T292bTY3YTJsMU0yd1Fyd2hKaURjMTdvRTFKODd6OXNLeXhQY09NNEdWUE12ejlRSDRpeF80cjg?oc=5",
+     "fecha": "26/12 08:52"
+    },
+    {
+     "titulo": "Anthropic Insider Gains 89 Percent as Valuation Surpasses Meta",
+     "fuente": "Peradaban.id",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IS2tHSEVjRGZLUjlUcEpRU2pFTlg2WXB0Y1lVdXNYTTltZzhCTHhWRk13allDSjRjR1RsSlk4NzNVenVRMVpoRC1icU9la0tDQVJjdUVRTHdKSWxGeGJmVTQxQlhjaGlyVEk4REZtcw?oc=5",
+     "fecha": "26/12 09:50"
+    }
+   ]
+  },
+  {
+   "titulo": "Hyperliquid pre-IPO: Trade[XYZ] asegura tickers de Kraken, Kalshi, Stripe y Polymarket un día después de OpenAI",
+   "tema": "bolsa",
+   "tema_nombre": "Bolsa y empresas · OpenAI",
+   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
+   "puntos": 11.95,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "Cointribune",
+    "Criptotendencias",
+    "Cryptonews.net",
+    "Forex.com"
+   ],
+   "formatos": [
+    "Largo"
+   ],
+   "notas": [
+    {
+     "titulo": "OpenAI IPO - How to Trade",
+     "fuente": "Forex.com",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3REpmaGgwUnh1UTZtay0wYlhPekpTUVVtel9FUkpOc3RzNThuSS0zUUJSU3kybDduUDhYbW4yWEhvZF93aXE4MDhrQm5XR0piTDBtZll5WDJMdzVWeHpUVFFPU2JJR2lhS0t4NW5IREZ1SFBjb3c?oc=5",
+     "fecha": "25/12 10:05"
+    },
+    {
+     "titulo": "Hyperliquid (HYPE) Users May Soon Trade Kraken, Kalshi and Stripe Without an IPO",
+     "fuente": "Cryptonews.net",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3N2F0RWYxckhDMjg0ck4zWi0zM0dfVEpHM19KZEVCZWRsTnhObUlYV2VxeHRFWnVNYThHU2J2ckJpTTliVzhxZ00xOUc5Wmt5R2c2aXUyaw?oc=5",
+     "fecha": "25/12 12:50"
+    },
+    {
+     "titulo": "Crypto: Hyperliquid opens trading on Stripe, Kraken and Kalshi, no IPO needed",
+     "fuente": "Cointribune",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTjVKaUxfSmY4bWdWM0s1RTFNaEtRU1NnWTFTQ19wTzc5M1hjOUZibFRHREVyMUdidDFad2tDdWZYLTB0VEkyRWdHVGE2ZlFrX0lFSkNXVHM2bF9UengtU25nN1pKeWRlenBVZTJMMS1aVlBULWpILVIxTWNfeW41VEN0dzRYblZnbmZvYzdnZnZ5aU02LUJENTROUnlMS2pzMm5hVTFPZzlhZw?oc=5",
+     "fecha": "26/12 07:14"
+    },
+    {
+     "titulo": "Hyperliquid pre-IPO: Trade[XYZ] asegura tickers de Kraken, Kalshi, Stripe y Polymarket un día después de OpenAI",
+     "fuente": "Criptotendencias",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VN2ZQMEswc0JZNWRMUkdFZzlGNXFEbmhxZmdyaGN4UWJ2MW9ONXoteS0yWmZlanZrUWhJLWVmOFZOOGJraWItcFhqanVmOGx0TkktQk80ZEpjeklNQWpXLWItWDA3LURRbFE?oc=5",
+     "fecha": "26/12 08:01"
+    }
+   ]
+  },
+  {
+   "titulo": "OpenAI faces $90B compute bill, may push for IPO by spring: report",
+   "tema": "bolsa",
+   "tema_nombre": "Bolsa y empresas · OpenAI",
+   "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
+   "puntos": 11.6,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "Crypto Briefing",
+    "Dealroom",
+    "shattered.io"
+   ],
+   "formatos": [
+    "Short"
+   ],
+   "notas": [
     {
      "titulo": "OpenAI’s $90B 2027 Compute Bill Adds IPO Pressure",
      "fuente": "shattered.io",
@@ -1109,22 +816,29 @@
      "fuente": "Dealroom",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFV6RnRJUnkwcHRXS3c2R1FOdWhQRkJuOVgwekljX2FaT0ZfYW9zczRzNnFjRlZaZUZlYk5CWDZCR3hCSHc5Y2ozcEN6VHJLdVgwNHdqZXRzOVlFZmZYV1VEM2NPU2FZTFJBTlcyT2tLZkU1UXJkY2VXZWp1b1l6WmZURngyVTdmSnM3Y3ZVamR4eU0?oc=5",
      "fecha": "25/12 09:41"
+    },
+    {
+     "titulo": "OpenAI faces $90B compute bill, may push for IPO by spring: report",
+     "fuente": "Crypto Briefing",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNanR3SEpPY3ZSZm1EdEdnV1Exb0JfbHpRUnlsa3E5WmVqR2l6Zjg3MDUxOG1aQjZQSmVkMnA0SV84eF9sUjV3Ym90Nk02NTZGUzhmbFNuWDhCT3hYSU41WGdUVV9HTTd6ekc1VElOVUIwZFJzMkRycTRhZGY4V0wtaHdaTERwMWpGeU5MMDRKM3RNUmN6SUE?oc=5",
+     "fecha": "26/12 09:32"
     }
    ]
   },
   {
-   "titulo": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
+   "titulo": "Coupang vs. Shopify: Which Retail Platform Stock Is a Better Buy for 2027?",
    "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · Anthropic",
+   "tema_nombre": "Bolsa y empresas · Anthropic, Apple, Amazon",
    "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 11.47,
+   "puntos": 11.59,
    "oficial": false,
    "estado": "Nueva",
    "desde": null,
    "fuentes": [
-    "Inshorts",
-    "Moneycontrol.com",
-    "TIKR.com",
+    "Cabot Wealth Network",
+    "Nasdaq",
+    "The Globe and Mail",
+    "The Motley Fool",
     "Yahoo Finance"
    ],
    "formatos": [
@@ -1133,197 +847,344 @@
    ],
    "notas": [
     {
-     "titulo": "Anthropic overtakes SpaceX at $2.1 trillion valuation, shares rally 119% from November lows: What's...",
-     "fuente": "Moneycontrol.com",
-     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYlpqajYtVEIwcDBlUUd2ZjdLM3hNcHJYV1lmblZTNG1QOW1lOFcxb1ZCMWhIRllERDlvYmFTUHMzRmxoRzBYSDh5ekxIYXM1ZzFaSnBfSmVfamg4ZHhYcWtVbGI4LVZRY1gzbU55WWRxV1lfWG1ZZ29XekRZblp4UFRDSTVOamxQU1JNVUxKdTlwQ0pZc0hwZ3V3Zl9QaTZTcDUxOGZZTkozRllna0JkdDctQ2NzY0VQclN0SXJ2QTlsejY1ZWdtbVNjdFFlWTc0TV95eGFfMEZ1RThiVlAzUnMzZnRoMHdGZ2hURHU4WGFuTUJpdTFhbV9CQUFvWnpxOHNhTGtBNi1MZ9IBjwJBVV95cUxNUlNBdXBPZzdscTFMaGR4US1EZ1l6VjJpUXJGaGZ3SnVxVE8zTl9hR196a2dJVTljSkJRSDkyV1piUDZXSzYxU2RXaEpmTjJKcDdxUnpqVHdvUTgweVhLMTNDZVFVZ1ZWeXppbGlOTXNGZW8tNUUyaDF6WmFjQ3B4Vk8yZzFBNGd6bDFQRGxwQmozb0diUGhLZW4wNjdtVDRod2J3Wm9iY3pOejlwVG1EOTZ5NUdPOUdyZ3BRVFdPOFlqNUtOUkVDXzFkdW9QVDZUbEdUVUxHUmRCc0F2czViME1LbVdIMkMyMVZWMEwzVjlpWVVMc21aQnlGdzVRb3U1dFJIc1RoRjJQM215a3FB?oc=5",
-     "fecha": "24/12 22:21"
+     "titulo": "Apple (AAPL) vs. Amazon (AMZN): Which Is the Better Buy?",
+     "fuente": "Cabot Wealth Network",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeHNYSzdPbnFmb1drV3BOWFhVLUhGMUFEXzIzUjZtX0toM2pfQS1waE5MWWo1eDNCbzFfT1hyUE15UnJkY3d1a01PSWptdVdnaUkzeTc5aXRfOVVkdTVfQWdvRFhhRDdQRFNnSzVUSEZfVVhPZUFjYzAwbFFwNjc2Ri1lQjNBXzg?oc=5",
+     "fecha": "25/12 03:26"
     },
     {
-     "titulo": "Anthropic hits $2.1 trillion valuation, briefly overtakes SpaceX | Tap to know more | Inshorts",
-     "fuente": "Inshorts",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQkd3b1p2NVRVUWV2dlBTVmJjR3F1NnhDNDctdlA2M05ibUlYaWdfdHZfZnFCMFNfS3ZETURnZzZTYkdKNXNadVo1M2tncm5Bcm5fSy1FNlNNb2xRTXNLR25Ca2NGU3ltS2I5VlRiZnBZck5pcWNWVVZXYnJ5Vm4yNVZoQXJRRDBSRVk0bVVkSVczcGRUSXdDUjVlajJPd2tj0gGmAUFVX3lxTFBWOEZEWnBmeExrWjlpU0ZIanZ5NlR3XzZfSDlmb1hBdmhiRmVvMnpjTGdudGhTS0dULXc5Q1RpeG4tUkd6N2dsNHRjeUNxbjNWTkJHbTJvMHM0LWphSjlMbDk3Sjcxd0RzT2lPLWJESVYxeXdXTlZWWXJpUGVnUVBkd0FNenBQUU9CaUdROXd3UmNBaDNrMk1ESmtndDNNZ2ZPX1NlRHc?oc=5",
-     "fecha": "25/12 00:09"
+     "titulo": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
+     "fuente": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY2VmMHY4TlBURk02aGlocjV2cXIwRFVwamowOTJhX2J0MTFkelowUXlaSUF1UlA4Ym1kcTRBWGlzcEtiMmdZbkxodE13Q1lVSWNUd2pNWWFrbVNfbzhCNEpGSnJ3c1laT2JIUkdsanJiWnZRSnVkNEk0LUQ3eVoyR0FXdm5qNXliVUQ2NlZZZEVfSXZ3aENjTlJRTktIa3J5VWlDSzhxT2RsTllkQUdtd2J5eTh2OWZqUWl4UDBtTUdoaUdSc2xmckVpaURZRXdI?oc=5",
+     "fecha": "25/12 05:03"
     },
     {
-     "titulo": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks",
+     "titulo": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
+     "fuente": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2QxMjhvaHlXVW4yS21wZ2dvU0YtWXlLbjBua3NnYmVhOWM1eTNRYUtUNVF1elc4TG1ickN0bV9KVWZYRGRqMS1ObS00Z0Q4S2E0UUhHWU1UeEN6Uld3QmJNY3VCeEtkVW5nNndvTk5KU2Z3dXpyM1M4YXdJakFlb0oxV3UwdXV4cnVOLWszbm1mbTRieGR4eHlPWDhNNVdCYXEyM1Bn?oc=5",
+     "fecha": "25/12 08:06"
+    },
+    {
+     "titulo": "Okta vs. Palantir Technologies: Which Infrastructure Software Stock Is a Better Buy for 2027?",
      "fuente": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaV9Ra25TMkM2N3ZhbmlFTExDMTFMUkR6WEtENFV2MGRMVWVYc2h2cU52ekdZUWJSVHlTeGJTRy1DdF91cGh5M1RYeDVtRnQ3eFFqSm9Pck5YbWpHRl9FbGhxSnlsejVZMGs1cUVHWFJGcWF2XzVlaGw4MWQxWS1QYTcyOHdPNnY5bmwwUDE3VkY4d1hOdkZTc0hn?oc=5",
-     "fecha": "25/12 03:50"
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSjBKR1RmZDFocmRUTkNHWF95dUZ6a3ZiakpENmhHajhJMHQxeUZHcHlaY3VlakI5OHRVU1FUVWF3XzhGUFJTYkNIR2tjRGxhb29WVWt2aTNhNk0xRW5ucXdicHMwN1B0ZVpqbVpvbUdCYjVvX09OYng2Zm1uSVRnNFN3b0RGMGlxeTM3RC1ub2NtZm9lQTg2bkg2SzVtYnB1WjNMMDFZYzlKb01mOUE?oc=5",
+     "fecha": "26/12 07:55"
     },
     {
-     "titulo": "Anthropic Hits $2.1 Trillion. Alphabet Owns 13.3% of It",
-     "fuente": "TIKR.com",
-     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVV9rSEUyR2ZYdWxWbklNbFE4MklyaGwxN09vWHBJUnd4R29FdHlKTlZaWVBqYzRzMGtOaWd6Umk1bmYxOUQyTGRkc0pncTByWW5zZmNUYVJLSlVab2U2MlJNTG9pcGx2dzV5YUpJSmNZVVhVWUdmcUpEVWpUWEszeXJpaHdCMFFXM3lYcXRwTVNiUGFfb3c?oc=5",
-     "fecha": "25/12 09:14"
+     "titulo": "NIO vs. Stellantis: Which Automaker Stock Is a Better Buy for 2027?",
+     "fuente": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQc0E5Mm9RMEFwT2ptak5WcTFiRkNIVmN6M1BXOTZGbTd2UUpZeTI0Q2x4T3BWOXZIQnZNZGppVVFrYkVaa19LZmlRazhPaFEzTkZJSVk2TmpvVzNVX3RxWEZHVDZ6aEUxajBxNGx3OTFVNkJjS2gwR2JubGcyQjh5aklLVGc0LTNGMUh6X3VmTDBmc0JTaTJhLXV4VWZ1a18zYzdMNlhOV3B2cUpHVVF4XzBZNGVzai1V?oc=5",
+     "fecha": "26/12 10:04"
+    },
+    {
+     "titulo": "S&P Global vs. Visa: Which Financial Stock Is a Better Buy for 2027?",
+     "fuente": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcFpYN0RNd2tMOWlSUTFWOWE4blpYRmxVQjRMVnhNTGFTN0dYMndZOHBrZlNhNF9XOHdjVGpRS2UycVFRWWw1M09zVHU1V0ZDbGtyTUxrYlBndkFuT3F3SmRnQ0VoMnhhNFQxUHZOVzI5TW9zaXhiQy1qeFhHTzR2YnFXM3I1U0k3SU5RTGZabmM?oc=5",
+     "fecha": "26/12 10:50"
+    },
+    {
+     "titulo": "Home Depot vs. Uber Technologies: Which Stock Is a Better Buy for 2027?",
+     "fuente": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRGxVei1GcFNqYVFlcjJRcnphZ0R5dkE2cGhyaFdYT054NXRwYVlIY3NrbS1QYlRiUjYySG1odUZDN1lYZ1Rjc3h5R1FOWjhwaWRHSEo2R1pERTV5VU5wVnhfeTFTdDhFd1dGZDUyeThZS1FINzh5QzN2LWF1cDVsSmZvX1hCbzc3cDVGSDlINHZRNUZNMDlXOW1sSmlHNTZnQ2NhZ3RFZmV1a2hKYU1wNEtqa3V3NEl0UUNWSllB?oc=5",
+     "fecha": "26/12 11:00"
+    },
+    {
+     "titulo": "Alphabet vs. Apple: Which Warren Buffett Stock Is the Better Buy for 2027?",
+     "fuente": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOR3Z2aEh6bEdHTjdTak9RNVJYREctQkxxTWRvdXdPV0pzNmpyWmw0NlN6UV9JUjRtUzVhak9tV1hoekc5TGhORGNYbEgxUVk4alVPbHFmdDBKdnBwMDZxLTBSdHpwRUZHM29IZEo3a1NiVlktbURwMklhRzVnajc3UmI1czU5bDhiYXFXWmtfQUhYdHBwTWF4RnRYOU9vYWJIVUZBM2NvaEJXTlNjamhOMUFqVXJZLXNoZGRNWFBIejZBTTQtVnlKcVBFbGFnREtidlNWZ21KQklvdWx4MktINHVaS3dTM0J3VGExNw?oc=5",
+     "fecha": "26/12 11:29"
     }
    ]
   },
   {
-   "titulo": "SoftBank’s $500B Ohio data center bet tested by unit IPO pause: Bloomberg (SFTBY)",
+   "titulo": "¡Que en Juárez bajó la inflación en diciembre!, dice el Inegi",
+   "tema": "inflacion",
+   "tema_nombre": "Inflación y precios",
+   "angulo": "¿Cuánto vale menos tu quincena? Cuéntalo con un producto concreto.",
+   "puntos": 11.44,
+   "oficial": false,
+   "estado": "Sigue",
+   "desde": "2026-12-23",
+   "fuentes": [
+    "Gobernantes.com",
+    "Norte de Ciudad Juárez",
+    "Red Crucero"
+   ],
+   "formatos": [
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "¡Golpe al aguinaldo! Jitomate y verduras disparan la inflación a 4.68% en el arranque de diciembre",
+     "fuente": "Gobernantes.com",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0dmgtWGlhRkhjVWVQOVJZNk83TGdJV3J3WkpvQmRTalJKOUxCc0xjWFFVTFBfbExNbEN3NlljVmlIdmhNWDV3cS1CbzIyY0xZeHN2bHVoczRnamc5YUE?oc=5",
+     "fecha": "24/12 13:04"
+    },
+    {
+     "titulo": "Inflación se incrementa a 4.68% en primera quincena de diciembre: Inegi",
+     "fuente": "Red Crucero",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSVV5NDdCb2pDMjVabC0xbmJMR0ZwWWEyWnFVVUw1dVNzd3o2NDhRRnYwa01YSVJyeVBYTk16X1NGYTZkVi02OXd4NmJ1Zy1VLUJRREZTS01BaDhrYUZJLWJyeTFyQ1hVRjM1TENLWGZFaXpjdFk3LVp5eUFYbDJRMUZVQmd5RFFDb0xSOV9pU1ZHTmtF?oc=5",
+     "fecha": "24/12 15:10"
+    },
+    {
+     "titulo": "¡Que en Juárez bajó la inflación en diciembre!, dice el Inegi",
+     "fuente": "Norte de Ciudad Juárez",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTTVoOVVGQlFDdWYtMWdsS29BU2wyanpPN21MV1JDemR1cm0wSUtQUC1sTnJqcnZqTTkxWE1UcGJxSVI1eE9pTWtOYllBRHBuMGJfa09aV2VtQXZvMnF1RERqU2xGa2lYNGkwZ09wU0o3N3hId2RWeDV4SkIwWlhoNmJIOU0yZmt6RG1F?oc=5",
+     "fecha": "26/12 08:52"
+    }
+   ]
+  },
+  {
+   "titulo": "Salario mínimo 2027: estos 16 estados pagarán más desde el 1 de enero",
+   "tema": "crecimiento",
+   "tema_nombre": "Economía y empleo",
+   "angulo": "¿Qué significa para tu trabajo y tu sueldo?",
+   "puntos": 11.16,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "Changoonga.com",
+    "El Comercio Perú",
+    "Elonce.com",
+    "EntreMedios",
+    "Gestión",
+    "IFM Noticias",
+    "Newsroom RCN Radio",
+    "Radio Cataratas",
+    "Univision",
+    "Vietnam.vn",
+    "elsalvador.com",
+    "entreriosya",
+    "iProfesional"
+   ],
+   "formatos": [
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "Impacto real del salario mínimo en 2027: El costo laboral para las empresas subirá un 11,1%",
+     "fuente": "IFM Noticias",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVWxFYjJVc2JZeksxaDdQYzcyQUtpSTllTHdqU3AtR19oakNNTzFCc2dibnFtejhzQVBNaC1nM0xZV3ExR3NWdEJ1ajQ4Wk9RY3hPZTYwUkFkYkNLQzE0WHh0dDVURnZTLTF5cF9sY1J0bEIwVWs1NkI2aEtObEF2NlI4dzdTdkVYMUJfNUJ3M04tUkppanFLaTBpYnhpYWcyek1QeFRZSUhDaUtJNnp0MkJrVkd2MGpJanA4VklGMlpNRVR6cUkxS3dYTU4wbFk?oc=5",
+     "fecha": "24/12 17:09"
+    },
+    {
+     "titulo": "Prepárate para 2027: Aumentos al salario mínimo, nuevos requisitos de Medicaid y ajustes fiscales en Estados Unidos",
+     "fuente": "Univision",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTTVQUTFsZzRCa1FiUEdMdmhnX20xOHVnWllQWmtrYUN3ZXEtbl92MVJuZ01xOVNvNDlUVnZQM1BPclJmUzEzUlZuNUV3YnNTby12eVNWVVZtS01aSmZSUWY1ekkzc2x3enZuWnN3OU9HcFJQaWx2VC1iUVZQLU1YYUVaN1VNVkR2UGFacmlydWl3UjE1T0RobHV0VTZ3SWFidXdOSkpUQ2dTMm9xTGZUclJoUWJYU2pzWEhEWDJQNnFGeDFydUNLai1GOHRoMTM2S1RXREttUUxpN2NzMHZsT2c3TEhYZF9YMFE?oc=5",
+     "fecha": "24/12 19:10"
+    },
+    {
+     "titulo": "Así quedarán las pensiones en Colombia desde enero de 2027 con el nuevo salario mínimo",
+     "fuente": "Newsroom RCN Radio",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTWRLRkgtQm1DX0ZmdzdNWXZ3Z1JaTDJsZF9GWkdOSzVaUGE5NFhVWTNUbXVtTFhRWDhuLTBucVdNZEZhVG1UVHc5M19rZWpmcmRlT01Gc0FVZmQtY3V5bUo5R1Z6ZjZKREt2ZkF0aXVpbTk2bldnc3RDUjhCVVNycU5qSXR2blRFSnZHZ0Q2MVlyR0UzRWlfRU1qSjJVWDY4MTE3SDJudGlBeno5NnNZYl80YlFpRG1LR09wMHZSUjlXclE?oc=5",
+     "fecha": "25/12 04:02"
+    },
+    {
+     "titulo": "Los 16 estados de EE. UU. que subirán el salario mínimo en 2027",
+     "fuente": "elsalvador.com",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT29CdVpfSUtVMTk0UVBWUXJINjlHMW50UTY5OEFITDhadjE0b2M4dHNDSm1uSXBUZElDQmgyMWJRYkV3UkhyNlJaVFVOcEtFUXVLVGFCbnhKNXplTmtNaVNES24yMlhHc2pkVmxlUVZDeTlzc3EwYXhZYTRISkZtWmxvcF9fZ0NqVkFBWlZmOFRaNG43R2xRZ2hn?oc=5",
+     "fecha": "25/12 09:17"
+    },
+    {
+     "titulo": "Cuesta De Enero 2027: Cómo Organizar Tus Finanzas Tras Las Fiestas Con El Nuevo Salario Mínimo",
+     "fuente": "Changoonga.com",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNS0RqbGV1bmR3YUhfLUVrSmNwZUdQM1N1bWt4NEtMUHdRZHE2UGVoTkpGSHJOOE1TYjRrMkJNcnVDczdlMGVQS0kwUUt3RHAzR1gzZXZLczJsVVdDRzY5UnRiVDNhWF9tb3MtcGh4NjRtM1pXY3RBa2RjbVhCeDZqWWR0QnJ4cnNxMk9XeVhpMlVqM0dRN0pqbHRKQ25Wa0d0Rm9uUEcyY2lGN2hVeERtbkQyeU1OYnlfSTBtNGViZmZhRDM3Z0FV?oc=5",
+     "fecha": "25/12 09:22"
+    },
+    {
+     "titulo": "Salario mínimo: cuánto se cobrará desde enero de 2027",
+     "fuente": "iProfesional",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRzZacVhuTk1taXpIVC1UckZPcVZWSWhLTkhCQVp2a3c1MEcxRUVwS0dVZU1LbVNQQ0cyM0lYQ2cxWUcwUlh5MEViZUw0VnhZN0lCanRsMTJ2TFJtSDlSRWVrTU1pbFk1dlhjZ3hBNkdqX1JHeVM5WGwxOXNzM0Nnajd3TE10blhFanR1eldiTVNuQzZoT3N2SHNnZGU1U3o40gGmAUFVX3lxTE5Fc1lzU1h0QzMyaWFBTnRTdlRBeVhfUlRWajN5S0FtYkRXSlpVdllMTWxqMkpPbk5sZF9Wb183UWNHc0JsWHdJRUpxaHdXQTUzY00xVkd6VU55MWgyM1JMMHBRVmFjTEtmOWU2SExWNGhCcUtqeTJCQzlUWnpSZ3NsUG9wVnZuM3lBWDNZbk8yajdrU0hFRm1CbTVXMkdIeGFERk1JQXc?oc=5",
+     "fecha": "25/12 09:35"
+    },
+    {
+     "titulo": "A partir del 1 de enero de 2027, tanto la prestación máxima por desempleo como el salario mínimo por pérdida de empleo aumentarán.",
+     "fuente": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORDdoaGhIZndiQTJuem1sQ2dDTFh1SkRCcVM4OFFyRVp2aUNSSXN6dFFZUzZPNXNYUF9aYldfLV80RlpUbDBZVWJ2aVFqNGFodnNOR0dtSkY4azRSVTY0UEpvamhBX2hBQ3p1RUVxRWFIUGFNeUt3a2lxZFpSakh4Yk80R3lWMGtkbGtwRXE5clhkN05GZElOeXI1ZEdxTHR5a3R3QQ?oc=5",
+     "fecha": "25/12 23:31"
+    },
+    {
+     "titulo": "Sube el salario mínimo en 16 estados el 1 de enero: cuánto ganarás por hora en cada uno",
+     "fuente": "El Comercio Perú",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNX2tWNDdjUUp6RWk5V2I4aV9tb0p4X3pYRThwT0pnWDNWdDd0aVRkOW5DZ0VRVkhqdXE5NWNPSi1icHFBSUFPZmtTOHlnaDg0eFlzMHJ4TG5naGxDcWItMlV6VzVWc01NNzZ0bXh0eDI4SnBuaG1YY196cHVaNTFkUFV1ZWw5ZEdPb3liZFo1S08tbkdzQVU4bW50R0Y0Z2xfS1VjUWpZUGllYVJHZ2l6cGo0Znp3YnVGaWtiWHpDSDJ1SEpNS2Vlb2Q3NENQaC1SZXd3LWJ1bWc5U1NGN0I4UVc4bHdCN0NWZzJibi1vcFdOM2M?oc=5",
+     "fecha": "26/12 00:11"
+    }
+   ]
+  },
+  {
+   "titulo": "¡Cuidado con tu aguinaldo! Fraudes y extorsiones encabezan los delitos en México",
+   "tema": "inflacion",
+   "tema_nombre": "Inflación y precios",
+   "angulo": "¿Cuánto vale menos tu quincena? Cuéntalo con un producto concreto.",
+   "puntos": 11.14,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "anews"
+   ],
+   "formatos": [
+    "TikTok"
+   ],
+   "notas": [
+    {
+     "titulo": "¡Cuidado con tu aguinaldo! Fraudes y extorsiones encabezan los delitos en México",
+     "fuente": "anews",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdnhXWGVyWkhPZTVhRGNGTW5BNTJmUDdSUnpJS294MUgyZGF6bmxRTF9MZ01XYWJ0eS1feExkN0ZiNGZwc3lWajBidVgxMzhySXFCWHQtYU1paGptMGctSG5VRUVkdGZkZi1yVFBib0R6RTZNOEsxU0tRR1lIdDdZMVFBZFZmLUNuVEhDbDhJTk1GTHExVnRXakxNc3U3dG9jZVRkaGt3NEE?oc=5",
+     "fecha": "26/12 09:44"
+    }
+   ]
+  },
+  {
+   "titulo": "Should You Forget Micron and Buy This Other AI Memory Stock Instead?",
    "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas",
+   "tema_nombre": "Bolsa y empresas · Nvidia",
    "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 11.34,
+   "puntos": 11.03,
    "oficial": false,
    "estado": "Nueva",
    "desde": null,
    "fuentes": [
-    "Bloomberg.com",
-    "Dealroom",
-    "Seeking Alpha",
-    "The Edge Malaysia"
+    "AOL.com",
+    "Nasdaq",
+    "The Globe and Mail",
+    "The Motley Fool"
    ],
    "formatos": [
-    "Largo",
-    "Short"
+    "Largo"
    ],
    "notas": [
     {
-     "titulo": "Masayoshi Son’s $500 Billion Data Center Bet Tested by Unit IPO Pause",
-     "fuente": "Bloomberg.com",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdU54bVloa3NGQmdHblQtTWNnS3NnMlNrbDdseXBxdHhCRkxiQkZTeWxIOXdJRXJhVU15TG1CSGd5M2dVUDJrYnZiUmo2LWlmY3BZSWZ4aUp2T2czUnFGOUs1RnpsbVk0eXdqd0xORTFhbTJFY2F2bTJDdHdNQU1hVlhsXzY4VWxsMU5BYjhHTlM5RkY5NVdyVDhrbk85Q041cEl1VHdkQmpLR29Bby1xVE5OTFQyZl9RM21Vc0Iwcl9LbFdERmQ2Mw?oc=5",
-     "fecha": "24/12 20:03"
+     "titulo": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
+     "fuente": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaE5rNGtVZ0FMRzNhYUhYVDNqY2lvTkkzV3lTOU1uSm0yWTRaTlY0WE5oNFRmVlVsS09XMWpzVFFLdTVEWmhRc0Zjbk1ObUdUXzZzU015X09hNDlwWUdxTy05N19CWHc3YVBIUklUNnpRYlJoaE9jcVVxNnVqeTBhbHpYQUdFeGlxZUJvX212M2MtMVZBY3U4S0ptVG5GcHNaVmhKTUxGWHFHUDZFaW9hVEtlOS1EeU8zR0IxUmstQzg3NmNTUHRiYnN3?oc=5",
+     "fecha": "24/12 12:45"
     },
     {
-     "titulo": "Masayoshi Son's US$500 bil data centre bet tested by unit IPO pause",
-     "fuente": "The Edge Malaysia",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80Rm96MzAxNHhranp3TEUxdjN2RnBrMEh2c00zVV81Zk5qajdIRXQwOXJZWXlUZDJTS0dka1BTM0NNUVlqRE1zZnQwNU45a0NT?oc=5",
-     "fecha": "24/12 20:34"
+     "titulo": "This Crypto Executive Just Warned That New AI Stock Listings Could Prolong the Crypto Market Slump. Here's What to Buy Now.",
+     "fuente": "Nasdaq",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaTNxYUpoM0tTX2tQQVJ6RnQtWWJoRm9KVmNWQ1ozb0xlNmNzS3F0TnBjTWNvdXpVbTNGTVY1WWhzNkZrVlFwS2dGX21uSmh6aExfVmlRTEg2SWcxczR4cjNvNElQOG1WaWFUanZ1b1l2MkNVX000VHlHN1pTbEJueGZBX1FETklMS3lsLWJHS29PR0lpNDZHaWdlS0hZb0diY2YxeDFDbThUWU84eUNHbEhGQUo5Q1FubGktMm44SQ?oc=5",
+     "fecha": "24/12 13:20"
     },
     {
-     "titulo": "SoftBank's SB Energy IPO pause tests $500B Ohio data center plan",
-     "fuente": "Dealroom",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWm9kQnAwZmVrM2ZxaUJqMVdlcGJnS2JuTTlvLUVjWDZPSk5wd0xqN01FTjFUb1hVUEx4SDZjamw5SWZBY1QwY3JLZ012ckNxQkt2SXRVMFBQRF9pSHQtMDktTUFUeWhuRUdJRHNzM0M4SU9GWkhNeDNscGt1dmVldnZ0OXdWSDJOZ0FrV25PT0I3Q2JGQ1BSUE56QUpmUQ?oc=5",
-     "fecha": "24/12 22:32"
+     "titulo": "Is Nvidia Stock a Buy Right Now?",
+     "fuente": "The Globe and Mail",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU2c4bVBVNkpLeTVVcVdobkZSZTMya0lQUno1RkN1bHdUUVdSc3Z0Zmx6ZG0xVXBEbkhDMTEzaVE2ZDdiT1hTN2pMWmpPclF6SmVxMzJPSzZEOUtPOWpPeVV2Rm81SlFlU0ZLbG1hUzlidFZIVGlxdmxndjdmQnpqMy1YZGxDdEVSdFJOc3o5MFNvT0Flbmd5YjV4UWg5RTRtR2ZXZmNMQWdDVHlicTJFRXBsMW5TaVdE?oc=5",
+     "fecha": "25/12 05:20"
     },
     {
-     "titulo": "SoftBank’s $500B Ohio data center bet tested by unit IPO pause: Bloomberg (SFTBY)",
-     "fuente": "Seeking Alpha",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQWhXR1dxWGdrYktJNkdMMDRPV29mUU83TXF1dW5PbHg3ckpUYnF3dHl6MzhOWE9KVW92MjR4MFg1RkdyMF9vVlZYSkNucDNxNGgwbGVyZkR0ODFBd0Y5cW5pUFdrTF9rYkVRYkh5X080U0dja2NjVTdDX2hJelhfQWlXS1N4YlJfWkZKQWU1NVpiRjVOMWExOVZVU211Vk8xcVl6YlYtVDdjRHN4?oc=5",
-     "fecha": "25/12 11:22"
+     "titulo": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead?",
+     "fuente": "AOL.com",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoSEEyTXp5MHo1MVhWNGJFaWU2ZXdxRmdOMkpKVzdQMXBFTldkS1ZFNEhSUHdjclpZZHpWczlyd0JXY2h6bVBDUTRhczlHZkU1czhET3ZsV2ttMVY3TENzc0hMQ1J2d09fZUxMSExWZk9pMGs5aDR3Mm5R?oc=5",
+     "fecha": "26/12 04:22"
+    },
+    {
+     "titulo": "Should You Forget Micron and Buy This Other AI Memory Stock Instead?",
+     "fuente": "The Motley Fool",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTnczUzJvSEJyOHpjZ09uUHpmRDl2UmhjeUszUWpFZEt1ZmZSc2hWblMya3FWYUdZUUVadWFzd3RqckpIQllkVHlzY05xX1pURFYzaFEydnZDa0wyM1ZxMWRldVNPVmIxeXN1Q0FlOGN3VUVqaVQwM3JyZGU0X1YzYkE4QTRzSzN6bGt6cnE1RWozcU0wbWF3VGtzMEswc2lNQk9scmUtSF8zcjBvV0h3?oc=5",
+     "fecha": "26/12 11:15"
     }
    ]
   },
   {
-   "titulo": "SpaceX Caps Landmark Year With Record $85.7 Billion IPO, First Double Starship Catch and a Pulled Tesla Deal",
+   "titulo": "Xanadu Quantum Technologies Limited (XNDU) Stock Price, News, Quote & History",
    "tema": "bolsa",
-   "tema_nombre": "Bolsa y empresas · Tesla",
+   "tema_nombre": "Bolsa y empresas · Nvidia, Anthropic, Apple, Microsoft, Tesla, Amazon, Google, Meta",
    "angulo": "¿Quién gana, quién pierde y qué significa para alguien que invierte poco a poco?",
-   "puntos": 11.23,
+   "puntos": 11.01,
    "oficial": false,
    "estado": "Nueva",
    "desde": null,
    "fuentes": [
-    "BigGo Finance"
+    "Benzinga",
+    "Business Insider",
+    "CNN",
+    "CoinGlass",
+    "Coinpaper",
+    "Google",
+    "Rankia",
+    "StockInvest.us",
+    "TipRanks",
+    "Yahoo Finance",
+    "Yahoo Finance UK",
+    "Yahoo! Finance Canada"
    ],
    "formatos": [
-    "Short"
+    "Largo"
    ],
    "notas": [
     {
-     "titulo": "SpaceX Caps Landmark Year With Record $85.7 Billion IPO, First Double Starship Catch and a Pulled Tesla Deal",
-     "fuente": "BigGo Finance",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xNjAzM2NFcGV5d0VBLU9LVHQ5ZGllU3dJMzVENGFDblZmeXRCeGJxN0VQc1BhSEtWR0t1N2JkaUF4NzQyYlBZRWVDRXV2TWNyQ3A0aWhuSTQ1ODZKRG1hT0Jic2s2U09QYlhZOUxVZTk0Q0lRVUE?oc=5",
-     "fecha": "25/12 11:35"
+     "titulo": "Datavault AI Inc. (DVLT) Stock Price, News, Quote & History",
+     "fuente": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CRXFNY0VWcHZKWGlQUTBEMmZkbmM5bXpUaGFrQTNEVFJNV3E4a2FCdUxwZUxZT3ZoX3F1dGI1S1lNOXI1SDhlWkVLRUJUS19zb1E?oc=5",
+     "fecha": "24/12 11:59"
+    },
+    {
+     "titulo": "Meta Platforms, Inc. (META.TO) Stock Price, News, Quote & History",
+     "fuente": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mWDAwekhhbFJwUjZMLTI2NG1UWEphZVZISlN5dWE4TlA1YXhZVXVBZUhKSG11ajAwTUdWeVlfc3I1UjFOcVd2eDNDWmFSUEgyOWs2UGNB?oc=5",
+     "fecha": "24/12 11:59"
+    },
+    {
+     "titulo": "Microsoft Corporation (MSFT.TO) Stock Price, News, Quote & History",
+     "fuente": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByeG85WUo5YTRjSlB5MHpqM3RwOTBXLUctMHBLeGs3c0l1d3VEbnhub2lwSW9yZEh2MW54M1dWZmZJeXVQdTg3bUJ4OWQ5dzZQNVgxWE9n?oc=5",
+     "fecha": "24/12 11:59"
+    },
+    {
+     "titulo": "MDA Space Ltd. (MDA.TO) Stock Price, News, Quote & History",
+     "fuente": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04TEJDUmowUERTaVVqcUZ2WE12UjRnLVZmRjNiRThvS0RmazBoTmVYbU9ULTI3dFp4UDVYVG1yMDdSRjFYNXVnd2F1MjJVN2UtVDloZg?oc=5",
+     "fecha": "24/12 12:00"
+    },
+    {
+     "titulo": "WELL Health Technologies Corp. (WELL.TO) Stock Price, News, Quote & History",
+     "fuente": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NSXowaWdQQUptVk9zMTJyR0J3M053UGp6Y0I5cDk4clRJb3BtcnNtV0lxQm12bUs1U0VwamFlcHkyelpQWUJaWE9jSEVmSkhGUUIyVHhn?oc=5",
+     "fecha": "24/12 12:00"
+    },
+    {
+     "titulo": "Tourmaline Oil Corp. (TOU.TO) Stock Price, News, Quote & History",
+     "fuente": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56dzdzLTRYbmRJNTczNFFvcURDSnJBdU5VRTVqNFctbVpOd2JGUk1xdENZMzI0VmFCdFhBY3I0UjNqb2todUg5S3Z5UkpwMXpNR2d5Nw?oc=5",
+     "fecha": "24/12 12:00"
+    },
+    {
+     "titulo": "Peyto Exploration & Development Corp. (PEY.TO) Stock Price, News, Quote & History",
+     "fuente": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iTE5mZlZSTlhFQ2NEY3R3X2txeVYxMXJfYmlfNHcxbzJfOEdaQTVvWEhYZXQwckt5UGtMWG1DT3FESzZaOF83X3JPLVNzQXNFS3RaZQ?oc=5",
+     "fecha": "24/12 12:00"
+    },
+    {
+     "titulo": "Exchange Income Corporation (EIF.TO) Stock Price, News, Quote & History",
+     "fuente": "Yahoo! Finance Canada",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE14NG9mMDdJR0hRenJubjFGZlJDNDY0cVVMM3hJWWZxWGRCSFVxTUpRRzh2cVNFSGtDRzZGMFJXQ0d6M3RKWEpOOGs1QW1fUTNEaHdzYQ?oc=5",
+     "fecha": "24/12 12:00"
     }
    ]
   },
   {
-   "titulo": "Cabildo aprueba presupuesto municipal de más de mil 60 millones de pesos para 2027 en San Luis",
-   "tema": "finanzas_publicas",
-   "tema_nombre": "Gobierno, impuestos y deuda",
-   "angulo": "¿De dónde sale y a dónde va el dinero? Divídelo por persona.",
-   "puntos": 11.22,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "Agencia Oaxaca MX",
-    "Antena San Luis",
-    "Astrolabio - Diario Digital",
-    "El Economista",
-    "El Imparcial",
-    "El Sol de México",
-    "Infonogales",
-    "La Tribuna (México)",
-    "Mi Punto de Vista",
-    "NNC.MX",
-    "Nota Tamaulipas",
-    "Nuevo Día - El Periódico de Nogales",
-    "Plaza de Armas | Querétaro",
-    "Pulso Diario San Luis",
-    "UnoTV",
-    "Vallarta Independiente"
-   ],
-   "formatos": [
-    "Largo",
-    "Short"
-   ],
-   "notas": [
-    {
-     "titulo": "Congreso de Hidalgo aprueba presupuesto histórico superior a 81,000 millones de pesos para 2027",
-     "fuente": "El Economista",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQmE3Sjc2SWFDRUZoMnRwUFgzTHdwQ3EyRlZIdFBkM2dlTkRkZ3dqMGE0Wnh4WlVyUjEzTTRmZ3hLYWJjbE8wbWl4Y0tQSjY2QzBLOHFJLS1rdDVtSjdnemE2a0JZZEdVVVRnZzBILVdXbjVzaE4xaHVyNVNmMHpocEhPdFJBenlrTkJqYmJPSG14WVItR2NYSzFzSHJpQXhOdVRGLTBQbTFQbW41bnB5aWxsU3pEc0pOTlE3b0lsMm1DN29OaFFxNkhsaFlNdkc5blRfLWxB0gHbAUFVX3lxTE1CZUFMc0VIQkZ0ckxMRWtXSzdMZllaZ21pY0RUcWhwaFJNbldsNms3T1VFM0tJQzRvQUdFZUF5a1JRREtkU1IxSWNaQzAzbjIxc2ZmazR5S3NmWHg1S3lwWWl5d2ZyRlpqbHZ6eHEyUEpZTlM2Q3pVZWdfYzdiY0lPOFFFZm5DLXBYUTlLMmlESldnUTdQQUxUcmREYkFac3RtbmR0WmFwRHhqdXVjeHNuVnBjME9uREgzN25IT2owaVM1aFhQYUk5SFA0QmNDMDBBb05nelllLTlHUQ?oc=5",
-     "fecha": "23/12 15:13"
-    },
-    {
-     "titulo": "Oaxaca incrementa 6.37% su presupuesto para el 2027",
-     "fuente": "El Economista",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS3lSakR6Z1hCZmpLMjNhbDZkeERyU1cxaVVyVG1kMVVrZVN1X29nYkl0Z1VvODNlRWxzUVUxcVEya2s3OEg0UmtHMEl0bFVVSGhvWGdjU3JqUGF2dmo5WkZfMllpNlAtMzE1V0U1YmRsZjZRUS11NTB2ZU1CUnVXTjh0c1RZNi14RDJyemhMbjM3bHQ0OVdCLVVzc9IBoAFBVV95cUxOdnFYNDd2T3VtUkE0R3RUaEdaQkREdmd5NFVWenNObGlZdzF3U3diNWdXVFRuM182ME93TlF0SGJ3Z09DMVZ1eGFHSHZ2MU1ram5HMjJNbjFIdmZuMlRyUmg5VzhWWWdBalExOE1scVF1ZXAtNE9zN2ZBYlBWYUFzQzRndnhaVkUzWFRydVdDNHRwX3JtWktibDQwd1hFQUZS?oc=5",
-     "fecha": "24/12 07:00"
-    },
-    {
-     "titulo": "Oaxaca aumenta 6.37 % su presupuesto para 2027: Andrea Acevedo",
-     "fuente": "Agencia Oaxaca MX",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQndabjI0LUZyU3BBM0UxWi0yVGdLa0F0Z1ZhbHpNMmowTWNSNUlkbElmUXlycVI5RzA4Tk9BRDNRaEw5U2EwdGJYSEwyOE9UVzk3WnRGd3NJYk5rZW1ud1pYdHU0N0VDMFdzVlE5cERSNkNodkptOWM2cUNfbVFLREhKYU5TblZQbVNWSDFHNXJ0UQ?oc=5",
-     "fecha": "23/12 13:48"
-    },
-    {
-     "titulo": "Cabildo de SLP aprueba presupuesto de egresos 2027 por 3 mil 800 mdp",
-     "fuente": "Astrolabio - Diario Digital",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQm11UXYwU0hJOWlveWk2aEhfLUZXVWJidUpVVDEyVEEwLTZQRFZPVzRZQ0FYQmdOMlRNU0ZMVk01bWZUOHBWQnppWms5UmxoVllQS3A5SUpTbE5JNUxJOUllY091TjFaOU9XZ3Y5bFB1NG1rRThpaGROYmdtbS1FZDNXeDhvWUF5TDNXR2dKOEtJdFR5M2d5cVpBUTFDMGxR?oc=5",
-     "fecha": "23/12 13:52"
-    },
-    {
-     "titulo": "Congreso de Hidalgo aprueba presupuesto 2027 por más de 81 mil millones de pesos",
-     "fuente": "UnoTV",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObEc0eUVTWlJXdFdTQmhMSWJZUWsyUXVKSlNvQ2hXNHdpbWRBbUFNRWxTNXdZTFdKZTRaWGMyb0NhTW54TG91RF9EVV96cGNtNDRtMDVoYUNDQXZMOWxMbHRqSThsWEtnblRud0ZLcVBtMDR1cTNPbjB1OGdQejg0MXRNQ0xKY2FVd2sxWGh4Z1MwSEZMUFJwOXJlSXpzeThRSzRVNTl1YUFWYVZKZF9wMFVSRmFPYzhDYVdR?oc=5",
-     "fecha": "23/12 13:55"
-    },
-    {
-     "titulo": "Gerardo Peña Flores critica aumento de 3 mil millones de pesos en servicios personales del Presupuesto 2027 de Tamaulipas",
-     "fuente": "Nota Tamaulipas",
-     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVmlKT0NVVzQ0RHdvWjFuSVRoaXMyZTBWejVHczdvYUI3bnJkcGhNYVdNWVFNc0tpWDhiNVdOaUVieERNWE1tam0zTnIxMUVuclhsZ2lPR0RyVVFCOW4xbldBNDRiN25jS0o5NnR2MXVzMGhyT2J0Mm5DTHFkdVg5WTRmdktST245enNqUUxtOGVLajVCaGg1UDltckRTaHhQOHZvVGpMM3phTG9DQTFrSktsaTFZa1hUWTNHNjFOVnU1RG1mNEVJUjZvVkZIMUVTSFliaGlvRTBvc19PbDRyMlpoMEowMm13UjRLZ0d2dWlwQQ?oc=5",
-     "fecha": "23/12 16:00"
-    },
-    {
-     "titulo": "Aprueba Cabildo de San Juan del Río más de mil 870 MDP en presupuesto de egresos 2027",
-     "fuente": "Plaza de Armas | Querétaro",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zc0hIRWI0Y3A0TlpZRExVX1RxRFFVazZBUk1ka1czbmVRNUhxNkg0eFFpRTVpM1VtdmdPYkFoeUVfOG1GQXNYM2NTYTU5WndUMlQ0YXVOek9EdFdKZ1RYeDg3TS1PTmc?oc=5",
-     "fecha": "23/12 17:24"
-    },
-    {
-     "titulo": "Cabildo aprueba presupuesto de Aguascalientes para 2027: estos son los proyectos y servicios que recibirán recursos",
-     "fuente": "El Sol de México",
-     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVEN6MWVjbV8yY3ZPT013SHRBdkRFcGVmMXdRUnJwOVhyVWhmV1U5dHJReUdwYmU5QkhDSlphN0FGLVg3amFoc2E0cmlmTHpOR1FYUjl6T3dfbTA2cGxJVXNOZmdlWFQxYmhuZ2FacXkxWVdzSzdqR2QwN2xNZVJSX2cyLWVPV0xDZTRLNVlXeC1MX0lEWGdvWjJkQnlFeEItYjdUanpyY1JGc21JbExkYXI3UDg4NEFqVUdEZ3hJUm1kblQ3aVlzZjItMHJwcTZRR2lBLWt3Z1ZqQzZ2cktxNHBaMGxhelFxOHg2c3N6QXM5YnRaVTJ2U0pPaw?oc=5",
-     "fecha": "23/12 19:52"
-    }
-   ]
-  },
-  {
-   "titulo": "Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+   "titulo": "Precio de Bitcoin hoy: BTC cede levemente y se sostiene cerca de los USD 50K este 26 de diciembre",
    "tema": "cripto",
    "tema_nombre": "Cripto",
    "angulo": "¿Cuál es el riesgo real y cuál es puro ruido?",
-   "puntos": 11.1,
+   "puntos": 10.6,
    "oficial": false,
    "estado": "Sigue",
    "desde": "2026-12-21",
    "fuentes": [
+    "Admirals",
     "Altcoin Buzz",
-    "DD News",
+    "Binance",
+    "Bleap",
+    "CoinDesk",
+    "Cripto247",
+    "DiarioBitcoin",
+    "FinanceFeeds",
     "The Block",
-    "TradingView"
+    "TradingView",
+    "WEEX"
    ],
    "formatos": [
     "Largo",
@@ -1332,48 +1193,111 @@
    ],
    "notas": [
     {
-     "titulo": "Binance sees outflows stabilising as exchange returns online after $6.3 billion heist",
-     "fuente": "DD News",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWjNtYkFEMmVUUDRfZlNGVy1BaG40NnNsaGdOSTJ1SnVYVHl4TTBvN1hWRmQ5YWRKR1I2MlhTbnVnc0k1VUJFZWY4dW5taEQ4ajk1dGZINHZLQmJ2UUVrN2hpbTBXTC0yRFlad3B6c2pMcUROdGttMzBhcG1oWGZMVTZzNTBDQXd3aXd2Ni15MmVwRVIxXzdVcTJTLUliXzJEU0NydWV4bVZib2xmQk40?oc=5",
-     "fecha": "23/12 13:22"
-    },
-    {
      "titulo": "The $6.3 Billion Binance Hack and Three Major Shifts That Defined Crypto in 2026",
      "fuente": "TradingView",
      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdGJZZERKVzZYN0ZBYmxoVXZtZlMwdXF1YkFmS3RjVFltU0lkTElWMHhOZDNsV1lxd2JjVXhtZ0x5Y0VTczdvWGtCYVJTZThHZjNHbDJmZHV1S3VHeDd2OHpXdy1GcVR3ZFBJbktDLUpqNjJqVTRUeXdsWWNNSW4tNDFMMUNUcVBHWE9HUkFXQzdxZDJGNU1La1NlWmJSb29SaHJscE9pM0MtVzdWcjdFYjF2UUM3NTF3M0VJZmdsSjdUWXVUSEkzdUZLSkFZWHZlWm9OOVRVcWpvVTdT?oc=5",
      "fecha": "24/12 12:22"
     },
     {
-     "titulo": "Binance Hack Drives 65% of 2026's Record $10 Billion Crypto Theft",
-     "fuente": "Altcoin Buzz",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HcXJXMXktcmNtYWxOOWY2cnNQWGMteDB0S2pLSGMxQzQ0Y0gtMlRHUVY0dFg5bC1mbDRGcWhaQ3lGWV8wV3I4aEl6ZFAxbWlrOTdNTHRTMWJBdDV1ZnNmeA?oc=5",
-     "fecha": "25/12 12:23"
+     "titulo": "Bitcoin a MXN (BTC/MXN) hoy | 1 BTC a MXN: tipo en tiempo real y calculadora",
+     "fuente": "Binance",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6OTE4SGR3WmhOR2hBT2JYTmJxM1VsMmt3ZmYyc1pTZHlBeWxKdENRMzBMVlB1cEh4d0lONXJjSEVCRnA3VkY0bS15eXk0NWVJaDdzRno0WQ?oc=5",
+     "fecha": "24/12 16:42"
     },
     {
-     "titulo": "Crypto's 12 biggest stories of 2026: From bitcoin's bear market to Strategy's BTC sales, tokenized stocks and the $6.3 billion Binance hack",
-     "fuente": "The Block",
-     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOd2p4UjhHZUNRU0dqaHRQb3ZqZHRQcVpkTnNjRnVmMkJ1RWRQaDV5ZGp1V19WakJXOGJCVV8wcE1DeGpuVGNQTWFkUC1acG9PY082Ykw4WjhjQ04xSXljay1MUlRoOFZSeENWQWxUMDVWenpRVVFOMDFkT2xEanI5SVpTY0ZCd19fSVZwWXpFNEItX2JrUGFSMlVrVVB6TGpvallfQkF4LW5PdkExTEUyV1B4aFFRODI3X2JMSjRKZzY5SV9uMHpFYzk1SDNoYXFublZyZzZ3VkpIcFk0cVJ2TG1zcWhUSWZMM19EbnhPQ1NqREZucExfdy1nWUtuazI0SEZSb1V2amJUcDZraF83VmxtOGF1UzA?oc=5",
-     "fecha": "25/12 13:01"
+     "titulo": "Bitcoin sube 4,8% mientras el interés abierto en BTC cae en la semana",
+     "fuente": "DiarioBitcoin",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFU2VzgyMVRzel9tb19JUlp6Yl9tVWRmV2JNRGVpSHdqWi1hTWkxU1FmM0JQTzRkZE9qUkNRSmVUR0xxVEExOFZ5TkhOQzNseDJPSnRSdUFwRThtR1FSQVFfRVZ6M3l1UXNzaDZxWnZ2SUtLZnNaZmNmc1h2SlE1ak04a3RjSGZNdUpkYy0xZEw5S1M3bGduUVFvOE43OGFnWnRId291TEdxNW8?oc=5",
+     "fecha": "24/12 17:00"
+    },
+    {
+     "titulo": "Bitcoin supera al mercado, pero cae el interés abierto medido en BTC",
+     "fuente": "DiarioBitcoin",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVldyVVdVYlFTTFlkMG9DSHNhZ3ZOa3JEMzZNeFBfc0R3YWw1UnpGLVRXdy1fT0l3T0R2azA1WDFtN2R5bWRIQ2NRMlJpTDNycVRzaS10ZlcyRmdGN0RvQWNtd2xzaHVVRkxGeVBaWlhFOE4yQ0d4cDF5YkJ6MElHWjFQYlFjOHlhNldxZzRNY1B4ZTU4T2VqUlZCWVRkNjlzWG42RFFEQkU?oc=5",
+     "fecha": "24/12 23:00"
+    },
+    {
+     "titulo": "Precio del BTC: el bitcóin se dispara por encima de los 50.000 dólares en un repunte navideño",
+     "fuente": "CoinDesk",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU1NhM2xVWk1OM1N2UWFaUlRSUXBQRlQxaDhURWpfSU9lOWFkaGRZWHk3XzZWWnhTTWJLV1VYWFNtWWJaVTZGZjJmMHVfeGxIbThFVG1ncV9YTHpCYm1PbHNNQUZ5VXp0bGFVdXhDSWFSdkRYZWJDOFUwdmN4c0JMTDlDS3JqeGFuU2lMU0Q5aElEal83U1F4WERQQTRTMS1wTFJ6MHQtQzZtSjhzX2F6YU9sel9Tdw?oc=5",
+     "fecha": "25/12 00:12"
+    },
+    {
+     "titulo": "GER40 in January 2027: The Dates That Could Shake the Index",
+     "fuente": "Admirals",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONTBkVVFZQUdTU2JjaXQyNHBCeUZRTnhKcG9US3kwYkZ3SWoxMVJLTDhWcGVReFgzWUZUX2RsTVVHTW1YLXJUXy1YWlBxZFZsUWNQUTRyajZWejhqcG5pMmViZGVIaGRLN1htaXBBRTdOaEhGMGt5T21YWFFRYjdWUXd0WlNKSk84WXZZ?oc=5",
+     "fecha": "25/12 04:27"
+    },
+    {
+     "titulo": "Bitcoin in January 2027: 6 Dates That Could Shake BTC",
+     "fuente": "Admirals",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ORkNaWFl1UFJOdVFtV3gwa0VCZ2plckR0Y3Y4ZXF5Q0pqM1hucUZvTVctS25lcmI4ZEUyOENrNEtZSVpJZ3FzR3pzRjdVZHlyRVRrWXpKT2Jqbk1jVmJ5SjJZczNkV2thWG5fVE5Dc2JPUXhMUWRySm5n?oc=5",
+     "fecha": "25/12 04:57"
+    },
+    {
+     "titulo": "Bitcoin sube más que la mediana del mercado mientras cae el interés abierto en BTC",
+     "fuente": "DiarioBitcoin",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRUxZZUFaaWFHaThoOWl3RHBuN3lDaHJ6Q0dSWFNuV0phREhrVXhoT3ZUc2lHZ05adjdNQndZTXpuS3Q2U3R6dExuUXRsMUFkUm1CREdPeU9pTTJRbUY3NlpxV1U4NHI1bWJHZG9abmFVVkEwbnkxS1BRMTJQeXA0LUZzLWVXWUMzYW9MS2kzOVVteG0tQWItRXRqbWFGdmVQcEI2aVJlSEdYT3pXN091R0pBOHBtTVBoOTBZRF80QQ?oc=5",
+     "fecha": "25/12 05:00"
     }
    ]
   },
   {
-   "titulo": "La deuda pública de México alcanza el 53,9% del PIB",
+   "titulo": "Mercado cripto 26 de diciembre de 2026: bitcoin a 49.300 dólares y exploit en Coinbase",
+   "tema": "cripto",
+   "tema_nombre": "Cripto",
+   "angulo": "¿Cuál es el riesgo real y cuál es puro ruido?",
+   "puntos": 9.95,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "Criptotendencias",
+    "CryptoTicker.io",
+    "investingLive"
+   ],
+   "formatos": [
+    "Short",
+    "TikTok"
+   ],
+   "notas": [
+    {
+     "titulo": "Bitcoin cotiza en Navidad con los mercados de EE.UU. cerrados, y vencen opciones por $9.000 millones",
+     "fuente": "investingLive",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc1BJZE85dlByV0YwMzRxZTdXaFcyekViNjl3dU5lTFVUWVJKVUQtYnVzY0NoRzBkZTZJNkNEdndBdFRKaU1Jbk5jVmd3MkkwbGtiZzJxTDhhX1J4Qmg1akxEVk01WXQ3OUhkMjdiczJVS1dDZVRUckJqUThCemtfalNtdjMwRGhaejdDRlJGZjNzaV9tMkd1RXpqMmhTWU9ycUMycUdZUTlFdEVscnNyRWY0Vjk3LWRKdjJZNDFYUGNmbDJqN3NsaGV4Y29VU3Rpc2JOUlVB?oc=5",
+     "fecha": "24/12 18:29"
+    },
+    {
+     "titulo": "Hackeo de Coinbase: exploit de 85 millones de dólares en Navidad y robos cripto de 2026 cerca de 9.000 millones",
+     "fuente": "Criptotendencias",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vUDVLWGRab29jTkgxQkV6U0dKQ3hPb2oyamFjWnZ5dGtqa3U3ZnA0Y0ZJZVBpcTI4bHhkam5RVU56TjVFQXZtLTZsWkNiNDZyNDlCSEljN3NjcjVUZ1RFMXlXajEzZUlEajdjbnJabw?oc=5",
+     "fecha": "25/12 16:01"
+    },
+    {
+     "titulo": "Mercado cripto 26 de diciembre de 2026: bitcoin a 49.300 dólares y exploit en Coinbase",
+     "fuente": "CryptoTicker.io",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03UVBIeHJMOVpMeDR5TXFIelhxeVVHVTZqSGIxak1uVTZqZjhtMVNnbzJhdUtuV3llQVIta01BbUVsM0t5OEY2bGV0dEdxWlFwNFVTb19zOTh2WU96OVk2M2hpSXdoaDIzSHY0cA?oc=5",
+     "fecha": "26/12 02:16"
+    }
+   ]
+  },
+  {
+   "titulo": "Japón aprueba presupuesto récord para 2027 con aumento histórico en gasto de defensa",
    "tema": "finanzas_publicas",
    "tema_nombre": "Gobierno, impuestos y deuda",
    "angulo": "¿De dónde sale y a dónde va el dinero? Divídelo por persona.",
-   "puntos": 10.59,
+   "puntos": 9.32,
    "oficial": false,
    "estado": "Sigue",
-   "desde": "2026-12-20",
+   "desde": "2026-12-25",
    "fuentes": [
-    "BeritaJejaring.co.id",
+    "BI Noticias",
+    "El Sol de México",
+    "INFOSON",
+    "La Rancherita del Aire, desde Piedras Negras, Coahuila, México.",
     "Meganoticias.mx",
-    "Sociedad Noticias",
-    "Vietnam.vn",
-    "Xpectro",
-    "vanguardia.com.mx",
-    "xeu.mx"
+    "PLAZA INDEPENDENCIA",
+    "Periódico Enfoque"
    ],
    "formatos": [
     "Largo",
@@ -1381,229 +1305,271 @@
    ],
    "notas": [
     {
-     "titulo": "Deuda pública de México alcanzaría 55% del PIB en 2027",
-     "fuente": "Meganoticias.mx",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc3l2ckhFYVhKZDdfanFUYTlRbVpRZE5EV2V3d0libnRwUkdyZHRSYUg0dVk2M3pBdnJnMWpaaUxlcG1yMm1GcU9ZZGZLRGFodTRMSmF3R3RLQlRPNzR3Y0xmaWh6c2x1NjBXRFkzNEc3ckRNYjlEVnZUUDFPQU9MZGN4cWZjQ24yMjA5UGNvU21FTkhpTzBvR29oRVE0S0pDU2ZPa2FKbER3azBLNlFzNGl1UGtHUV91eGxpUWZ2SHF1Q1BVTVE4?oc=5",
-     "fecha": "23/12 17:30"
+     "titulo": "Ayuntamiento de SJR aprueba Presupuesto de Egresos 2027 por más de mil 870 mdp.",
+     "fuente": "PLAZA INDEPENDENCIA",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeVJRdXhVb0xXTEpZV2JzVjhPcDZRRDBmU2N3eWl6OU9SVl9sY0prbjNKQkFBMXZBY2hzNk1lUDJxMGRVZjFHTEszWkVmZ0tuRnlGNktJMURuU0NmRGhob0xsRkJVZDRDano0dWpPblg1ajR2bm9lQlpsQXV5d2k3YWxBRkpud0tjSDJCejZlVWZicDYwb2pkaF9SZXd3LUtlZmR5Rm5ScFJieHpHQTh3Vi1B?oc=5",
+     "fecha": "24/12 14:58"
     },
     {
-     "titulo": "El FMI advierte que la deuda pública de Ucrania es insostenible.",
-     "fuente": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rZTRUMEFFLUZ1bGlIN2lSZTZUbFdPckZuTnE5WHV0OXZxRzVkX0taYzAwcUhSY2VBRmRRQlYxbkNWd3h2NnlaVEo5QUFPajFTMlh3RVhPRjRvY1pkOS1ZRjNMUm5xU1pJWDc5NXF0SExNc2dEV1pyTA?oc=5",
-     "fecha": "23/12 19:25"
+     "titulo": "Aprueba Cabildo presupuesto de egresos del municipio de Cajeme y sus paramunicipales para el ejercicio fiscal 2027",
+     "fuente": "INFOSON",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOODhEaUIyLUtrUlNROVlLZ3ZBUnZxdkZZS1JNNzFMcVlpTkY5bmM3dnNqbmdCTGNMemhKZnRTYjA1aG1RTUsyM21WVFQzaEpzSDhTRWpxLUNQLXVQN1kxaERtNWVFSjBSY3Z2NWZpRDk5eDBLRGpYWlhzcm1rYkJTanJjcm1sUWpwcjRRY050b09sUHM1TGRnMFJUQkZNRlBfanZfWTUyT1lIMXhoZzM1eXZRYjNmLU5MZ0h6Y2dMMVU5WnVraXFCYlUwbmMyNV90ZlhpeXk2M2NHeDQzM0tFd08xYw?oc=5",
+     "fecha": "24/12 15:07"
     },
     {
-     "titulo": "El FMI advierte que la deuda pública de Ucrania podría superar el 131% del PIB para 2028.",
-     "fuente": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOalRCNHI0aG1vcFFJNXo5aUZnNW1pdjVVWVhScWN1MFNUdmo5OEphTGNyVkhZMlAxeEtqYXJTb3FIdEtmYU93RHBBbXc2YlJ0QnJkbWs5aWl1WHozMmxYUjR3eUt3NjRpRG81SUJOb0JGc2NkQVNDZ0FOVTI5NUZOMGVNWDB4Wm8yUFdlcjRsTkM?oc=5",
-     "fecha": "24/12 02:02"
-    },
-    {
-     "titulo": "Deuda pública de México pasó de 35.1% a 56.8% del PIB en tres décadas",
-     "fuente": "Sociedad Noticias",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeC1PbjkteG9GZGFJVXV3T3dmYkdRdmlKRzIxemtmWHkxYzlXTFd1SVhUNEpRVXpKbkFCRkxmbXVJc2lHc3I5SnFPbWY5cjdMUE85R2JEQWw5MFlyTHlZRS1kbk5yQjluUkcyVVQ2VHJEZF9PYkFIODFnZ0VZaVJKUzdsUzMwMEMyYnBEVWs1Z0lPWmpIeUFfdm5Ua1U1eU5yZkxCaktmajRCU19femc?oc=5",
-     "fecha": "24/12 08:17"
-    },
-    {
-     "titulo": "Alcanza la deuda pública de México su mayor nivel en 30 años",
-     "fuente": "vanguardia.com.mx",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmVZLXI4cGJWT3FhNldYLUxBQmFkM2dTa2NQX1BUWnNvOGZ1ZmZtMWpISmp1Yks4NTRvNU94WkdVbVJKZ0NUN05Zdk1qeWN3R0xUekQxcWR2WUtOWkFGUXhScVBOazJWNHJSeW9EdGRVYXYwZU9FV2lpZU5IOFhwbGE2enMwTzV6aTk5T3pET1c3dUNzMUo2Y2FOZWhUMnpVbTNqMmpKXzI4UmY2N0dpemVFYw?oc=5",
-     "fecha": "24/12 09:44"
-    },
-    {
-     "titulo": "Deuda pública marca récord en 30 años tras escalar al 53.9% del PIB ¿De cuánto es?",
-     "fuente": "xeu.mx",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMTR1MHhUbFc2cFRfam9MMU1XeFAxdWlyeHJ4OHNQNTctMndBOWdyMDhCYUN1U0dPV09GZ2Z2YnAwUEVZYnJ3Ql9kZG1sOVhkRkhsMC1ja2pVZ2pZaW5CbFhOSTcyY0VqdzdZTEEwQ0ZFRFRUMG1tbElGZ19sNjZMTk53U1NnYlpieHJnUGdFelpXTTIyZU1hQlhWSkZLTXd4YnFEeDY2ZjZfR1hER0dB?oc=5",
-     "fecha": "24/12 10:37"
-    },
-    {
-     "titulo": "Deuda pública alcanza casi 54% del PIB, su nivel más alto en 30 años",
-     "fuente": "Xpectro",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdVhEUE5ET1RhbVExLXBQMjZyVnZTSmhvOUptWVFxRWROQVBGZEdPNUtManJQNzJWbklOaVBLcHNSeERUaTRHUUNJOHY4czdaN3lWX3FaQ3dtalh4b3V3OXQ5QjdHdXVlSE5sLW96V0hZZzNVQTVwOEUtbWZrd25ZTExLYTN2eG90TDFQaTBQcmJ2aXM?oc=5",
-     "fecha": "24/12 11:19"
-    },
-    {
-     "titulo": "La deuda pública de México alcanza el 53,9% del PIB",
-     "fuente": "BeritaJejaring.co.id",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMZ0swLWloUEsxMUUxLVNoWUtIY01OZC1YN3lUWWZBc0FNMnM5cUQzRHhYaWhMRWsyX3ljVGxxYzQ4WUZhTmpqTXd5VEVZOEVWTGNyZllDMVpDN2FtOFM2dW1qblFaQjV0c2JxNUFRQnlTTVd6bDRzZw?oc=5",
-     "fecha": "25/12 08:00"
-    }
-   ]
-  },
-  {
-   "titulo": "Precio del dólar en México hoy, viernes 25 de diciembre de 2026: cotización de Banxico, tipo de cambio USD a MXN y cuánto vale",
-   "tema": "peso",
-   "tema_nombre": "Peso y dólar",
-   "angulo": "¿Qué significa para quien gana, gasta o recibe en dólares?",
-   "puntos": 10.45,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "Ambito",
-    "El Comercio Perú",
-    "Infobae",
-    "La Opinión",
-    "Periódico Enfoque",
-    "Pulso Diario San Luis",
-    "Reporte Minero",
-    "TV Azteca"
-   ],
-   "formatos": [
-    "Short"
-   ],
-   "notas": [
-    {
-     "titulo": "Conoce cuáles son los precios de compra y venta del dólar estadounidense hoy miércoles 23 de diciembre en México y los principales países",
-     "fuente": "La Opinión",
-     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNNktPMFZzZUxkQ0R6TWZtY25NR3A4WXBRLW5mYjZsUll0M25BOU8zaEhsQm1YTVk2N19vWHhfNmlQMEl6TXp6d3NXZVFGOW9JN0pWanNrMWZBeE40eTFaQ0RxUjI2Z042UWJIamZVRUZ1OGxmMzNYbncwT1laRnNhcjl1QjBKNElJZHplWmdEcE1FUnVHLTZZaktSWnFKWW45eEthNzhLaHJzZWJncnJ5SVpCREJTZ0I0Ni1PSmljUWdGbUxpUV9FQmNIckNaLXgwOXkyY19nRVFOQWJiNnBJcEdGVHJKeS10bFdSaUNONXVMel92bDRfYmltSTNpZE9X?oc=5",
-     "fecha": "23/12 14:28"
-    },
-    {
-     "titulo": "USD/MXN: así cerró la cotización del dólar en México hoy, miércoles 23 de diciembre 2026",
-     "fuente": "Ambito",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQ2VoT25IeG13cnp0Wi1qQzRwdWlyMW1OaU9ka3dwS2NrVzl6aVNPSnNnMFo3M3dGTUxCdGE1QXIybmk3MkF3VmVjRWdCTjBoeDI3LWVLVjhkZzlhODBEUWQxNTdCQkRpX2pPd2Qza1BSWWZJV2JCRHNBN0hueE1NTDk4c2RnZUJkTksyTzZ1UGNnOUJsV3lHMU9aM05nQ0ljazFuT3JwenBoZHhYLV9fYWN2QmxjeE1mS2pFNUdWOEEtb3Atd1HSAcsBQVVfeXFMT3FjcFFJTnEwZklEbzJGVU1QMHlobUs4cW01S1VDdUw4WXAwOHIxbUpuUVJyWWE0bTM4OS1jVTF6MXF2NEdFeXN4LWdMb0lNLVZrS3ZpZkhNZXhadUdOUjlYMzBRSl80UUluZDRhb25LZ0FZbWlTTnp2RTFDSk54b3RHWUN5anN5TS1BNTd2b043YjBVRDFFT2JwSFBpdjRtVlp1R0JPeGw4QXVTRkpSOGJpWTFwcnhyaUU2LWowaUFDSDF4R08xZXZacms?oc=5",
-     "fecha": "23/12 14:57"
-    },
-    {
-     "titulo": "¿Abrirán los bancos el 24 y 25 de diciembre en México?",
-     "fuente": "Pulso Diario San Luis",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOTFTQUtiSDJoNG9aVUdZempkOUpyaUdKNGZOQ1RxYTlUS2NBcE1HdE5Lb0YyZ0NFSW9MZWh1QTdqZEYySDU3UDB6VVRFUFQzQS1UMjlQUWhTaW5oaGdqd3E3MkNLZVU0S2tYcFdCd2FpQll0UVg0MnlGRDFEYmJULWxhMFFsQjljWno1MWtzVzNOVlhNMndfY182THpud9IBowFBVV95cUxQZGtvZUYwSjNEallmb0syYjBDM1FnZDJZdDFtQWx1ak1peUp4ZWtoRjc3N1hBVy1udm9IX0h4VXZNaWw5empJNlVSRjlTTTJ0SnFVWjNSckI0RzVFLVIzYmpPMW5ocmRYT3Nxc0RLZTY4OGdhRmF0YXNncGcxMXlnQUxuOFQxc1publdiOEY4NWg1MVBKMXpzRGF2WE9oOFJtaWVR?oc=5",
-     "fecha": "23/12 15:43"
-    },
-    {
-     "titulo": "Precio del dólar en México hoy, 23 de diciembre del 2026 y los factores externos en su cotización",
-     "fuente": "La Opinión",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeG53dWJPWHRUNEhBMVZycmpLTDV1a29fWHpOOXl0R0dFOEFGQm40OFllNjVfOER5clNySkNQbGc0RXFiSkRTd2xIZFN5cll5NWM1WnNOdUtiVW56S0xyOFhqaUYwZ0tjcWJxMF9HcmctcjR1eElvUjk2dkVsMGE2cGlDbG5nR0U1YnZsX0dNWGg5MUdncXlCUzJoaFNqa2tYY0JRTXV5enVpb3lWQ1Z3RGJib0xQZEkyeDRuZXdwQ1IzMzNWdndFVFJR?oc=5",
-     "fecha": "23/12 16:30"
-    },
-    {
-     "titulo": "Precio del oro sube ante debilitamiento del dólar",
-     "fuente": "Reporte Minero",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb3RYb3ZRNVpaaklPNDM4X1I4ZlBlbzZpUXZ0d0prTjJ5V1ZxcmhHY2RBZUpZalp5VEctblEzUEJVOHVYX2gyN2p6bE5PRXoyUVAzR3JDSXZYWThiZ1hYaE1McVk1UFp2MUN3ek5URUppbk1XWGpqN2NSeEZGalZxekxZMzJmMURYSzdVLU52eWtuRDAxaXdHZHdOUG1mdm5DQnRpZw?oc=5",
-     "fecha": "24/12 07:02"
-    },
-    {
-     "titulo": "Sube el precio del dólar: Así amanece el tipo de cambio en México en víspera navideña",
-     "fuente": "TV Azteca",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZnV2V08xRVNac2xwSEQ2RlBfUlk3aEpucThVNG5pSEthT29UdzE1QnBNaWJ2VU1hN0szYW5RZ3NzZ0xBYXB3dF9uX3RuLXFwTmoyLWlKRHUxdmFYWGpkZzNtZ3FYcEROUDJkOFQ0ZW85TzNKNk1UM25oTFdhd2FIVC1NMmo3MmVtUU9pRnpvOW40WW53TVZtUW1lTGllbkctRlZfZlBMUzE3aVB0bVMtcXk4OXgyZ3ZiUTFSdERoT2c0SVU?oc=5",
-     "fecha": "24/12 07:10"
-    },
-    {
-     "titulo": "Precio del dólar hoy 24 de diciembre: sube y roza los 20 pesos en México",
+     "titulo": "Tlaxcala ejercerá más de 31 mil millones de pesos en 2027: así se repartirá el presupuesto",
      "fuente": "Periódico Enfoque",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMlhFV1NfaWs3el9GSHlFRWY1c1B4dmJQRmpqY3dSWHh5aDFDeGZhS05nZFRzT2lpaWF6b0dQR1FzTlBaQjlnamVlVUlpSEhBekdDTFl1S1h0c1BMREhsY3lyckpOQmpQS2ZBdVkyTENsVHZUQmhzRE82ZnItTnFlMEJ2SWNFSmdrWF81NElUYlhTYkU2SUIzX3VyWGxLRjB3TjJpeUo1d3pNUDQ4Y3hnaHU4R1pBWU3SAbwBQVVfeXFMUElhU2FhakZXTlNUeFlXUVJIRDIxOGpXd2tRelhOM09uclZIWGxUbkh6NGtXSzZ2RjdyN3lvZzN1S2lTWVJUdWpOM3k2NnRxOTY0TVhLUzVsNHVJb2pHUVJBS01qcjBHZDdaZHBlNElvMlJqUnhSeF9DWFVlYlRsWnZtZmUycUZ0QXNwQ0xvajZlQTRGSmlJYXV4WlhtUUpodVBpLUNZRl9yQk5OeW1vUGc3RC1yQXZPZ3FOY1U?oc=5",
-     "fecha": "24/12 08:43"
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVnB6MHBJWHYyNDR6WUhpV0EyTW5EXzg5WFBnWDdjSVQxcDFJWUdRcXJhcEs0RlhtamwwWU5yUk9zRWhMb2V0aWtfOXpoR0NDS2dodUFJOEVMdzZoeUtWWXJxQzEtemlDbTZrb1RIYjcyT2s0anFPRlNscmlmcHIxQV9sNnJlY3pUU0JTZWNmZUtGbVA0LU9zVWhOMlNDMjM0SmQ5dEx4dVFfZ0lBTnVXRXhtOGI3MWU4TlFVSGNEanRCckhHdkxldkNwbHlOVTDSAdQBQVVfeXFMTkNncHFaSUVuNU56SkhMRkV4NTRuUDVsNHlmQnRJUjhNMDY3NHphOGJzcVhHcWlsRUh0T0hWc0wyYndUTVpOWkZsbTVZWG1CMW5hUDNER3lkb2VWRzRCYndFVDhIcUFiYTBtTy1BMlhtN0FaeFVJZGl0TmRUeEx0WWZIYmpuYkdaZzg5UjlXUUdIcVRaMHg4aXRvNkV0NW5XX1FRLTA4ZnpRNnZHYjhDVmNWblQzLW1aVUxrNWFaSnJuNW1vX3d5RzlVM1RqWV9kLWhTc1I?oc=5",
+     "fecha": "24/12 19:00"
     },
     {
-     "titulo": "Precio del dólar en México hoy, jueves 24 de diciembre de 2026: tipo de cambio USD a MXN, cuánto vale y cotización de Banxico",
-     "fuente": "El Comercio Perú",
-     "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQUmduWnB1ZWdfQVBlMnlZcWl5TnJoVXlaVm4wVXFFbzlmYlBRMkNZNmd4WVpibnhBdHdUbnA4OEQyZUNwU2pRcmhPLVl4bF92WGYyRzc1VmhGdWtHMUlhN0lwdlc2RFdHQ3BCU0ZPdGl4ejRkQzlYMmRsdV93TjRJSUl1X2ozRFB1OUpLUzhMampwY2UycDA3cWRCUWVxUi1YUDh6OVotREZoaG81R3NXd3B6UmE1cWk2YkFzY0YxZFg4d0o0ektvcndiUGY3QXV2S3BJbmo2Y3hwVHZ2WnNORWJDQjFCWmNvZ2sycDRwQWRVQ19hX2dkN2tQaWVwcXBsZXFYN1NqcnN3RnB1RzcxakV0cw?oc=5",
-     "fecha": "24/12 12:36"
+     "titulo": "Cabildo aprueba presupuesto municipal de más de mil 60 millones de pesos para 2027 en San Luis",
+     "fuente": "El Sol de México",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUDAtU3ZPek96R1JOMG5ZMXNuVnNFZGw4OTJtTzQweVJQOUNWTWhpSEFLU0xldVNHRFhsQk5ERlF4dE9FREpyeml2bzZqeVZ2enl5TWVRMVdsZW94WXQ1M0JjQWlUZEZmaVZYTFlpX1hQWW1uaUMxQTNEMVR6SmozSlhKcEJiNEZlU3V2TU8zRkQwUnN1bmRvWmRUZHgtNlVRV1FLTGVwRGtmeWJHLTRrNUNEbmtQWEc3UGE4Q0Q3RkFiTUtrSTA2WHBFOWZNOGFLbGY3QThUQnhHanFlN1E?oc=5",
+     "fecha": "24/12 20:17"
+    },
+    {
+     "titulo": "Registra sesión extraordinaria de Cabildo nueve votos en abstención; aprueban por mayoría el Presupuesto de Ingresos y Egresos del SIMAS para 2027",
+     "fuente": "La Rancherita del Aire, desde Piedras Negras, Coahuila, México.",
+     "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPVnd2YjFRcEh4NGozXzlvLWhTUEhjbjQ2OGt2bDhsenROOXFCamdqQjk3a08zbWNEQzFULUVEckNZaEk2SDcxbFFjNnBWdE9BdEpHaGJvQnBfTWlZWHQ3TE00Wkg1MlBmeWNvRU1HVnpaRmNDeHM4YVRuTE5uTzNrVHp4bGY4dU1iN0RCOXJuNWNzZFBoZ19yYklxY1NaSGRzanYtSm1OWEpQM2FBNUxVRmJRY2NyUmNRZXdCX3B3ZmsxejdlSzZrN1hicGlmeG41QjRWNXRseVZlUVZpUGNIR041QVB5WmR6YTRiLTNkb1hwVC1oQ2txM3ZhTUFWZnpiTkh5YnBvRDBNR3Y0bWF1MEhQTVZWVlhqbmlPWVRIUGtPOGQtRW82Qg?oc=5",
+     "fecha": "25/12 09:36"
+    },
+    {
+     "titulo": "Aprueba Cabildo Presupuesto de Egresos 2027",
+     "fuente": "Meganoticias.mx",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU3dJSzlENm1SOG1UaGZfZktKbE1DODJSZEZmcVI5VUExNHdDVXptRmhOM19ETXdFYUwzY0RPQ3RWRlR1LXdseWFDYWZ4ejIwLURlbFlqY2plcWNzbWQyVzBMb2wtaWxhdFFpbUI4NHVwaGdtaWYxcTZQck5udHhJRU5idmdVb2EtZWFGeTJ2QVkwS2RyRk0wZTlFR3l2Q24wZG1reTBfZw?oc=5",
+     "fecha": "25/12 14:23"
+    },
+    {
+     "titulo": "Japón aprueba presupuesto récord para 2027 con aumento histórico en gasto de defensa",
+     "fuente": "BI Noticias",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPX19IU0puSGVQNGNTTF8xdXR3T2tQRndQbXdYemM5MkljdlVfSWRQc0owQVJ2WGx5RkFNZkdwNVNJdmZCSTVnb0VDRlM0ZVhBc212dG5BaW5LdTVuZjlUUHlhNVo4emxRRldtYnhGZkNlNDlaNXRURHpsWU9yc1hhekI2dmNmblpkX1F2VTY2cldqUlVwc2VDV2VtTW1kX095RkxVbzBvSEEtTFR3R2s1OE1HeG44WjJpV3FaSXJTR1BuUlk?oc=5",
+     "fecha": "25/12 19:02"
     }
    ]
   },
   {
-   "titulo": "¿Cómo está transformando la IA la economía china?",
-   "tema": "mundo",
-   "tema_nombre": "Economía mundial",
-   "angulo": "¿Por dónde llega esto a México y a tu bolsillo?",
-   "puntos": 9.61,
+   "titulo": "Subida de la deuda en México arriesga el grado de inversión, advierten",
+   "tema": "finanzas_publicas",
+   "tema_nombre": "Gobierno, impuestos y deuda",
+   "angulo": "¿De dónde sale y a dónde va el dinero? Divídelo por persona.",
+   "puntos": 9.28,
    "oficial": false,
    "estado": "Nueva",
    "desde": null,
    "fuentes": [
-    "Infobae",
-    "Investing.com México - Finanzas, Bolsa y Forex",
-    "La Opinión",
-    "LaRepublica.co",
-    "MarketScreener España",
-    "Panorama Ecuador",
-    "Resumen Latinoamericano -",
-    "Vietnam.vn"
+    "BeritaJejaring.co.id",
+    "La Verdad de Tamaulipas",
+    "Periódico AM",
+    "Tiempo La Noticia Digital"
    ],
    "formatos": [
     "Largo"
    ],
    "notas": [
     {
-     "titulo": "Brasil. Basándose en el índice Daxing, muestra cómo China está introduciendo los robots y la economía digital en la nación brasileña y en América Latina.",
-     "fuente": "Resumen Latinoamericano -",
-     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNcDA4M2VmOE1LZlNyWnpMV01wWE1PcE9VM2xtM1lmNWJjWnh6WEszZkZSTXI5UmFPUDBuWW5zbE90bVo4aWF5WUZwMnFORllzNVZyay1jbEM4aTNuRS1sMXpfdW14QlhPc0RGa21jNWhFdFdMWFdWN1NoR0VkMzhqZFJIcVBCY25hX29IazJEUnN6M1NMdHNpNWJOZldybWM5SjRDYmVrdWh0QV9icFNwbU0xYVU5WWdMdy02YmVUOXhCVmdWcEswMV9IVWY5UjBrLVI5UklOWmFvV0FlbnpQWVJqYU1SOEhRWTJUUmJ6N2h1a1lQcjZUQk56RmRMaWdmY2VpMGlZdUlfUQ?oc=5",
-     "fecha": "23/12 14:19"
+     "titulo": "La deuda pública de México alcanza el 53,9% del PIB",
+     "fuente": "BeritaJejaring.co.id",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMZ0swLWloUEsxMUUxLVNoWUtIY01OZC1YN3lUWWZBc0FNMnM5cUQzRHhYaWhMRWsyX3ljVGxxYzQ4WUZhTmpqTXd5VEVZOEVWTGNyZllDMVpDN2FtOFM2dW1qblFaQjV0c2JxNUFRQnlTTVd6bDRzZw?oc=5",
+     "fecha": "25/12 08:00"
     },
     {
-     "titulo": "EE.UU. y China acuerdan seis meses más de tregua arancelaria para evitar afectaciones en la economía",
-     "fuente": "La Opinión",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX1l3aWlFaTY0QTlzVFB5V2p4UzNoWVVZR3FLX0NNVG9QdFVSMWdSX0xJSDNSNXl1SmRrV1RkbkRHQmlaRnhNRXowNVlSYklQMndfNTJkQ3FfNmJWejZyYTFPb1RoMUNBbml2VlY0MmlhZWZvYmF3bWxKLWIzN2Z4QUVRLXBQTFhPMWJaQXhPVjNuY3FIUFJPejk4VkVpWjhEbTF6QURQU0NWM2Rlb2FURmdGbm8yMENfN3g0VGxabGNhNHFqdXBrVXFBRzBMUQ?oc=5",
-     "fecha": "23/12 21:15"
+     "titulo": "Crece deuda pública de México y aumenta riesgo de perder grado de inversión",
+     "fuente": "Periódico AM",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT2V6VDNpclhPbENocDl3NDllRHRzajF4X1YxU18wUHBNUDh0TE0tOTlsTDZUYTJ5dFlqeWt6bmp1NnFjMFV1eFE4NGtMdTg3d1lDR3RHRldIcTRNSVJVUEpETU4tSUdub3R2ZG5QVWhRZEMxcU84WGE5cUxIS0w2MGNxVGJPMjJWMHdwa2w5c1ZVUWRtaFNhYjRrLVljTHdYUVRoSnBiRjRLX1JUQlBmc1FZdTVwbGQzUjhjVjFVRXVSNzBqZElmYkZB?oc=5",
+     "fecha": "26/12 06:00"
     },
     {
-     "titulo": "La economía china agrava sus desequilibrios internos y aumenta las tensiones comerciales con Occidente",
-     "fuente": "Infobae",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQzQ4NmRmOVJyT0V4QlFDY3UzaGhZOWJfY0JWeE5vc3FTNHdzVUttcUltN0dFVFZqN1RPY25nSl9JU0YwWHh0ZGE3QkFNcnhDei1JamF6OGEtdGVDM0RNZy1kUnVPMFZGMHJDenNWOXBkWnJoeHp2eG5pOXFYLWstdnc3M0JpWllyWmlVcms3cUdFbnRaeHBtZWUzcDcySWlEYlp3ZGhwNFFVemNFUk00cm1Za1Q5dUJIMG1mZ3A2TlNSZGpZQm1EYmI0M0lkNlQyVFV3clFDSUJwZWdJVEFWVFEzWlN0OVHSAYICQVVfeXFMUF9ZeVpOaUZLYl9zVXhuS0VKanhTVjhGbEpBMUFhN0RRQzdqUy1OdHJnTFlnNUQzdmlSb2kzd1pPQzY1bU5rTHZPcmo4bFVVQWtkZThDMVRGNEYybkhsTG54a0UxamtUeWNxT0pDd1czaGxiLTNTd2pDV1Z6OW9hOE9lSkZRdjl0NGpVaFZkaDFsaDAyWEpHTEctRHlKbnJiUGVBeGdvbHZhN29ydHlTTW0xZ0VJWGViQnQ3QnU1ZW9aSjNqYzZaM0tHV3RrSlp2ckd6eV9jU3gxMnhJUzRRR1puTTBUWkpab2FxWEJWTzNtSFhEWDVodFA0bkdMTjczNXB3?oc=5",
-     "fecha": "24/12 05:17"
+     "titulo": "Aumenta la deuda pública en México y el riesgo de perder grado de inversión",
+     "fuente": "La Verdad de Tamaulipas",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONlVQOGg3OTBzMDc3WEJZeHptZFg3ZzBMcWIwS1RGNXFkRDRvSk1yV0pzUEVUUFI5bnlHczZsWHRUY29hYjVkbkV4SVpMTFZxaXVBZnlMS19QeWJNVzBsVWlRTEVlUS1YV2s1U2RKUFNUNlF3ckZobmFnelNJdWRWcW1tYkwzT0NRbjZkTGdiT3hnc3A5UzNzWnpXLVByTmYxMi1KODVnN0NlT1Y5?oc=5",
+     "fecha": "26/12 07:56"
     },
     {
-     "titulo": "Desequilibrios internos de la economía china agravan tensiones comerciales con Occidente",
-     "fuente": "Panorama Ecuador",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMGtuVi1qa0dVb2dfSVNZVEVrR1VZeXRkTk9sZWlETmpCMnFOMngyOVBKMU4xUlFSTVdGYmt0UXF0V1o2akNZRnlyWFpSeWI4Z2FEajhKSTZBOUtXT1BzaGpxSXB4b2wwblBEbC1XaVFGRjlWTk9VNW9MTlZuem9EZUFhdmJieUlFX1FsQndUdVdPTmM2dXlCdklCaDlNUlZ4enc?oc=5",
-     "fecha": "24/12 08:29"
-    },
-    {
-     "titulo": "China prevé aumentar el gasto el próximo año para apuntalar la economía",
-     "fuente": "MarketScreener España",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkJhUDNkN0N2LVRaeFNyVnU1TWFYNkRVc1hfM0dmc1UzTGhNeUphc213WTdVb0E2ZHIxODNsYzZWc195MUFVTTB0QXpPN0VqNk5DNFlrV2IyWTNqb2p4Tm1MZ2prU3czTGVpT3ZFZGNDSlVHZXNtS0RodEF4SzNmTFpwYUJBc0lyczR5OGNOOGR1bjRqMjY5UDhKME9OUWhfWEZyMEVuRDkxN3BqUThWbzJKX2g3LWx5VXl0N0ozckxxTWpUeXc?oc=5",
-     "fecha": "24/12 22:30"
-    },
-    {
-     "titulo": "China planea mayor gasto fiscal en 2027 para impulsar su economía",
-     "fuente": "Investing.com México - Finanzas, Bolsa y Forex",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc2d1UU1KU25peU1tUFU4R3RQTzRmLVpUOG5wNlVzOFBJNEdBRWFGeGNpaVNtSmc2SG42WDhaSi1faTFqTGM3VmhNdGR5cW51b0JtM3FWTkh5cUYxTmNTU0ZKd2RYM0Z4WkJSMUlmNFZYYktZX1pTNmlfVG5ULUFuam1FYlpsd0dpWjRqM2gwTzhRcW1IZnlvLUhfQ1gxTXh5V25PdFdjTGN4cHF6LUpza00xQzFVc2RTZkRUREpRMFJ1NzFX?oc=5",
-     "fecha": "25/12 00:21"
-    },
-    {
-     "titulo": "10 términos que marcarán tendencia en 2026 y que reflejan la nueva dinámica de la economía china.",
-     "fuente": "Vietnam.vn",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQU8tbUxfWk5hWFFvMy1aZHJaTC03LVNURlAzTFdYYVZCTm5UUC01MVV0UE1yclV5Q1hkY2lKQUVJc0NQU0lCM1pKaDQ4dmJ6bklOMGx5VkRrMnY5d1hsOEdjRUxSU2t5c0VKQ0FGNElDU3k2UmRsWmNLU1lVblM3VGNzNGlSUk5JdjdmRVhTUzJWY3h2UVpudnhucnVWSkVaa3c?oc=5",
-     "fecha": "25/12 02:11"
-    },
-    {
-     "titulo": "China tiene previsto aumentar el gasto el próximo año para impulsar la economía",
-     "fuente": "LaRepublica.co",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNDE0d05yTjNOM2NMTzJ5TEpPT2R2NTVoQXl4dlNFLWFSVm1jV2k3cXZyOG1mcjd5b3FiYTlrMlVtcFpHLVZfWFZncXd5UHliTThvaXNkcWU5dkQxWVZ6Y3B6dlMtZlM2am1pbEZYb0lyUFlSd0haQXliNzk3N1VfSkI2OF9CX0ZUTGZIa2REWEhiNnZkd09rVHgxYm5hSzNodWZHV1BuNkREbUtfay1PYjBNa3I0Zm8yZWJsc1U0X0taNUpIOUxZ0gHHAUFVX3lxTFB5ajBhLU03elNIQmY1MVc0QUNfR2NHak1POUVpMjV2ckhXZFE5UHhiOU5Td2lOWWNlMVRjSjJZV2t1b1pDSU0yNnNYcnY4eWFoLXRlRktfWmhlYVI1ZXFrdzI4NjNsakd2MDRFeFZmdUUzNjlEendZR1NseHNEd2hrbHhCY0hYTXZQRG5KemNfR1lJNFhBeHpDcERneldjYnkzeElEbUJpZE9NUURSQjdhR3pwLWEzUzFvR0hXcEs0TXQ3LS1ycEU?oc=5",
-     "fecha": "25/12 07:49"
+     "titulo": "Subida de la deuda en México arriesga el grado de inversión, advierten",
+     "fuente": "Tiempo La Noticia Digital",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LRjkwZ3pYMTFyMVJ2T3VnckZMMHNzQXdqQTRqUnAwTFlEMGVyQUZLWWxaM0J6UHcwZWFqUFRUc1UtYmtvQjJvZy1DQk12ZlV0ei03ZnBudjM1NDNFVXotNjVZVlo0VXY4d0Mtb0lpRDNqSXp3NWk0QQ?oc=5",
+     "fecha": "26/12 09:14"
     }
    ]
   },
   {
-   "titulo": "Amador minimiza el repunte de la inflación y atribuye al jitomate el 60% del aumento",
-   "tema": "tasas",
-   "tema_nombre": "Tasas y Banxico",
-   "angulo": "¿Qué cambia para tus Cetes, tu tarjeta y tu crédito?",
-   "puntos": 9.38,
+   "titulo": "McGlone: bitcoin caerá a menos de 10 veces el precio del oro en 2027",
+   "tema": "mundo",
+   "tema_nombre": "Economía mundial",
+   "angulo": "¿Por dónde llega esto a México y a tu bolsillo?",
+   "puntos": 8.82,
    "oficial": false,
    "estado": "Nueva",
    "desde": null,
    "fuentes": [
-    "La Política Online",
-    "MILENIO"
+    "Bitcoin News",
+    "El Norte",
+    "Panorama Ecuador",
+    "Rosario Finanzas",
+    "Vietnam.vn"
+   ],
+   "formatos": [
+    "Largo",
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "Actualización del precio del oro para hoy, 25 de diciembre: Es poco probable que los precios suban antes de las fiestas de fin de año, pero ¿podría haber un cambio de tendencia en 2027?",
+     "fuente": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbUpLaHVFNkZpczZnRExVbS15cXRYMGpnTkVjZHMxRUd1dzF0WjNLNDBLNTMzZk9ScEo2c1ZoNl9SYXBualcta2JvSksyN1ZUaVUwdkx0eWtIV01MYnBnU21DRE5maHpRS0g4QTJFOTdoZTJ0MWFTSVJOclB3cTdKLUJMNTNwcUFfYm5ScUdKRXVLenlMeWtKbFNaUkl6bTliNEJ2RGFsT3VsaVZlM3BtbnotdTY2Z2lNUGIyTmJJcUZwZWFLaWFGUm1BdUpiNnEtb3c?oc=5",
+     "fecha": "24/12 18:53"
+    },
+    {
+     "titulo": "El oro toca fondo en 2026: Estrategas prevén recuperación para 2027",
+     "fuente": "Rosario Finanzas",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXNXdDM2bG9KLVpYRVE2bWFFRVp4NjBlSjFxckZfLUFndXBXWmJsRWhzV0JaV1FrSDZpZl9lZE1zSXFGU3NjZFpxWFdXTnplU21xZlFQaU5JZVJfSlJndVFvSHdXNXpEeU14eFJLNlRxN245WHBHMV9nVE9Rb1FtMF91UWc5eGFFSThvOEZKbWR1QUlRUkNRd21nbWJnbUU1YTU1SA?oc=5",
+     "fecha": "25/12 07:44"
+    },
+    {
+     "titulo": "Precio del oro en 2026 y predicciones clave para 2027",
+     "fuente": "Panorama Ecuador",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZWVqR2o1dXp5U3JJR3dTOEVQVlU5WERENFlSRDdVTlAweEJLTnNUYXdUY3F6MmJDUlBvWVUxcWNmQVJ4TnJmUUxTd25xbVdlclVYYzBqd2QyNVFFVFAwbXpDY3ZTei1DTGdGWEZHV3FMOGZ0TmN2R1FMZ2s0cnhSTkQxLVF0Tlc4QjZYWW9ULUM5WXdta2tGeldJUjRpRVZYTUljWlJHY1I?oc=5",
+     "fecha": "25/12 21:44"
+    },
+    {
+     "titulo": "Prevén repunte precio del oro en 2027",
+     "fuente": "El Norte",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9meXBVbC1QNEp4d1FqTXRTU1hFSGtLdEZONEc3NkMwSUgxMjkwcUJzNzRqQkM3VURTVWdCZFZ5MUJZTjVySU1DN24wNTUya3RqWlFiZTllc1c3WVpNWmt3LUxSNEJwWmZrOXJHOTJCbEE4MC1XM0hqcUQ5dw?oc=5",
+     "fecha": "26/12 05:07"
+    },
+    {
+     "titulo": "McGlone: bitcoin caerá a menos de 10 veces el precio del oro en 2027",
+     "fuente": "Bitcoin News",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOckZnNG85TERyR1ZjeTFCdVRwVEEzWmU4M1Z5SXhhaENlWHhLdDFDOUJmbGhhTXpESVdhRy1kajJyR2RjUThZb2dUbndPNmc2N1pUNVltUk0wZW1EamsxRVduQWg5OUNPSVFjS0NkM3N2aTMwNkQzMExTNkl3cktERnpYY0xiWllnaHo3dUdtblhNRU9HUldHMEVVZ3VpZlVPekpMVzFzaTh1QmVhUE1KcDJEeTA?oc=5",
+     "fecha": "26/12 09:13"
+    }
+   ]
+  },
+  {
+   "titulo": "Corta peso 5 semanas con depreciación; cotiza dólar a $19.86",
+   "tema": "peso",
+   "tema_nombre": "Peso y dólar",
+   "angulo": "¿Qué significa para quien gana, gasta o recibe en dólares?",
+   "puntos": 7.8,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "El Heraldo de Aguascalientes"
    ],
    "formatos": [
     "Short"
    ],
    "notas": [
     {
-     "titulo": "Gobierno federal y centrales de abasto frenan aumento en precio de jitomate; representó 60% del repunte inflac",
-     "fuente": "MILENIO",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVGp4TjRhdnUyUzlhcTh0ZnVvUFhqYzdabHA2eS1NRkJqM1BLZ2NfOWpSb0Rsemo4MFVFNTMyOVJZSDFLUWdCYVBpaWtGckZtTTZlcHVWeVZqNEVpQ1ZobTFhNzIxb296TWlrb3g2UGN2X1pFZDRESHRITnFFMFVEc2d6UU9nUmRqRW9TcU1RZ2VPb3ZwWnJXQlQ4Y09lWkVN0gGgAUFVX3lxTE44d1hpck1CTks4ZFRuajlQRlZzR3ZDdTAzRnVhQXFrZEd6ZzJ3ejFyNkVqaEJTNG5GcEtOWjhlajdiTXl6V1lWR082Wjg1MkkzblhpNVFOcEV6eWlhbUNFZXl3LTJLTF8wbEtBYnFiRS1McmQzRnZhbmc2dFk1SmNWbE1BTExHbVRSVVIxckZyeWJBQ2FmdDBSX2lERXVEM24?oc=5",
-     "fecha": "24/12 19:18"
+     "titulo": "Corta peso 5 semanas con depreciación; cotiza dólar a $19.86",
+     "fuente": "El Heraldo de Aguascalientes",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc0F2ZFo1WGpaX1RncEJrR3VfVFdCTU9RME80dTBvSVZyNmlod2Q5MmEyRnVnWWpHYndZaldpRkV1cjFRZGxnYkZFUGkzQ0tRdkhNd0tRYS1pMzVmQkJMTFJoT1NNZFhWNWJNN0U4cXNTQ0FuaTlVU1R2WGFUUEpEMHJvZXFLSjZHNVE?oc=5",
+     "fecha": "26/12 10:09"
+    }
+   ]
+  },
+  {
+   "titulo": "PESO MEXICANO SE MANTIENE POR DEBAJO DE LOS 20 PESOS POR DÓLAR EN EL CIERRE DE AÑO",
+   "tema": "tasas",
+   "tema_nombre": "Tasas y Banxico",
+   "angulo": "¿Qué cambia para tus Cetes, tu tarjeta y tu crédito?",
+   "puntos": 7.68,
+   "oficial": false,
+   "estado": "Sigue",
+   "desde": "2026-12-22",
+   "fuentes": [
+    "El Heraldo de San Luis Potosí."
+   ],
+   "formatos": [
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "PESO MEXICANO SE MANTIENE POR DEBAJO DE LOS 20 PESOS POR DÓLAR EN EL CIERRE DE AÑO",
+     "fuente": "El Heraldo de San Luis Potosí.",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS05mTjZzdXA4WXBoTVNkdWt0SklzTVR6dDc3cXphU3h1c0RoMnJLNzFmQ3JDdVRtc25DNkQxYmk2SW1OZWhHZmNSd3huNlZJV1VuSXViWXF0QlVadXhNVmZTcGdOelRlVnlNazN1UW40VEVqcHV1NlVSRnB6eGppei1XYWFLRUJKOHdENjhPNUYwd0RnTk1ya3J3dXBvTUtqbGw5T0hxemZrNnNoTElvYlI4c2kwNHBTOC01dG54VkoyejBq?oc=5",
+     "fecha": "26/12 09:26"
+    }
+   ]
+  },
+  {
+   "titulo": "Lo destacado del año en México Enero 2026",
+   "tema": "comercio",
+   "tema_nombre": "T-MEC y aranceles",
+   "angulo": "¿Qué productos y empleos se juegan aquí?",
+   "puntos": 7.61,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "La Tribuna (México)",
+    "Notigram"
+   ],
+   "formatos": [
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "2026: Un año de acontecimientos que marcaron la historia de México",
+     "fuente": "La Tribuna (México)",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3hJWmhKZjRMQmEtcmFQQTBaVWJrVVNBU2pHTVBpZ3RtMGVFa3VQRmZyWnozSGFjSDFNQU15a2JnZ1FXWjhNTnZlLWZlUlFVUFhzOEpNLUhoWUJKNEo5RnJscDVYTmV0WGFEajcwazlINlY3RzNwNm0zX2lVU215ejRZNlNSbnpWVXhoUXdaMVR0RjJBY29aSWpzSWx6OVkxcm5BLUtwMEFCdndTRzhOcTNoUQ?oc=5",
+     "fecha": "24/12 15:24"
     },
     {
-     "titulo": "Amador minimiza el repunte de la inflación y atribuye al jitomate el 60% del aumento",
-     "fuente": "La Política Online",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNzcyQTdXcTVoRkQyc2J0VXlvcndQa0NsNFh5QklVMDFBR2lWVUQ0dmlNUVEtWS1OX0hvQnliY3ZRelBzelRhUkFWaUpUUUpGX0Vsc3UzV3pIOE1qUVBQRGkwcWxoNkdwc20wV05vbDZtenVrTENIMzlqdGVPbXc4NXpSSDVHdXI0Z3NwZWRZUm5DNHIzR2hIcmM0SXBkdm0xQ1BtRGRaYmtPN2xzOTd3QU5iWU1mb1l4WDBiVVprdWVEUVVROXlxMVNHR2dteklNQWfSAccBQVVfeXFMT1JPbTlrREowaUhBdHBuQy1pcDIzeWRyT3VuajNvejRNNTcwc3JVWndkQzFDdkRfMjFRaEt4VE03OExrUnR4Z0dpYWJCMS0xc2p0ZDVOdG9RT2FuM2k4eVRMbjhOSmJlR2xfQzNJd0ZFSExYS1RBNnlEZGk0bzNvQ3o1Qm8wYVlWN1RiNDNyWG5YNURzcW1vU3QwQUZPOHlHYkVKN3JQdFM2SnA2dzN0RFk1cHRBS09DaFltVGhtVEtuemEtMEt3OA?oc=5",
-     "fecha": "25/12 11:07"
+     "titulo": "Lo destacado del año en México Enero 2026",
+     "fuente": "Notigram",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdXNPYmdZVW44Slk1NzRkSzdnaVBBQUVSTFJhbkkxRWl1cGRZNVhhOVRkS3JhOUZiQU45NjlRUkNESlF3bEhpd0RtMHByNFpwNldNcHkxb255UGVMb3FwME8tUHFCQjA5R0t1NzdxRGR4MVhhd0dSTHgxQ1NVbzRNWGN0MlZjeVFZamU5WmdMSFp5Y0VCb01JeG5LWEpRZUJYT0E?oc=5",
+     "fecha": "26/12 07:01"
+    }
+   ]
+  },
+  {
+   "titulo": "El IPAB garantiza los depósitos bancarios de los pequeños y medianos ahorradores",
+   "tema": "proteccion",
+   "tema_nombre": "Tu dinero protegido",
+   "angulo": "¿Tu dinero está protegido y qué puedes revisar hoy?",
+   "puntos": 7.54,
+   "oficial": false,
+   "estado": "Nueva",
+   "desde": null,
+   "fuentes": [
+    "Gob MX"
+   ],
+   "formatos": [
+    "TikTok"
+   ],
+   "notas": [
+    {
+     "titulo": "El IPAB garantiza los depósitos bancarios de los pequeños y medianos ahorradores",
+     "fuente": "Gob MX",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcGlyY212Q0JoZDZNby16RDVrNzBldFFKMDk3Y1pfcm02WWFEdHNHWUJLb1BXMDJuVjc0S1cycGd0dFFzUWVmYjV3ZzZKTUlYdWV4REkwdUd5ZUhjQ0gtNFpmdldZd2VpZ0tnQXAzUzk5am14Yy1NV3RPQ1VkX2RURklLRnRERDh3cjhxaGhiVVdBSmVONHN2Zm9RbVY2NkJMOGYtRERqaHVKVVpEYzVhaWRLZ0VfMWlpRVU0a3hR?oc=5",
+     "fecha": "26/12 00:17"
+    }
+   ]
+  },
+  {
+   "titulo": "Exportaciones en México repuntan 44 por ciento y perfilan récord para este año",
+   "tema": "comercio",
+   "tema_nombre": "T-MEC y aranceles",
+   "angulo": "¿Qué productos y empleos se juegan aquí?",
+   "puntos": 7.41,
+   "oficial": false,
+   "estado": "Sigue",
+   "desde": "2026-12-24",
+   "fuentes": [
+    "Cúspide México"
+   ],
+   "formatos": [
+    "Short"
+   ],
+   "notas": [
+    {
+     "titulo": "Exportaciones en México repuntan 44 por ciento y perfilan récord para este año",
+     "fuente": "Cúspide México",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR3I4eWtweDRnWk1paFE1T3ozMnpjZkZCZHpVVDMtRmpuYWtZMTZBMWl4UjVuUEVydmNSV3BUTVJhaExsNTBIeDNQTldRbENJUmtmT1hNenVfLTYyNmU2YnZuNUNwSnBMU3V4OGktOVA0a25LeGVwelJYZFczd1BveFJOa0Q1aXhBalFzTnQtaFhELW5CX3hRVUFkc2hPY2IxYl9XVG5yMlJoVUxTRVN4eGRKczJYM0E?oc=5",
+     "fecha": "26/12 11:14"
     }
    ]
   },
@@ -1612,10 +1578,10 @@
    "tema": "proteccion",
    "tema_nombre": "Tu dinero protegido",
    "angulo": "¿Tu dinero está protegido y qué puedes revisar hoy?",
-   "puntos": 9.32,
+   "puntos": 5.32,
    "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
+   "estado": "Sigue",
+   "desde": "2026-12-25",
    "fuentes": [
     "La Política Online"
    ],
@@ -1632,169 +1598,26 @@
    ]
   },
   {
-   "titulo": "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit",
-   "tema": "cripto",
-   "tema_nombre": "Cripto",
-   "angulo": "¿Cuál es el riesgo real y cuál es puro ruido?",
-   "puntos": 8.76,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "TheStreet",
-    "Yahoo Finance"
-   ],
-   "formatos": [
-    "Short",
-    "TikTok"
-   ],
-   "notas": [
-    {
-     "titulo": "Coinbase gets hacked on Christmas",
-     "fuente": "TheStreet",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTa01iM3laeUFYemRvcDlSb0t3dF9YNS03UFNyN3FKekNPVzVKVEwtRExPUkxqSEFmckc3TVRZcE9fSHlkLVFERC16NjlfdHJYbWY1VjB0dEotMUdhNFJmRnR3dTlkcGVxTUFoWmtXNzZ0RndITjQ5T1g5TVNHZzg?oc=5",
-     "fecha": "25/12 08:38"
-    },
-    {
-     "titulo": "Coinbase Hacked on Christmas Day, Loss Could Exceed Q3 Profit",
-     "fuente": "Yahoo Finance",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT0lmbnl0cDdzSjVuM1BLQjQ4NGlRZ2lxQ1p0LUkwRmNlLUVUMTZkaGJqTEFOckxSQ24zcFpsNS1McVhORTloSEFlTUNVVGwxU3FjZzJUMnZlZFR6QkFiSU5TQVRXbHNMU04xcHlUNm13MkR6RmlubW56YUhkdjlBZUY4MjNONjBjcG1hb2QwOXBhUmVHbjZBaTAxa2x5Ykha?oc=5",
-     "fecha": "25/12 10:02"
-    }
-   ]
-  },
-  {
-   "titulo": "Por una vivienda digna: Propone PRI reforma para evitar abusos en tasas de interés de créditos hipotecarios",
+   "titulo": "Amador minimiza el repunte de la inflación y atribuye al jitomate el 60% del aumento",
    "tema": "tasas",
    "tema_nombre": "Tasas y Banxico",
    "angulo": "¿Qué cambia para tus Cetes, tu tarjeta y tu crédito?",
-   "puntos": 8.51,
+   "puntos": 4.24,
    "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
+   "estado": "Sigue",
+   "desde": "2026-12-25",
    "fuentes": [
-    "El Heraldo de Saltillo",
-    "Gobernantes.com"
+    "La Política Online"
    ],
    "formatos": [
     "Short"
    ],
    "notas": [
     {
-     "titulo": "Propone Rubén Moreira reforma para evitar abusos en tasas de interés de créditos hipotecarios",
-     "fuente": "El Heraldo de Saltillo",
-     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa0Q3Tk9iZzhycURJSWhtT2o3d19hVEh0emNxTWczVDlMekJUZnhyM0pVdkpoVGo0eVEzQnE1V0lCZU1ZVUlJVjAxaTdORTVleUR5bVBuR05HbnM5dWRhbzg1b2dKdWNKT3NTUWRkbUZRdWZNYVFQaWVYcUFON2pLQ0d0YVVtWHlxNk5NZERhcFpuTTF2SlpDWnlVWk9HdDc4SU1YZElfWGdpU2tDZ1NpSG1UeG9MdEMtY3JmcTJ4VC1DRzgydG9HQm54b2gta1E4SEE?oc=5",
-     "fecha": "23/12 15:16"
-    },
-    {
-     "titulo": "Por una vivienda digna: Propone PRI reforma para evitar abusos en tasas de interés de créditos hipotecarios",
-     "fuente": "Gobernantes.com",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xajRKOTVnWlpyNUNuQUJ1eF9qbEd0WXBWSWJTSTNQUmY2SVZOcE5BbUNNY1Z0Tlp5NzBlSmlyQjhVdUJGeS0yempJYlFDQi16cW9icWVfdDlERlVCaGc?oc=5",
-     "fecha": "24/12 20:07"
-    }
-   ]
-  },
-  {
-   "titulo": "¿Cómo le fue a tu Afore en 2026? Así evolucionó el ahorro",
-   "tema": "proteccion",
-   "tema_nombre": "Tu dinero protegido",
-   "angulo": "¿Tu dinero está protegido y qué puedes revisar hoy?",
-   "puntos": 7.73,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "Amexi"
-   ],
-   "formatos": [
-    "Short",
-    "TikTok"
-   ],
-   "notas": [
-    {
-     "titulo": "¿Cómo le fue a tu Afore en 2026? Así evolucionó el ahorro",
-     "fuente": "Amexi",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXQ5YWgyYUxqMHVxNlh2aFFSWWVwU1JCa1pFY0ZoWEFHNkpxeXFIWVZhcWE4VVV2LWJpbEVadlFBcGI3MFVYRnUxVnMxUFc3M0FRV3lqU0dGZTJ6aGpkWWpFNVJZSzRzaXNWT0NSdzEwcjBOTU16WUQ3Z3VDVnJvVGdmbGNFMWRlbjFpdlJXalU2UFM3UVhrdHlhLU1WUQ?oc=5",
-     "fecha": "25/12 10:48"
-    }
-   ]
-  },
-  {
-   "titulo": "Pensión IMSS 2027: el primer depósito será el 4 de enero, cuánto recibirán y el aumento para jubilados bajo la Ley 73",
-   "tema": "crecimiento",
-   "tema_nombre": "Economía y empleo",
-   "angulo": "¿Qué significa para tu trabajo y tu sueldo?",
-   "puntos": 7.61,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "Claro Sports",
-    "Expansión"
-   ],
-   "formatos": [
-    "Short"
-   ],
-   "notas": [
-    {
-     "titulo": "Pensión IMSS 2027: el primer depósito será el 4 de enero, cuánto recibirán y el aumento para jubilados bajo la Ley 73",
-     "fuente": "Expansión",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNb2JDTi10UlEyTlJSdDFkQjlBLWtfRE5yM2lyTnU4OW5yVHQzdjB6UzMyVXAyZ0FtM05aQWdxZGowN21WU1ZteWxXekJiQzZ6RkZzRjZwWVBaOE5FQ1Y0LXZmOU1DbWFpQXE5VXg1YXp5VGVLV3F0WTVwZjdHNWdnYTNmb0VLY3NnS0Q5ZWV1dFc1ZkJvdTdEbThWQUtmcDN1QWdBdmhsRHVsYzjSAbgBQVVfeXFMTVRvRFhWUUlaS3ZQSkpsdHp6MXI3MGNpd2RJTmlvWlVWNmtlVEhRd0VBNFk5MXNwTmozeUZobWt0V29wbGpybXBtRUZYUHZkQ0wtTXhDcDRwTWRGMVh1Y1VlQlhTU01tZVFBTzgxRS02eVplR3otbFhnU1VTaVg2X203N2tfQVA2X2Fob1hRZmR2R0dBUWJzWUJKSzIyZFdPbjRJSkx1dFJ2QlNxM1lSSGtmTnVCbW02OQ?oc=5",
-     "fecha": "25/12 12:43"
-    },
-    {
-     "titulo": "Aumento a la Pensión del IMSS 2027: ¿De cuánto será el monto y quiénes podrán recibirlo?",
-     "fuente": "Claro Sports",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWFFNUmNjX2lQRHdlR3pGTk5GNFljTG5RTm1fWFFFNkhodW1qek12dEhRT2stcnBIV1A5Si1PaTFiTThJLVZVNzIxU0F1ZWJUQkdwdkx0dHRSWFZvRzhCYzNuZ0VDelliSlZERUs4czRiZnM0YzBzZG1ERXFvS0xSSnpHaDFrSmU0VmN6eHVoNjNvVmlJRFd1MF9BRDROMW1DN3gtOUprcThPYWZ1a1FwS3RmN3B2SDVJRnk2NVA3YzgtU2s?oc=5",
-     "fecha": "25/12 09:07"
-    }
-   ]
-  },
-  {
-   "titulo": "De Mar del Plata a Miami: Brasil, México y Canadá frente a Trump",
-   "tema": "comercio",
-   "tema_nombre": "T-MEC y aranceles",
-   "angulo": "¿Qué productos y empleos se juegan aquí?",
-   "puntos": 6.73,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "teleSUR"
-   ],
-   "formatos": [
-    "Short"
-   ],
-   "notas": [
-    {
-     "titulo": "De Mar del Plata a Miami: Brasil, México y Canadá frente a Trump",
-     "fuente": "teleSUR",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXY0SEl6bDFwSkNMd0RQRTR3eXBEOEM1UWlER2NOb2pzNEtIVm53X2NEWnhGZnZMcWFPT2ZzQndndi0xb1ZEYkNhYjJMb2N1dmhsbnN5RGFsZEdqZ3piN1YyeE82elNQdHp5QUI1MVZ6M2QzYkxHa2RXUVNuN2xzdlk5T1ZKai1xeTA4QlFKN29IeDk0cVpicEg3UTZidw?oc=5",
-     "fecha": "25/12 10:27"
-    }
-   ]
-  },
-  {
-   "titulo": "Enfrentará el T-MEC revisión anual en 2027 en medio de ajustes arancelarios y retos para el comercio regional",
-   "tema": "comercio",
-   "tema_nombre": "T-MEC y aranceles",
-   "angulo": "¿Qué productos y empleos se juegan aquí?",
-   "puntos": 6.65,
-   "oficial": false,
-   "estado": "Nueva",
-   "desde": null,
-   "fuentes": [
-    "En blanco y Negro | Noticias de Chihuahua"
-   ],
-   "formatos": [
-    "Short"
-   ],
-   "notas": [
-    {
-     "titulo": "Enfrentará el T-MEC revisión anual en 2027 en medio de ajustes arancelarios y retos para el comercio regional",
-     "fuente": "En blanco y Negro | Noticias de Chihuahua",
-     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUUpoV1h1QjBJX0ljQkdZVURtd05SNVdIamk4aTliamZWZlp1WEhSQ0lmcWZHN1Z2Y1FIUWdnUGE5dVNTZEttNXpySGNsSW9sbmdwQk9xb3ZmSG1GbkJXUWZuOU9sNWxONEdOeVRxM2ExSk5mQjJGVXd0YWE3SUsxU3BnVV9neVk3UWptZWppcXVobk9laHFUOF9TdWZ0UUZkSlFKYjBCMDVxM1kzR2cyTmRoVEw4WnZBcXpNakdFMTNDVFNRdlJSSFFxLTFQZi1OY2RlaG1yZTJhSDlYaGNsMWJ4dXRxQQ?oc=5",
-     "fecha": "25/12 09:36"
+     "titulo": "Amador minimiza el repunte de la inflación y atribuye al jitomate el 60% del aumento",
+     "fuente": "La Política Online",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNzcyQTdXcTVoRkQyc2J0VXlvcndQa0NsNFh5QklVMDFBR2lWVUQ0dmlNUVEtWS1OX0hvQnliY3ZRelBzelRhUkFWaUpUUUpGX0Vsc3UzV3pIOE1qUVBQRGkwcWxoNkdwc20wV05vbDZtenVrTENIMzlqdGVPbXc4NXpSSDVHdXI0Z3NwZWRZUm5DNHIzR2hIcmM0SXBkdm0xQ1BtRGRaYmtPN2xzOTd3QU5iWU1mb1l4WDBiVVprdWVEUVVROXlxMVNHR2dteklNQWfSAccBQVVfeXFMT1JPbTlrREowaUhBdHBuQy1pcDIzeWRyT3VuajNvejRNNTcwc3JVWndkQzFDdkRfMjFRaEt4VE03OExrUnR4Z0dpYWJCMS0xc2p0ZDVOdG9RT2FuM2k4eVRMbjhOSmJlR2xfQzNJd0ZFSExYS1RBNnlEZGk0bzNvQ3o1Qm8wYVlWN1RiNDNyWG5YNURzcW1vU3QwQUZPOHlHYkVKN3JQdFM2SnA2dzN0RFk1cHRBS09DaFltVGhtVEtuemEtMEt3OA?oc=5",
+     "fecha": "25/12 11:07"
     }
    ]
   }
@@ -1811,22 +1634,5 @@
   "comercio": "T-MEC y aranceles",
   "mundo": "Economía mundial"
  },
- "fallas": [
-  {
-   "feed": "Empresa: Tesla",
-   "error": "HTTP 429"
-  },
-  {
-   "feed": "Empresa: Google",
-   "error": "HTTP 429"
-  },
-  {
-   "feed": "Empresa (EN): Meta",
-   "error": "HTTP 429"
-  },
-  {
-   "feed": "Empresa: Walmex",
-   "error": "HTTP 429"
-  }
- ]
+ "fallas": []
 }
